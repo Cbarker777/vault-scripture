@@ -1,0 +1,866 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What must a burnt offering from the herd be?",
+        "choices": [
+          "A male without defect",
+          "A female one year old",
+          "The largest of the herd"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which birds could be brought as a burnt offering?",
+        "choices": [
+          "Turtledoves or young pigeons",
+          "Ravens or eagles",
+          "Quails or sparrows"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the priests do with the bull's blood?",
+        "choices": [
+          "They poured it into the river",
+          "They mixed it with flour",
+          "They sprinkled it around the altar"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What was not to be burned as an offering by fire?",
+        "choices": [
+          "Yeast or honey",
+          "Salt or oil",
+          "Flour or frankincense"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was every meal offering to be seasoned with?",
+        "choices": [
+          "Honey",
+          "Salt",
+          "Wine"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was poured on the fine flour?",
+        "choices": [
+          "Milk",
+          "Oil",
+          "Water"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What kind of offering does this chapter describe?",
+        "choices": [
+          "Wave offerings",
+          "Peace offerings",
+          "Drink offerings"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were the Israelites never to eat?",
+        "choices": [
+          "Bread or honey",
+          "Fat or blood",
+          "Fish or fowl"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the offerer lay on the head of the offering?",
+        "choices": [
+          "A cloth",
+          "His hand",
+          "A crown"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What was the anointed priest to offer if he sinned?",
+        "choices": [
+          "A pair of doves",
+          "A female goat",
+          "A young bull without defect"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many times was the blood sprinkled before Yahweh?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was the rest of the bull to be burned?",
+        "choices": [
+          "In the most holy place",
+          "Outside the camp",
+          "At the river"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What could someone bring who couldn't afford a lamb?",
+        "choices": [
+          "Two turtledoves or two young pigeons",
+          "A basket of figs",
+          "A jar of honey"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What could someone bring who couldn't afford birds?",
+        "choices": [
+          "A tenth of an ephah of fine flour",
+          "A cup of wine",
+          "A handful of salt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the trespass offering to be?",
+        "choices": [
+          "A young bull",
+          "A ram without defect",
+          "A male goat"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "How much was to be added when restoring something taken?",
+        "choices": [
+          "A tenth",
+          "A fifth",
+          "A half"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was to be kept burning continually?",
+        "choices": [
+          "The lamp at the gate",
+          "The incense in the court",
+          "The fire on the altar"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What garment did the priest put on to remove the ashes?",
+        "choices": [
+          "A purple robe",
+          "A leather apron",
+          "A linen garment"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "When was the flesh of the thanksgiving peace offering to be eaten?",
+        "choices": [
+          "On the third day",
+          "On the day of its offering",
+          "After seven days"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were they not to eat in any of their dwellings?",
+        "choices": [
+          "Blood",
+          "Bread",
+          "Honey"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which part of the peace offering belonged to Aaron and his sons?",
+        "choices": [
+          "The head",
+          "The hide",
+          "The breast"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What did Moses pour on Aaron's head?",
+        "choices": [
+          "Water",
+          "Anointing oil",
+          "Blood"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many days were they not to leave the Tent of Meeting's door?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Forty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Moses set on the front of the turban?",
+        "choices": [
+          "A silver ring",
+          "The golden plate",
+          "A blue feather"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What came out from before Yahweh and consumed the offering?",
+        "choices": [
+          "Wind",
+          "Fire",
+          "Water"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Aaron do toward the people?",
+        "choices": [
+          "He threw ashes",
+          "He blew a trumpet",
+          "He lifted up his hands and blessed them"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "On which day did Moses call Aaron and his sons?",
+        "choices": [
+          "The third",
+          "The eighth",
+          "The tenth"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "Which sons of Aaron offered strange fire?",
+        "choices": [
+          "Eleazar and Ithamar",
+          "Nadab and Abihu",
+          "Hophni and Phinehas"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were the priests not to drink when entering the Tent?",
+        "choices": [
+          "Water or milk",
+          "Wine or strong drink",
+          "Vinegar or oil"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How did Aaron respond to Moses' words?",
+        "choices": [
+          "He wept aloud",
+          "He held his peace",
+          "He left the camp"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "Which animal is unclean because it doesn't chew the cud, though it has a split hoof?",
+        "choices": [
+          "The camel",
+          "The pig",
+          "The rabbit"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What must water creatures have to be eaten?",
+        "choices": [
+          "Legs and shells",
+          "Tails and teeth",
+          "Fins and scales"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which insects could be eaten?",
+        "choices": [
+          "Bees and wasps",
+          "Ants and flies",
+          "Locusts and grasshoppers"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "On which day was a boy to be circumcised?",
+        "choices": [
+          "The eighth",
+          "The first",
+          "The thirtieth"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was brought for the burnt offering after the days of purification?",
+        "choices": [
+          "A young bull",
+          "A year old lamb",
+          "A female goat"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What could be brought by a mother who couldn't afford a lamb?",
+        "choices": [
+          "A measure of barley",
+          "Two turtledoves or two young pigeons",
+          "A jar of oil"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "To whom was a person with a suspicious skin mark brought?",
+        "choices": [
+          "Moses or the elders",
+          "Aaron or his sons the priests",
+          "The Levites at the gate"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was a leper to cry out?",
+        "choices": [
+          "\"Unclean! Unclean!\"",
+          "\"Mercy! Mercy!\"",
+          "\"Beware! Beware!\""
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was a leper to live?",
+        "choices": [
+          "Beside the Tent",
+          "With the priests",
+          "Outside the camp"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "How many living clean birds were taken for one to be cleansed?",
+        "choices": [
+          "Two",
+          "One",
+          "Seven"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was done with the living bird?",
+        "choices": [
+          "It was kept in a cage",
+          "It was given to the priest",
+          "It was let go into the open field"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was done with a house that could not be cleansed?",
+        "choices": [
+          "It was sold",
+          "It was painted",
+          "It was broken down"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "How many days did a man count for his cleansing from a discharge?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Forty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did he bring on the eighth day?",
+        "choices": [
+          "A ram",
+          "A basket of bread",
+          "Two turtledoves or two young pigeons"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long was someone unclean after touching the unclean man's bed?",
+        "choices": [
+          "Seven days",
+          "A month",
+          "Until the evening"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "How were the two goats chosen?",
+        "choices": [
+          "By age",
+          "By lots",
+          "By color"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the live goat carry?",
+        "choices": [
+          "The ashes of the altar",
+          "The tents of the priests",
+          "The iniquities of the people"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "On what date were the people to afflict their souls?",
+        "choices": [
+          "The first day of the first month",
+          "The tenth day of the seventh month",
+          "The fourteenth day of the first month"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "Where is the life of the flesh said to be?",
+        "choices": [
+          "In the blood",
+          "In the bones",
+          "In the breath"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was a slaughtered animal to be brought as an offering?",
+        "choices": [
+          "The gate of the city",
+          "The door of the Tent of Meeting",
+          "The top of a hill"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was a hunter to do with the blood of an animal he caught?",
+        "choices": [
+          "Pour it out and cover it with dust",
+          "Drink it",
+          "Sprinkle it on his tent"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "Which two lands' practices were the Israelites not to follow?",
+        "choices": [
+          "Egypt and Canaan",
+          "Edom and Moab",
+          "Assyria and Babylon"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To whom were they not to give their children?",
+        "choices": [
+          "Dagon",
+          "Molech",
+          "Baal"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the land do to its inhabitants?",
+        "choices": [
+          "It hid them",
+          "It vomited them out",
+          "It fed them"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "Which part of the field was not to be fully reaped?",
+        "choices": [
+          "The center",
+          "The corners",
+          "The first rows"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How were they told to love their neighbor?",
+        "choices": [
+          "As a king",
+          "As a stranger",
+          "As themselves"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Before whom were they to rise up?",
+        "choices": [
+          "The soldier",
+          "The gray head",
+          "The rich man"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "What was the penalty for giving one's offspring to Molech?",
+        "choices": [
+          "Death",
+          "A fine",
+          "Exile for a year"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With what was the promised land said to flow?",
+        "choices": [
+          "Wine and oil",
+          "Milk and honey",
+          "Silver and gold"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How was a medium or wizard to be put to death?",
+        "choices": [
+          "By stoning",
+          "By the sword",
+          "By fire"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "What was the high priest not to do with his clothes?",
+        "choices": [
+          "Tear them",
+          "Wash them",
+          "Lend them"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were priests not to shave off?",
+        "choices": [
+          "Their eyebrows",
+          "The hair of their arms",
+          "The corners of their beards"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom was the high priest to marry?",
+        "choices": [
+          "A virgin",
+          "A widow",
+          "A foreigner"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "What was not to be killed on the same day as an animal?",
+        "choices": [
+          "Its mate",
+          "Its herd",
+          "Its young"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long was a newborn animal to stay with its mother?",
+        "choices": [
+          "One day",
+          "Forty days",
+          "Seven days"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was not to eat of the holy thing?",
+        "choices": [
+          "A priest's servant",
+          "A priest's son",
+          "A stranger"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "On what day of the first month is Yahweh's Passover?",
+        "choices": [
+          "The first",
+          "The tenth",
+          "The fourteenth"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What were they to live in for seven days?",
+        "choices": [
+          "Booths",
+          "Caves",
+          "Stone houses"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the first day of the seventh month marked by?",
+        "choices": [
+          "The lighting of lamps",
+          "The shearing of sheep",
+          "The blowing of trumpets"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "How many cakes were baked from fine flour?",
+        "choices": [
+          "Seven",
+          "Twelve",
+          "Ten"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was the penalty for blaspheming Yahweh's name?",
+        "choices": [
+          "Forty lashes",
+          "A fine of silver",
+          "Death by stoning"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was to eat the bread?",
+        "choices": [
+          "The poor",
+          "Aaron and his sons",
+          "The elders of Israel"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "Which year was to be a jubilee?",
+        "choices": [
+          "The seventh",
+          "The hundredth",
+          "The fiftieth"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the land to have in the seventh year?",
+        "choices": [
+          "A Sabbath of rest",
+          "A double harvest",
+          "A new owner"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was sounded on the Day of Atonement?",
+        "choices": [
+          "A bell",
+          "A drum",
+          "A loud trumpet"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 26,
+    "questions": [
+      {
+        "question": "How many would five of them chase?",
+        "choices": [
+          "One hundred",
+          "Ten",
+          "One thousand"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What would the sky be like if they did not listen?",
+        "choices": [
+          "Water",
+          "Iron",
+          "Fire"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many women would bake bread in one oven?",
+        "choices": [
+          "Two",
+          "Fifty",
+          "Ten"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 27,
+    "questions": [
+      {
+        "question": "What was the valuation of a male from twenty to sixty years old?",
+        "choices": [
+          "Thirty shekels of silver",
+          "Ten shekels of silver",
+          "Fifty shekels of silver"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What part of the land's produce belonged to Yahweh?",
+        "choices": [
+          "The half",
+          "The third",
+          "The tithe"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where were these commandments given to Moses?",
+        "choices": [
+          "Mount Nebo",
+          "The plains of Moab",
+          "Mount Sinai"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

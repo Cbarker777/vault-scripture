@@ -1,0 +1,130 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Whom did Yahweh say he loved?",
+        "choices": [
+          "Jacob",
+          "Esau",
+          "Laban"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which animals did they offer?",
+        "choices": [
+          "The blind, lame, and sick",
+          "The youngest and strongest",
+          "Only doves"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what did he give Esau's heritage?",
+        "choices": [
+          "The kings of Moab",
+          "The sons of Levi",
+          "The jackals of the wilderness"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "With whom was Yahweh's covenant?",
+        "choices": [
+          "Levi",
+          "Judah",
+          "Joseph"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does Yahweh say he hates?",
+        "choices": [
+          "Divorce",
+          "Silence",
+          "Feasting"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With what do they cover Yahweh's altar?",
+        "choices": [
+          "Tears",
+          "Gold",
+          "Flowers"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "To what is he compared, besides a refiner's fire?",
+        "choices": [
+          "Launderer's soap",
+          "A potter's wheel",
+          "A shepherd's staff"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What are they told to bring into the storehouse?",
+        "choices": [
+          "The whole tithe",
+          "Their weapons",
+          "Their firstborn"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was written before him?",
+        "choices": [
+          "A book of memory",
+          "A song of victory",
+          "A list of kings"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What will arise with healing in its wings?",
+        "choices": [
+          "The dove of peace",
+          "The sun of righteousness",
+          "The eagle of heaven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which prophet will be sent?",
+        "choices": [
+          "Elisha",
+          "Elijah",
+          "Moses"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does the coming day burn as?",
+        "choices": [
+          "A candle",
+          "A furnace",
+          "A star"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

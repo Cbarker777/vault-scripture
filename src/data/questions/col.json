@@ -1,0 +1,130 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "From whom did they learn the Good News?",
+        "choices": [
+          "Epaphras",
+          "Onesimus",
+          "Demas"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Of whom is he the image?",
+        "choices": [
+          "Adam",
+          "The invisible God",
+          "Moses"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Of what is he the head?",
+        "choices": [
+          "The body",
+          "The city",
+          "The army"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "To what was the handwriting in ordinances nailed?",
+        "choices": [
+          "The cross",
+          "The door",
+          "The altar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "For whom else did Paul struggle?",
+        "choices": [
+          "Those at Laodicea",
+          "Those at Rome",
+          "Those at Athens"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "By what are they not to be robbed?",
+        "choices": [
+          "Thieves and robbers",
+          "Philosophy and vain deceit",
+          "Taxes and tolls"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "On what are they to set their mind?",
+        "choices": [
+          "Things that are above",
+          "Things of the earth",
+          "Things of the past"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the bond of perfection?",
+        "choices": [
+          "Knowledge",
+          "Law",
+          "Love"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom are children told to obey?",
+        "choices": [
+          "Their teachers",
+          "Their parents",
+          "Their kings"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What is Luke called?",
+        "choices": [
+          "The faithful scribe",
+          "The strong soldier",
+          "The beloved physician"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was sent together with Tychicus?",
+        "choices": [
+          "Demas",
+          "Onesimus",
+          "Mark"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what is their speech to be seasoned?",
+        "choices": [
+          "Honey",
+          "Fire",
+          "Salt"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

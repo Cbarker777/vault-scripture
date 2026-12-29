@@ -1,0 +1,98 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "With whom will the Lord Jesus be revealed from heaven?",
+        "choices": [
+          "The prophets",
+          "His mighty angels",
+          "The twelve apostles"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What grows exceedingly among them?",
+        "choices": [
+          "Their city",
+          "Their faith",
+          "Their wealth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "In what will he be revealed?",
+        "choices": [
+          "Heavy rain",
+          "Flaming fire",
+          "Thick darkness"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Who is to be revealed?",
+        "choices": [
+          "The king of Rome",
+          "The new prophet",
+          "The man of sin"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where does he sit?",
+        "choices": [
+          "On a mountain",
+          "In the temple of God",
+          "In the city gate"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What are they told to hold to?",
+        "choices": [
+          "The traditions they were taught",
+          "Their swords",
+          "Their fields"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Who is not to eat?",
+        "choices": [
+          "Anyone who is a stranger",
+          "Anyone who will not work",
+          "Anyone who is late"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How is every letter of Paul marked?",
+        "choices": [
+          "With the greeting in his own hand",
+          "With a wax seal",
+          "With a red cord"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How did Paul work so as not to burden them?",
+        "choices": [
+          "Only in summer",
+          "On the Sabbath",
+          "Night and day"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

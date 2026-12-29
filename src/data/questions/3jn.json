@@ -1,0 +1,34 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "To whom is the letter written?",
+        "choices": [
+          "Demetrius",
+          "Gaius",
+          "Diotrephes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who loves to be first among them?",
+        "choices": [
+          "Demetrius",
+          "Diotrephes",
+          "Gaius"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who has the testimony of all?",
+        "choices": [
+          "Diotrephes",
+          "Philemon",
+          "Demetrius"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

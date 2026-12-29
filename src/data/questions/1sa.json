@@ -1,20 +1,992 @@
 [
   {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What did Hannah name her son?",
+        "choices": [
+          "Saul",
+          "Samuel",
+          "Eli"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Why did Eli think Hannah was drunk?",
+        "choices": [
+          "Only her lips moved and no voice was heard",
+          "She fell asleep",
+          "She was singing loudly"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the name of Elkanah's other wife?",
+        "choices": [
+          "Abigail",
+          "Peninnah",
+          "Ahinoam"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What did Samuel's mother bring him each year?",
+        "choices": [
+          "A basket of figs",
+          "A little robe",
+          "A pair of sandals"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which two sons of Eli would die in one day?",
+        "choices": [
+          "Hophni and Phinehas",
+          "Nadab and Abihu",
+          "Joel and Abijah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the priest's servant bring while the meat was boiling?",
+        "choices": [
+          "A three-pronged fork",
+          "A silver bowl",
+          "A long knife"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "To whom did Samuel run when he was called?",
+        "choices": [
+          "His father",
+          "Elkanah's servant",
+          "Eli"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which time was Samuel called when Eli understood it was Yahweh?",
+        "choices": [
+          "The third",
+          "The first",
+          "The seventh"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was Samuel lying down?",
+        "choices": [
+          "In Yahweh's temple",
+          "In his mother's house",
+          "In the field"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What did the Philistines capture?",
+        "choices": [
+          "The city of Shiloh",
+          "King Saul",
+          "God's ark"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How did Eli die?",
+        "choices": [
+          "He was killed in battle",
+          "He fell backward and broke his neck",
+          "He was struck by lightning"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was Phinehas's son named?",
+        "choices": [
+          "Obed",
+          "Ichabod",
+          "Samuel"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "In whose house was the ark set?",
+        "choices": [
+          "Molech's",
+          "Dagon's",
+          "Baal's"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was cut off from the fallen idol?",
+        "choices": [
+          "Its feet",
+          "Its head and hands",
+          "Its crown"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what were the people of Ashdod struck?",
+        "choices": [
+          "Blindness",
+          "Tumors",
+          "Leprosy"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "How many golden tumors were sent as a trespass offering?",
+        "choices": [
+          "Seven",
+          "Five",
+          "Twelve"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What pulled the new cart?",
+        "choices": [
+          "Two milk cows",
+          "Two horses",
+          "Two donkeys"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To which town did the cart go?",
+        "choices": [
+          "Bethlehem",
+          "Gilgal",
+          "Beth Shemesh"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "How long did the ark stay in Kiriath Jearim?",
+        "choices": [
+          "Seven months",
+          "Twenty years",
+          "Forty years"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Samuel name the stone he set up?",
+        "choices": [
+          "Bethel",
+          "Ebenezer",
+          "Gilgal"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what did Yahweh confuse the Philistines?",
+        "choices": [
+          "Thunder",
+          "Darkness",
+          "Hail"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What did the elders ask Samuel for?",
+        "choices": [
+          "A king",
+          "A temple",
+          "A treaty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were the names of Samuel's sons?",
+        "choices": [
+          "Hophni and Phinehas",
+          "Jonathan and Ishvi",
+          "Joel and Abijah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Samuel's sons take?",
+        "choices": [
+          "Bribes",
+          "Land",
+          "Idols"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What was Saul sent to look for?",
+        "choices": [
+          "His brother's sheep",
+          "His father's donkeys",
+          "A lost servant"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How did Saul compare in height to the people?",
+        "choices": [
+          "He was taller from his shoulders upward",
+          "He was shorter than most",
+          "He was the same height"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the name of Saul's father?",
+        "choices": [
+          "Jesse",
+          "Ner",
+          "Kish"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What did Samuel pour on Saul's head?",
+        "choices": [
+          "Water",
+          "Oil",
+          "Wine"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where was Saul hiding when he was chosen king?",
+        "choices": [
+          "Among the baggage",
+          "In a cave",
+          "In the temple"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Saul do when he met the band of prophets?",
+        "choices": [
+          "He fled",
+          "He fought them",
+          "He prophesied"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "What did Nahash the Ammonite want to gouge out?",
+        "choices": [
+          "Their teeth",
+          "Their gates",
+          "Their right eyes"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Saul cut in pieces and send through Israel?",
+        "choices": [
+          "His robe",
+          "A yoke of oxen",
+          "A scroll"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did the people make Saul king?",
+        "choices": [
+          "Hebron",
+          "Gilgal",
+          "Shiloh"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "What did Samuel ask Yahweh to send?",
+        "choices": [
+          "Fire",
+          "Thunder and rain",
+          "An earthquake"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Samuel ask whether he had taken?",
+        "choices": [
+          "A field or a house",
+          "An ox or a donkey",
+          "A sword or a shield"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What harvest was it on that day?",
+        "choices": [
+          "Barley",
+          "Grapes",
+          "Wheat"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "What did Saul offer without waiting for Samuel?",
+        "choices": [
+          "The burnt offering",
+          "The Passover lamb",
+          "The first fruits"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What kind of man did Yahweh seek?",
+        "choices": [
+          "A man after his own heart",
+          "A mighty warrior",
+          "A wise judge"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom could Israel not find in its land?",
+        "choices": [
+          "A shepherd",
+          "A smith",
+          "A scribe"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "What did Jonathan eat during the oath?",
+        "choices": [
+          "Bread",
+          "Figs",
+          "Honey"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who rescued Jonathan from death?",
+        "choices": [
+          "The people",
+          "Samuel",
+          "His armor bearer"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who climbed up with Jonathan against the garrison?",
+        "choices": [
+          "David",
+          "His armor bearer",
+          "Abner"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "Which king did Saul spare?",
+        "choices": [
+          "Agag",
+          "Nahash",
+          "Achish"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Samuel hear that showed Saul had disobeyed?",
+        "choices": [
+          "Bleating sheep and lowing cattle",
+          "Trumpets",
+          "Weeping"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What tore when Samuel turned to leave?",
+        "choices": [
+          "The tent",
+          "A scroll",
+          "His robe"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "To whose house was Samuel sent to find a king?",
+        "choices": [
+          "Jesse's",
+          "Kish's",
+          "Ner's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was David doing when Samuel asked for him?",
+        "choices": [
+          "Playing the harp",
+          "Keeping the sheep",
+          "Fighting the Philistines"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did David play for Saul?",
+        "choices": [
+          "The flute",
+          "The trumpet",
+          "The harp"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
     "chapter": 17,
     "questions": [
       {
         "question": "What weapon did David use to strike down Goliath?",
-        "choices": ["A sword", "A spear", "A sling and a stone"],
+        "choices": [
+          "A sword",
+          "A spear",
+          "A sling and a stone"
+        ],
         "correctIndex": 2
       },
       {
         "question": "What was David's occupation before the battle?",
-        "choices": ["Shepherd", "Soldier", "Priest"],
+        "choices": [
+          "Shepherd",
+          "Soldier",
+          "Priest"
+        ],
         "correctIndex": 0
       },
       {
         "question": "What did David do with Goliath's head after killing him?",
-        "choices": ["Buried it", "Brought it to Jerusalem", "Left it on the battlefield"],
+        "choices": [
+          "Buried it",
+          "Brought it to Jerusalem",
+          "Left it on the battlefield"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "What did Jonathan give David?",
+        "choices": [
+          "His robe and armor",
+          "His horse",
+          "His ring"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which daughter of Saul did David marry?",
+        "choices": [
+          "Michal",
+          "Merab",
+          "Abigail"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Saul throw at David?",
+        "choices": [
+          "A stone",
+          "A spear",
+          "A cup"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "How did Michal help David escape?",
+        "choices": [
+          "She hid him in a well",
+          "She let him down through the window",
+          "She dressed him as a servant"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Michal put in David's bed?",
+        "choices": [
+          "A log",
+          "The teraphim",
+          "A bundle of straw"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To whom did David flee at Ramah?",
+        "choices": [
+          "Jonathan",
+          "Samuel",
+          "Ahimelech"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "How many arrows did Jonathan say he would shoot?",
+        "choices": [
+          "One",
+          "Three",
+          "Seven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which feast was the king to eat at the next day?",
+        "choices": [
+          "The Passover",
+          "The new moon",
+          "The harvest"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Saul throw at Jonathan?",
+        "choices": [
+          "A cup",
+          "His spear",
+          "A chair"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "Whose sword did Ahimelech give David?",
+        "choices": [
+          "Goliath's",
+          "Saul's",
+          "Jonathan's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What bread did the priest give David?",
+        "choices": [
+          "Holy bread",
+          "Barley cakes",
+          "Moldy bread"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How did David act before Achish?",
+        "choices": [
+          "He boasted of victories",
+          "He pretended to be insane",
+          "He refused to speak"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "In which cave did David hide?",
+        "choices": [
+          "Machpelah",
+          "En Gedi",
+          "Adullam"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who killed the priests of Nob?",
+        "choices": [
+          "Abner",
+          "Joab",
+          "Doeg"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which priest's son escaped to David?",
+        "choices": [
+          "Zadok",
+          "Abiathar",
+          "Eleazar"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "Which city were the Philistines attacking?",
+        "choices": [
+          "Keilah",
+          "Jabesh",
+          "Hebron"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who came to David in the woods and strengthened him?",
+        "choices": [
+          "Samuel",
+          "Jonathan",
+          "Abigail"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Why did Saul stop pursuing David?",
+        "choices": [
+          "He fell ill",
+          "The Philistines had raided the land",
+          "Samuel ordered him to"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "What did David cut off?",
+        "choices": [
+          "The skirt of Saul's robe",
+          "Saul's hair",
+          "Saul's belt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In which wilderness was David?",
+        "choices": [
+          "Sinai",
+          "Shur",
+          "En Gedi"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To what did David compare himself?",
+        "choices": [
+          "A dead dog and a flea",
+          "A lion and a bear",
+          "A sheep and a goat"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "Who was Abigail's husband?",
+        "choices": [
+          "Achish",
+          "Nabal",
+          "Doeg"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who died and was buried at Ramah?",
+        "choices": [
+          "Jesse",
+          "Saul",
+          "Samuel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long after did Yahweh strike Nabal?",
+        "choices": [
+          "One year",
+          "Three months",
+          "About ten days"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 26,
+    "questions": [
+      {
+        "question": "What did David take from beside Saul's head?",
+        "choices": [
+          "The spear and the jar of water",
+          "The crown and robe",
+          "The sword and shield"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who went down with David to Saul's camp?",
+        "choices": [
+          "Joab",
+          "Abishai",
+          "Jonathan"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom did David mock for not guarding the king?",
+        "choices": [
+          "Abner",
+          "Doeg",
+          "Achish"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 27,
+    "questions": [
+      {
+        "question": "Which city did Achish give David?",
+        "choices": [
+          "Gath",
+          "Ziklag",
+          "Ashdod"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How long did David live in the Philistines' country?",
+        "choices": [
+          "A year and four months",
+          "Seven years",
+          "Forty days"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many men passed over with David?",
+        "choices": [
+          "Four hundred",
+          "Three thousand",
+          "Six hundred"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 28,
+    "questions": [
+      {
+        "question": "Where did the medium Saul visited live?",
+        "choices": [
+          "Gibeah",
+          "Endor",
+          "Ramah"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom did the woman bring up?",
+        "choices": [
+          "Moses",
+          "Samuel",
+          "Kish"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How did Saul go to the woman?",
+        "choices": [
+          "With his army",
+          "In disguise",
+          "In his royal robes"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 29,
+    "questions": [
+      {
+        "question": "Who demanded that David be sent back?",
+        "choices": [
+          "The elders of Judah",
+          "The princes of the Philistines",
+          "Saul's servants"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who told David to go back in peace?",
+        "choices": [
+          "Abner",
+          "Nabal",
+          "Achish"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "When did David set out to return?",
+        "choices": [
+          "At midnight",
+          "After seven days",
+          "Early in the morning"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 30,
+    "questions": [
+      {
+        "question": "Who had raided Ziklag?",
+        "choices": [
+          "The Moabites",
+          "The Edomites",
+          "The Amalekites"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which two wives of David were taken captive?",
+        "choices": [
+          "Michal and Merab",
+          "Bathsheba and Abishag",
+          "Ahinoam and Abigail"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many men stayed behind at the brook Besor?",
+        "choices": [
+          "Four hundred",
+          "Two hundred",
+          "Six hundred"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 31,
+    "questions": [
+      {
+        "question": "How did Saul die?",
+        "choices": [
+          "He was hit by a stone",
+          "He drowned",
+          "He fell on his own sword"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which sons of Saul were killed?",
+        "choices": [
+          "Ishbosheth and Mephibosheth",
+          "Joel and Abijah",
+          "Jonathan, Abinadab, and Malchishua"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where was Saul's body fastened?",
+        "choices": [
+          "The gate of Gath",
+          "The wall of Beth Shan",
+          "A tree in Gilboa"
+        ],
         "correctIndex": 1
       }
     ]

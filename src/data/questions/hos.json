@@ -1,0 +1,450 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Whom did Hosea marry?",
+        "choices": [
+          "Ruhamah",
+          "Huldah",
+          "Gomer"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the first son named?",
+        "choices": [
+          "Loammi",
+          "Ephraim",
+          "Jezreel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whose son was Hosea?",
+        "choices": [
+          "Amittai's",
+          "Pethuel's",
+          "Beeri's"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What will the valley of Achor become?",
+        "choices": [
+          "A door of hope",
+          "A place of tears",
+          "A field of wheat"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did she not know Yahweh gave her?",
+        "choices": [
+          "A house and a field",
+          "A crown and a ring",
+          "Grain, new wine, and oil"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To whom did she burn incense?",
+        "choices": [
+          "The stars",
+          "The Baals",
+          "The kings"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "How much silver did he pay for her?",
+        "choices": [
+          "Fifteen pieces",
+          "Thirty pieces",
+          "Seventeen pieces"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Without whom will Israel live many days?",
+        "choices": [
+          "Father and mother",
+          "Sheep and oxen",
+          "King and prince"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What grain did he also pay?",
+        "choices": [
+          "Barley",
+          "Wheat",
+          "Millet"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "For lack of what are the people destroyed?",
+        "choices": [
+          "Bread",
+          "Knowledge",
+          "Water"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what has Israel behaved stubbornly?",
+        "choices": [
+          "A stubborn heifer",
+          "A wild donkey",
+          "A mule"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What do the people consult?",
+        "choices": [
+          "Their fathers",
+          "Their king",
+          "Their wooden idol"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "To Ephraim, Yahweh is like what?",
+        "choices": [
+          "A lamp",
+          "A shield",
+          "A moth"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To which land did Ephraim go for help?",
+        "choices": [
+          "Egypt",
+          "Assyria",
+          "Edom"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To the house of Judah, Yahweh will be like what?",
+        "choices": [
+          "A dove",
+          "A gentle rain",
+          "A young lion"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "To what is their love compared?",
+        "choices": [
+          "A burning lamp",
+          "A morning cloud",
+          "A deep river"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does Yahweh desire instead of sacrifice?",
+        "choices": [
+          "Mercy",
+          "Gold",
+          "Songs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "On which day will he raise them up?",
+        "choices": [
+          "The seventh",
+          "The third",
+          "The tenth"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "What is Ephraim called?",
+        "choices": [
+          "A cup without wine",
+          "A pancake not turned over",
+          "A bow without a string"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which bird is Ephraim like?",
+        "choices": [
+          "A proud eagle",
+          "A noisy raven",
+          "An easily deceived dove"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To what are the adulterers compared?",
+        "choices": [
+          "A dog in the street",
+          "An oven heated by the baker",
+          "A river in flood"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "They sow the wind and reap what?",
+        "choices": [
+          "The whirlwind",
+          "The harvest",
+          "The thorns"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which idol has been thrown off?",
+        "choices": [
+          "Judah's serpent",
+          "Dan's lion",
+          "Samaria's calf"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which animal wandering alone is mentioned?",
+        "choices": [
+          "A wolf",
+          "A lost sheep",
+          "A wild donkey"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "Like what did Yahweh find Israel?",
+        "choices": [
+          "Grapes in the wilderness",
+          "Water in a well",
+          "Gold in a field"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the prophet called?",
+        "choices": [
+          "A king",
+          "A fool",
+          "A hero"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To where will Ephraim return?",
+        "choices": [
+          "Egypt",
+          "Moab",
+          "Edom"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What is Israel called?",
+        "choices": [
+          "A dry branch",
+          "A luxuriant vine",
+          "A tall palm"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What are they told to sow for themselves?",
+        "choices": [
+          "Wheat",
+          "Barley",
+          "Righteousness"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is Ephraim called?",
+        "choices": [
+          "A wild goat",
+          "An old lion",
+          "A trained heifer"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "Out of which land did Yahweh call his son?",
+        "choices": [
+          "Babylon",
+          "Egypt",
+          "Midian"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what did he draw them?",
+        "choices": [
+          "Chains of iron",
+          "Cords of a man, with ties of love",
+          "Hooks and nets"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like which city does he ask how he can make Israel?",
+        "choices": [
+          "Jericho",
+          "Tyre",
+          "Admah"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "What does Ephraim feed on?",
+        "choices": [
+          "The grass",
+          "The wind",
+          "The bread of tears"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whose heel did he take in the womb?",
+        "choices": [
+          "His father's",
+          "His mother's",
+          "His brother's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "For what did Israel serve?",
+        "choices": [
+          "A field",
+          "A crown",
+          "A wife"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "To which of these are they compared?",
+        "choices": [
+          "The morning mist",
+          "The noonday sun",
+          "The evening star"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like which animal robbed of her cubs will he meet them?",
+        "choices": [
+          "A lion",
+          "A wolf",
+          "A bear"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Yahweh give in his anger?",
+        "choices": [
+          "A famine",
+          "A king",
+          "A sword"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "What will Yahweh be to Israel?",
+        "choices": [
+          "Like the sun",
+          "Like the wind",
+          "Like the dew"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Like which flower will he blossom?",
+        "choices": [
+          "The rose",
+          "The almond",
+          "The lily"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who won't save them?",
+        "choices": [
+          "Assyria",
+          "Judah",
+          "Gilead"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Over how many provinces did Ahasuerus reign?",
+        "choices": [
+          "127",
+          "70",
+          "12"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who refused to come at the king's command?",
+        "choices": [
+          "Esther",
+          "Vashti",
+          "Zeresh"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many days did the king show his riches?",
+        "choices": [
+          "7",
+          "180",
+          "40"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "By what other name was Esther known?",
+        "choices": [
+          "Hadassah",
+          "Vashti",
+          "Huldah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which two men sought to kill the king?",
+        "choices": [
+          "Haman and Harbona",
+          "Memucan and Hegai",
+          "Bigthan and Teresh"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whose daughter was Esther?",
+        "choices": [
+          "Abihail's",
+          "Mordecai's",
+          "Jair's"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Who would not bow to Haman?",
+        "choices": [
+          "Mordecai",
+          "Hegai",
+          "Harbona"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was cast before Haman to choose a day?",
+        "choices": [
+          "Pur, the lot",
+          "A net",
+          "A stone"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many talents of silver did Haman offer?",
+        "choices": [
+          "Ten thousand",
+          "One hundred",
+          "Seven"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What did Mordecai put on?",
+        "choices": [
+          "Royal robes",
+          "Armor",
+          "Sackcloth with ashes"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many days did Esther ask the Jews to fast?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Forty"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the king hold out so a person might live?",
+        "choices": [
+          "The golden scepter",
+          "His ring",
+          "His sword"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "To what did Esther invite the king and Haman?",
+        "choices": [
+          "A banquet",
+          "A hunt",
+          "A wedding"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How high was the gallows to be?",
+        "choices": [
+          "Fifty cubits",
+          "Ten cubits",
+          "One hundred cubits"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the name of Haman's wife?",
+        "choices": [
+          "Zeresh",
+          "Vashti",
+          "Jael"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "What was read to the king when he could not sleep?",
+        "choices": [
+          "The records of the chronicles",
+          "A song",
+          "A letter from Haman"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who led Mordecai through the city on horseback?",
+        "choices": [
+          "Haman",
+          "Hegai",
+          "The king"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Haman suggest the honored man wear?",
+        "choices": [
+          "Royal clothing",
+          "Armor",
+          "White linen"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "Whom did Esther name as the enemy?",
+        "choices": [
+          "Bigthan",
+          "Haman",
+          "Memucan"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What happened to Haman?",
+        "choices": [
+          "He was exiled",
+          "He was hanged on the gallows he prepared",
+          "He was pardoned"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who told the king about the gallows?",
+        "choices": [
+          "Mordecai",
+          "Harbonah",
+          "Hegai"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What did the king give Mordecai?",
+        "choices": [
+          "His horse",
+          "His ring",
+          "His crown"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the king give Esther?",
+        "choices": [
+          "A province",
+          "A golden throne",
+          "The house of Haman"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What colors were Mordecai's royal clothes?",
+        "choices": [
+          "Blue and white",
+          "Red and black",
+          "Green and gold"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "How many sons of Haman were killed?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Ten"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What were the days called?",
+        "choices": [
+          "Passover",
+          "Pentecost",
+          "Purim"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What were they to send one another?",
+        "choices": [
+          "Letters",
+          "Weapons",
+          "Portions"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What did King Ahasuerus lay on the land?",
+        "choices": [
+          "A tribute",
+          "A curse",
+          "A blessing"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What rank did Mordecai hold?",
+        "choices": [
+          "Captain of the guard",
+          "High priest",
+          "Next to the king"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In which kings' book were these acts written?",
+        "choices": [
+          "Media and Persia",
+          "Judah and Israel",
+          "Babylon and Egypt"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

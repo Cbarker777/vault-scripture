@@ -9,6 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "ingest:bible": "tsx scripts/ingest-bible.ts",
+    "build:questions": "tsx scripts/build-questions.ts",
     "test": "vitest run"
   },
   "dependencies": {

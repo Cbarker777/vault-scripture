@@ -1,0 +1,12 @@
+1:1|Who sends the letter with Paul?|Timothy|Silas|Luke
+1:21|What does Paul say it is to die?|Gain|Loss|Fear
+1:13|To which guard had Paul's bonds become known?|The palace guard|The temple guard|The city gate guard
+2:25|Whom did Paul send back to them?|Epaphroditus|Tychicus|Demas
+2:7|Whose form did Christ take?|A servant's|A king's|An angel's
+2:10|What should every knee do at the name of Jesus?|Bow|Run|Tremble
+3:5|On which day was Paul circumcised?|The eighth|The first|The thirtieth
+3:20|Where is their citizenship?|In heaven|In Rome|In Philippi
+3:14|Toward what does Paul press on?|The goal|The city|The sea
+4:2|Which two women are urged to think the same way?|Euodia and Syntyche|Lois and Eunice|Mary and Martha
+4:16|To where had they sent once and again to Paul's need?|Thessalonica|Athens|Corinth
+4:22|From whose household do saints send greetings?|Caesar's|Herod's|Chloe's

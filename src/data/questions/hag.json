@@ -1,0 +1,66 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "In what kind of houses were the people living?",
+        "choices": [
+          "Paneled houses",
+          "Tents",
+          "Caves"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Into what does the worker put his wages?",
+        "choices": [
+          "A bag with holes",
+          "A locked chest",
+          "A clay jar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was governor of Judah?",
+        "choices": [
+          "Ezra",
+          "Zerubbabel",
+          "Joshua"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What does Yahweh say are his?",
+        "choices": [
+          "The silver and the gold",
+          "The horses and chariots",
+          "The hills and valleys"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what will Zerubbabel be made?",
+        "choices": [
+          "A strong tower",
+          "A signet ring",
+          "A burning lamp"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what were they struck?",
+        "choices": [
+          "Locusts, frogs, and lice",
+          "Blight, mildew, and hail",
+          "Fire, sword, and famine"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

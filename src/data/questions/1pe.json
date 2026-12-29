@@ -1,0 +1,162 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "To the chosen ones living in which of these places is this written?",
+        "choices": [
+          "Rome and Spain",
+          "Pontus and Galatia",
+          "Egypt and Ethiopia"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what is all flesh compared?",
+        "choices": [
+          "Sand",
+          "Grass",
+          "Smoke"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what is Christ compared?",
+        "choices": [
+          "A faultless and pure lamb",
+          "A lion of the forest",
+          "A shining star"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What are they to long for as newborn babies?",
+        "choices": [
+          "Rest and sleep",
+          "Honey from the rock",
+          "The pure milk of the Word"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "As what are they built up as a spiritual house?",
+        "choices": [
+          "Strong beams",
+          "Living stones",
+          "Golden pillars"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what were they going astray?",
+        "choices": [
+          "Sheep",
+          "Ships",
+          "Birds"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Whom did Sarah obey?",
+        "choices": [
+          "Isaac",
+          "Pharaoh",
+          "Abraham"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many souls were saved through water in Noah's day?",
+        "choices": [
+          "Seven",
+          "Eight",
+          "Twelve"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who are to live with their wives according to knowledge?",
+        "choices": [
+          "Servants",
+          "Husbands",
+          "Elders"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What does love cover?",
+        "choices": [
+          "A great debt",
+          "A multitude of sins",
+          "The whole earth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What are they to be to one another without grumbling?",
+        "choices": [
+          "Silent",
+          "Strict",
+          "Hospitable"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "As what is one not to be ashamed to suffer?",
+        "choices": [
+          "A thief",
+          "A Christian",
+          "A Roman"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "Like what does the devil walk around?",
+        "choices": [
+          "A hungry wolf",
+          "A silent snake",
+          "A roaring lion"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Through whom did Peter write?",
+        "choices": [
+          "Timothy",
+          "Silvanus",
+          "Tertius"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What are the elders told to shepherd?",
+        "choices": [
+          "The kings of the earth",
+          "The flock of God",
+          "The young men"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

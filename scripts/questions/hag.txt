@@ -1,0 +1,6 @@
+1:4|In what kind of houses were the people living?|Paneled houses|Tents|Caves
+1:6|Into what does the worker put his wages?|A bag with holes|A locked chest|A clay jar
+1:1|Who was governor of Judah?|Zerubbabel|Ezra|Joshua
+2:8|What does Yahweh say are his?|The silver and the gold|The horses and chariots|The hills and valleys
+2:23|Like what will Zerubbabel be made?|A signet ring|A strong tower|A burning lamp
+2:17|With what were they struck?|Blight, mildew, and hail|Locusts, frogs, and lice|Fire, sword, and famine

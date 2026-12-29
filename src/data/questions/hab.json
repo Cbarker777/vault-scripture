@@ -1,0 +1,98 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Whom does Yahweh raise up?",
+        "choices": [
+          "The Egyptians",
+          "The Chaldeans",
+          "The Philistines"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Than what are their horses swifter?",
+        "choices": [
+          "Eagles",
+          "Leopards",
+          "Lions"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what are men made?",
+        "choices": [
+          "The sheep of the field",
+          "The birds of the sky",
+          "The fish of the sea"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Where will he stand?",
+        "choices": [
+          "At the altar",
+          "In the river",
+          "At his watch"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "By what will the righteous live?",
+        "choices": [
+          "His sword",
+          "His riches",
+          "His faith"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "On what was the vision to be written?",
+        "choices": [
+          "Walls",
+          "Tablets",
+          "Skins"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "From where did God come?",
+        "choices": [
+          "Egypt",
+          "Teman",
+          "Babylon"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whose feet are his made like?",
+        "choices": [
+          "A lion's",
+          "A deer's",
+          "A horse's"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which tree may not flourish?",
+        "choices": [
+          "The cedar",
+          "The fig tree",
+          "The palm"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

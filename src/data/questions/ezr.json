@@ -1,0 +1,322 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Which king made the proclamation to rebuild the house?",
+        "choices": [
+          "Darius",
+          "Cyrus",
+          "Nebuchadnezzar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To whom were the temple vessels counted out?",
+        "choices": [
+          "Ezra",
+          "Nehemiah",
+          "Sheshbazzar"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who had taken the vessels from Jerusalem?",
+        "choices": [
+          "Sennacherib",
+          "Nebuchadnezzar",
+          "Pharaoh"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "How many were in the whole assembly?",
+        "choices": [
+          "50,000",
+          "7,337",
+          "42,360"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "With whom did the people come back?",
+        "choices": [
+          "Ezra",
+          "Zerubbabel",
+          "Daniel"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Why were some removed from the priesthood?",
+        "choices": [
+          "Their genealogy could not be found",
+          "They were too young",
+          "They refused to work"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What did Jeshua and Zerubbabel build first?",
+        "choices": [
+          "The altar",
+          "The wall",
+          "A palace"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which feast did they keep?",
+        "choices": [
+          "The Passover",
+          "Purim",
+          "The feast of tents"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the old men do when the foundation was laid?",
+        "choices": [
+          "They left the city",
+          "They fasted",
+          "They wept with a loud voice"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "Which offer did the adversaries make?",
+        "choices": [
+          "To pay a tax",
+          "To sell wood",
+          "To help build"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To which king of Persia did the opponents write?",
+        "choices": [
+          "Cyrus",
+          "Artaxerxes",
+          "Belshazzar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Until whose reign did the work stop?",
+        "choices": [
+          "Cyrus",
+          "Darius",
+          "Ahasuerus"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "Which two prophets prophesied to the Jews?",
+        "choices": [
+          "Isaiah and Jeremiah",
+          "Amos and Hosea",
+          "Haggai and Zechariah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which governor came to question the builders?",
+        "choices": [
+          "Tattenai",
+          "Sanballat",
+          "Tobiah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "From which city's temple did Cyrus take the vessels out?",
+        "choices": [
+          "Nineveh",
+          "Susa",
+          "Babylon"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "Where was the scroll found?",
+        "choices": [
+          "Achmetha",
+          "Damascus",
+          "Jericho"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In whose sixth year was the house finished?",
+        "choices": [
+          "Cyrus",
+          "Artaxerxes",
+          "Darius"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was to be pulled from the house of anyone who altered the decree?",
+        "choices": [
+          "A beam",
+          "A door",
+          "A curtain"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "What was Ezra?",
+        "choices": [
+          "A captain of the guard",
+          "A cup bearer",
+          "A scribe skilled in the law of Moses"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long was Ezra's journey, from first month to which month?",
+        "choices": [
+          "The fifth",
+          "The third",
+          "The twelfth"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who decreed that Ezra be given what he required?",
+        "choices": [
+          "Cyrus",
+          "Darius",
+          "Artaxerxes"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What did Ezra proclaim at the river Ahava?",
+        "choices": [
+          "A feast",
+          "A fast",
+          "A race"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was Ezra ashamed to ask the king for?",
+        "choices": [
+          "Soldiers and horsemen",
+          "Silver and gold",
+          "Food and water"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom did Ezra fail to find among the people?",
+        "choices": [
+          "The sons of Judah",
+          "The craftsmen",
+          "The sons of Levi"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What did Ezra pull out when he heard the report?",
+        "choices": [
+          "His sword",
+          "A scroll",
+          "His hair"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "At what time did Ezra rise from his humiliation?",
+        "choices": [
+          "Dawn",
+          "Midnight",
+          "The evening offering"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What had the people done?",
+        "choices": [
+          "They had stolen gold",
+          "They had taken foreign wives",
+          "They had abandoned farming"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "Why were the people trembling in the open place, besides the matter itself?",
+        "choices": [
+          "The great rain",
+          "The cold wind",
+          "An earthquake"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Within how many days were the people to come to Jerusalem?",
+        "choices": [
+          "Seven",
+          "Forty",
+          "Three"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who told Ezra there was hope for Israel?",
+        "choices": [
+          "Zerubbabel",
+          "Haggai",
+          "Shecaniah"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

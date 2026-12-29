@@ -1,0 +1,770 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "From where did the messenger come to David?",
+        "choices": [
+          "Saul's camp",
+          "Jerusalem",
+          "Egypt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the messenger bring to David?",
+        "choices": [
+          "Jonathan's bow",
+          "A letter",
+          "Saul's crown and bracelet"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whose love did David call wonderful?",
+        "choices": [
+          "Saul's",
+          "Jonathan's",
+          "Abner's"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Over which people was David anointed king in Hebron?",
+        "choices": [
+          "Benjamin",
+          "Ephraim",
+          "Judah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which son of Saul did Abner make king?",
+        "choices": [
+          "Mephibosheth",
+          "Jonathan",
+          "Ishbosheth"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which man was as light of foot as a wild gazelle?",
+        "choices": [
+          "Joab",
+          "Asahel",
+          "Abishai"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Who killed Abner?",
+        "choices": [
+          "David",
+          "Ishbosheth",
+          "Joab"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which wife did David ask to be returned?",
+        "choices": [
+          "Abigail",
+          "Michal",
+          "Ahinoam"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did David refuse to do until the sun went down?",
+        "choices": [
+          "Sleep",
+          "Speak",
+          "Eat"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What happened to Mephibosheth when his nurse fled?",
+        "choices": [
+          "He fell and became lame",
+          "He was captured",
+          "He was lost"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which two captains served Saul's son?",
+        "choices": [
+          "Baanah and Rechab",
+          "Joab and Abishai",
+          "Hophni and Phinehas"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the killers bring to David?",
+        "choices": [
+          "The crown of Saul",
+          "The head of Ishbosheth",
+          "The sword of Goliath"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "How old was David when he began to reign?",
+        "choices": [
+          "Thirty",
+          "Twenty",
+          "Forty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which stronghold did David take?",
+        "choices": [
+          "Gath",
+          "Masada",
+          "Zion"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which king sent cedar trees to David?",
+        "choices": [
+          "Achish of Gath",
+          "Toi of Hamath",
+          "Hiram of Tyre"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "Who died after taking hold of God's ark?",
+        "choices": [
+          "Ahio",
+          "Uzzah",
+          "Obed-Edom"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "In whose house did the ark stay three months?",
+        "choices": [
+          "Abinadab's",
+          "Nathan's",
+          "Obed-Edom's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who despised David in her heart as he danced?",
+        "choices": [
+          "Michal",
+          "Abigail",
+          "Bathsheba"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "To which prophet did David speak about the ark?",
+        "choices": [
+          "Gad",
+          "Samuel",
+          "Nathan"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who would build a house for God's name?",
+        "choices": [
+          "Nathan",
+          "David's offspring",
+          "Joab"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did David say his own house was made of?",
+        "choices": [
+          "Stone",
+          "Ivory",
+          "Cedar"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "How did David decide which Moabites would live?",
+        "choices": [
+          "He measured them with a line",
+          "He cast lots",
+          "He asked their king"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was over David's army?",
+        "choices": [
+          "Joab",
+          "Abner",
+          "Benaiah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where did David put garrisons?",
+        "choices": [
+          "In Syria of Damascus",
+          "In Egypt",
+          "In Tyre"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "Whose son was Mephibosheth?",
+        "choices": [
+          "Abner's",
+          "Jonathan's",
+          "Ishbosheth's"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was the condition of Mephibosheth's feet?",
+        "choices": [
+          "He had lost one",
+          "He was lame in both",
+          "They were burned"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which servant of Saul's house told David about him?",
+        "choices": [
+          "Doeg",
+          "Hushai",
+          "Ziba"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What did Hanun do to David's servants?",
+        "choices": [
+          "He shaved half their beards and cut their garments",
+          "He put them in prison",
+          "He gave them gifts"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where did David tell the men to stay until their beards grew?",
+        "choices": [
+          "Jericho",
+          "Hebron",
+          "Bethlehem"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Of which people was Hanun king?",
+        "choices": [
+          "The Philistines",
+          "The children of Ammon",
+          "The Syrians"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "Whose wife was Bathsheba?",
+        "choices": [
+          "Joab's",
+          "Nathan's",
+          "Uriah the Hittite's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where did David order Uriah to be placed?",
+        "choices": [
+          "At the city gate",
+          "At the front of the hottest battle",
+          "In the king's house"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did Uriah sleep?",
+        "choices": [
+          "At the door of the king's house",
+          "In his own house",
+          "In a cave"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "What did the poor man in Nathan's story have?",
+        "choices": [
+          "One field",
+          "One ox",
+          "One little ewe lamb"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did David name the son Bathsheba bore after the first died?",
+        "choices": [
+          "Absalom",
+          "Solomon",
+          "Adonijah"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "On which day did the child die?",
+        "choices": [
+          "The third",
+          "The seventh",
+          "The fortieth"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "Who was Tamar's full brother?",
+        "choices": [
+          "Amnon",
+          "Adonijah",
+          "Absalom"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "During what event did Absalom's servants kill Amnon?",
+        "choices": [
+          "While he was praying",
+          "While he was merry with wine",
+          "While he was hunting"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How long did Absalom stay in Geshur?",
+        "choices": [
+          "Seven years",
+          "One year",
+          "Three years"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "From which town did Joab bring a wise woman?",
+        "choices": [
+          "Tekoa",
+          "Bethlehem",
+          "Endor"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Absalom cut every year because it was heavy?",
+        "choices": [
+          "His beard",
+          "His hair",
+          "His robe"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Absalom's servants set on fire?",
+        "choices": [
+          "The king's stable",
+          "The city gate",
+          "Joab's barley field"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "In which city was Absalom to be proclaimed king?",
+        "choices": [
+          "Jerusalem",
+          "Gibeon",
+          "Hebron"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How did David go up the Mount of Olives?",
+        "choices": [
+          "Weeping and barefoot",
+          "Riding a donkey",
+          "Singing"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom did David send back to defeat Ahithophel's counsel?",
+        "choices": [
+          "Ittai",
+          "Joab",
+          "Hushai"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "Who cursed David as he came to Bahurim?",
+        "choices": [
+          "Shimei",
+          "Ziba",
+          "Sheba"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did he throw at David?",
+        "choices": [
+          "Spears",
+          "Stones and dust",
+          "Hot coals"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where was Absalom's tent spread?",
+        "choices": [
+          "On the top of the house",
+          "At the city gate",
+          "On the Mount of Olives"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "Whose counsel did Absalom judge better than Ahithophel's?",
+        "choices": [
+          "Joab's",
+          "Zadok's",
+          "Hushai's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Ahithophel do when his counsel was not followed?",
+        "choices": [
+          "He hanged himself",
+          "He joined David",
+          "He fled to Egypt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where were Jonathan and Ahimaaz hidden?",
+        "choices": [
+          "In a haystack",
+          "In a well",
+          "In a cave"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "How was Absalom caught?",
+        "choices": [
+          "His mule threw him",
+          "He fell in a pit",
+          "His head caught in an oak"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many darts did Joab thrust into Absalom?",
+        "choices": [
+          "One",
+          "Ten",
+          "Three"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did David cry out over his son?",
+        "choices": [
+          "\"My son Absalom!\"",
+          "\"Justice is done!\"",
+          "\"Where is Joab?\""
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "Whom did David say he would make captain in place of Joab?",
+        "choices": [
+          "Amasa",
+          "Abishai",
+          "Benaiah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How old was Barzillai?",
+        "choices": [
+          "Seventy",
+          "Eighty",
+          "One hundred"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What had Mephibosheth not done since the king left?",
+        "choices": [
+          "Washed his clothes or trimmed his beard",
+          "Eaten bread",
+          "Slept in a bed"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "Who blew the trumpet and rebelled against David?",
+        "choices": [
+          "Shimei",
+          "Amasa",
+          "Sheba"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who killed Amasa?",
+        "choices": [
+          "Joab",
+          "Abishai",
+          "Sheba"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was thrown over the wall to Joab?",
+        "choices": [
+          "Sheba's head",
+          "A bag of silver",
+          "A scroll"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "How long did the famine last?",
+        "choices": [
+          "Seven years",
+          "One year",
+          "Three years"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many of Saul's descendants were handed over?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many fingers and toes did the tall man at Gath have?",
+        "choices": [
+          "Twenty",
+          "Eighteen",
+          "Twenty-four"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "What did David call Yahweh in his song?",
+        "choices": [
+          "His rock and fortress",
+          "His crown and robe",
+          "His harp and song"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "On what did Yahweh ride and fly?",
+        "choices": [
+          "An eagle",
+          "A cherub",
+          "A horse"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whose feet are David's compared to?",
+        "choices": [
+          "A lion's",
+          "An ox's",
+          "A deer's"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "What did David long to drink?",
+        "choices": [
+          "Wine from Hebron",
+          "Water from the well of Bethlehem",
+          "Milk from Gilead"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Benaiah kill in a pit in time of snow?",
+        "choices": [
+          "A bear",
+          "A giant",
+          "A lion"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many mighty men are counted in all?",
+        "choices": [
+          "Three",
+          "Twelve",
+          "Thirty-seven"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "Who reported the number of the people to the king?",
+        "choices": [
+          "Gad",
+          "Joab",
+          "Nathan"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many people died in the pestilence?",
+        "choices": [
+          "Seventy thousand",
+          "Three thousand",
+          "Twenty-four thousand"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How much did David pay for the threshing floor and oxen?",
+        "choices": [
+          "Thirty shekels of gold",
+          "Fifty shekels of silver",
+          "Nothing"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

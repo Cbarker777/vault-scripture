@@ -1,0 +1,130 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What were the names of Timothy's grandmother and mother?",
+        "choices": [
+          "Mary and Martha",
+          "Lois and Eunice",
+          "Euodia and Syntyche"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whose house often refreshed Paul?",
+        "choices": [
+          "Hermogenes'",
+          "Onesiphorus'",
+          "Titus'"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who turned away from Paul in Asia?",
+        "choices": [
+          "Phygelus and Hermogenes",
+          "Titus and Luke",
+          "Aquila and Priscilla"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "As what is Timothy to endure hardship?",
+        "choices": [
+          "A strong ox",
+          "A good soldier",
+          "A patient sailor"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which two men are named, whose word consumes like gangrene?",
+        "choices": [
+          "Hymenaeus and Philetus",
+          "Jannes and Jambres",
+          "Demas and Crescens"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who must be first to get a share of the crops?",
+        "choices": [
+          "The farmer",
+          "The king",
+          "The priest"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Who opposed Moses?",
+        "choices": [
+          "Jannes and Jambres",
+          "Dathan and Korah",
+          "Hymenaeus and Philetus"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is God-breathed and profitable?",
+        "choices": [
+          "Every song",
+          "Every Scripture",
+          "Every dream"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From when had Timothy known the sacred writings?",
+        "choices": [
+          "His marriage",
+          "His baptism",
+          "Infancy"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "Who left Paul, having loved this present world?",
+        "choices": [
+          "Demas",
+          "Luke",
+          "Mark"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Paul ask Timothy to bring?",
+        "choices": [
+          "The cloak, the books, and the parchments",
+          "Bread, wine, and oil",
+          "A sword and a lamp"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was Alexander's trade?",
+        "choices": [
+          "Tanner",
+          "Coppersmith",
+          "Tent maker"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+1:1|Over how many provinces did Ahasuerus reign?|127|70|12
+1:12|Who refused to come at the king's command?|Vashti|Esther|Zeresh
+1:4|How many days did the king show his riches?|180|7|40
+2:7|By what other name was Esther known?|Hadassah|Vashti|Huldah
+2:21|Which two men sought to kill the king?|Bigthan and Teresh|Haman and Harbona|Memucan and Hegai
+2:15|Whose daughter was Esther?|Abihail's|Mordecai's|Jair's
+3:2|Who would not bow to Haman?|Mordecai|Hegai|Harbona
+3:7|What was cast before Haman to choose a day?|Pur, the lot|A net|A stone
+3:9|How many talents of silver did Haman offer?|Ten thousand|One hundred|Seven
+4:1|What did Mordecai put on?|Sackcloth with ashes|Royal robes|Armor
+4:16|How many days did Esther ask the Jews to fast?|Three|Seven|Forty
+4:11|What did the king hold out so a person might live?|The golden scepter|His ring|His sword
+5:4|To what did Esther invite the king and Haman?|A banquet|A hunt|A wedding
+5:14|How high was the gallows to be?|Fifty cubits|Ten cubits|One hundred cubits
+5:10|What was the name of Haman's wife?|Zeresh|Vashti|Jael
+6:1|What was read to the king when he could not sleep?|The records of the chronicles|A song|A letter from Haman
+6:11|Who led Mordecai through the city on horseback?|Haman|Hegai|The king
+6:8|What did Haman suggest the honored man wear?|Royal clothing|Armor|White linen
+7:6|Whom did Esther name as the enemy?|Haman|Bigthan|Memucan
+7:10|What happened to Haman?|He was hanged on the gallows he prepared|He was exiled|He was pardoned
+7:9|Who told the king about the gallows?|Harbonah|Mordecai|Hegai
+8:2|What did the king give Mordecai?|His ring|His horse|His crown
+8:1|What did the king give Esther?|The house of Haman|A province|A golden throne
+8:15|What colors were Mordecai's royal clothes?|Blue and white|Red and black|Green and gold
+9:10|How many sons of Haman were killed?|Ten|Seven|Three
+9:26|What were the days called?|Purim|Passover|Pentecost
+9:22|What were they to send one another?|Portions|Letters|Weapons
+10:1|What did King Ahasuerus lay on the land?|A tribute|A curse|A blessing
+10:3|What rank did Mordecai hold?|Next to the king|Captain of the guard|High priest
+10:2|In which kings' book were these acts written?|Media and Persia|Judah and Israel|Babylon and Egypt

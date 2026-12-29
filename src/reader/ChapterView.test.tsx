@@ -192,6 +192,7 @@ describe("ChapterView", () => {
     fireEvent.click(screen.getByText("right1"));
     fireEvent.click(screen.getByText("right2"));
     fireEvent.click(screen.getByText("wrong3"));
+    fireEvent.click(screen.getByText("SUBMIT ANSWERS"));
 
     await act(async () => {
       fireEvent.click(screen.getByText("LOG SESSION"));
@@ -203,7 +204,7 @@ describe("ChapterView", () => {
     expect(session.reflection).toBeNull();
   });
 
-  it("fails verification on a failed comprehension check, overriding an otherwise-good reflection", async () => {
+  it("still verifies and awards XP on a good reflection after a failed comprehension check", async () => {
     loadChapterQuestions.mockResolvedValue(threeQuestions);
     render(<ChapterView book={book} chapter={chapter} />);
     await act(async () => {});
@@ -221,6 +222,7 @@ describe("ChapterView", () => {
     fireEvent.click(screen.getByText("wrong1"));
     fireEvent.click(screen.getByText("wrong2"));
     fireEvent.click(screen.getByText("right3"));
+    fireEvent.click(screen.getByText("SUBMIT ANSWERS"));
 
     await act(async () => {
       fireEvent.click(screen.getByText("LOG SESSION"));
@@ -228,7 +230,41 @@ describe("ChapterView", () => {
 
     const session = logReadingSession.mock.calls[0][0];
     expect(session.comprehensionPassed).toBe(false);
-    expect(session.verified).toBe(false);
+    expect(session.verified).toBe(true);
+    expect(session.xpAwarded).toBe(3);
+  });
+
+  it("scores a submitted check, reveals correct answers, and locks it", async () => {
+    loadChapterQuestions.mockResolvedValue(threeQuestions);
+    render(<ChapterView book={book} chapter={chapter} />);
+    await act(async () => {});
+
+    expect(screen.getByText("SUBMIT ANSWERS")).toBeDisabled();
+    fireEvent.click(screen.getByText("right1"));
+    fireEvent.click(screen.getByText("right2"));
+    expect(screen.getByText("SUBMIT ANSWERS")).toBeDisabled();
+    fireEvent.click(screen.getByText("wrong3"));
+    expect(screen.queryByText(/correct answer/)).toBeNull();
+    fireEvent.click(screen.getByText("SUBMIT ANSWERS"));
+
+    expect(screen.getByText("SCORE: 2/3 — CHECK PASSED")).toBeTruthy();
+    expect(screen.getAllByText("CORRECT")).toHaveLength(2);
+    expect(screen.getByText("INCORRECT — correct answer: right3")).toBeTruthy();
+    expect(screen.getByText("right3")).toBeDisabled();
+    expect(screen.queryByText("SUBMIT ANSWERS")).toBeNull();
+  });
+
+  it("ignores answers that were selected but never submitted", async () => {
+    loadChapterQuestions.mockResolvedValue(threeQuestions);
+    render(<ChapterView book={book} chapter={chapter} />);
+    await act(async () => {});
+
+    for (const c of ["right1", "right2", "right3"]) fireEvent.click(screen.getByText(c));
+    await act(async () => {
+      fireEvent.click(screen.getByText("LOG SESSION"));
+    });
+
+    expect(logReadingSession.mock.calls[0][0].comprehensionPassed).toBeNull();
   });
 
   it("falls back to the reflection when the comprehension check is left unanswered", async () => {

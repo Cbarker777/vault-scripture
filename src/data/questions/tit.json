@@ -1,0 +1,98 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Where did Paul leave Titus?",
+        "choices": [
+          "Cyprus",
+          "Crete",
+          "Malta"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom was Titus to appoint in every city?",
+        "choices": [
+          "Judges",
+          "Singers",
+          "Elders"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did one of their own prophets call Cretans?",
+        "choices": [
+          "Always brave",
+          "Always liars",
+          "Always poor"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What are older women to be teachers of?",
+        "choices": [
+          "That which is good",
+          "How to trade",
+          "How to sing"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To whom are servants to be in subjection?",
+        "choices": [
+          "The elders",
+          "Their own masters",
+          "The soldiers"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What are older men to be?",
+        "choices": [
+          "Rich and powerful",
+          "Silent and alone",
+          "Temperate and sensible"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Where did Paul decide to winter?",
+        "choices": [
+          "Rome",
+          "Ephesus",
+          "Nicopolis"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Zenas?",
+        "choices": [
+          "A lawyer",
+          "A physician",
+          "A sailor"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is Titus told to shun?",
+        "choices": [
+          "Fasting and prayer",
+          "Travel by sea",
+          "Foolish questionings and genealogies"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

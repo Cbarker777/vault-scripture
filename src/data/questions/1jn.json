@@ -1,0 +1,162 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What is God said to be?",
+        "choices": [
+          "Water",
+          "Wind",
+          "Light"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is he faithful to do if we confess our sins?",
+        "choices": [
+          "Forgive us",
+          "Forget us",
+          "Test us"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With what had they touched the Word of life?",
+        "choices": [
+          "Their robes",
+          "Their lips",
+          "Their hands"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What do we have with the Father?",
+        "choices": [
+          "A Counselor",
+          "A contract",
+          "A throne"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where is he who hates his brother?",
+        "choices": [
+          "In the desert",
+          "In the darkness",
+          "In the sea"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is passing away?",
+        "choices": [
+          "The law",
+          "The world with its lusts",
+          "The church"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Who killed his brother?",
+        "choices": [
+          "Esau",
+          "Absalom",
+          "Cain"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How are we to love?",
+        "choices": [
+          "In deed and truth",
+          "In word only",
+          "In secret"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is whoever hates his brother called?",
+        "choices": [
+          "A thief",
+          "A murderer",
+          "A fool"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What is God said to be?",
+        "choices": [
+          "Fire",
+          "Time",
+          "Love"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does perfect love cast out?",
+        "choices": [
+          "Fear",
+          "Hunger",
+          "Sleep"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What are they told to test?",
+        "choices": [
+          "The spirits",
+          "The waters",
+          "The kings"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "From what are they told to keep themselves?",
+        "choices": [
+          "Idols",
+          "Wine",
+          "Strangers"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which three testify?",
+        "choices": [
+          "The sun, the moon, and the stars",
+          "Moses, Elijah, and John",
+          "The Spirit, the water, and the blood"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In whose power does the whole world lie?",
+        "choices": [
+          "The evil one's",
+          "Caesar's",
+          "The angels'"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

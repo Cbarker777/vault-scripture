@@ -1,0 +1,98 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What ate what the swarming locust left?",
+        "choices": [
+          "The great locust",
+          "The mouse",
+          "The raven"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whose son was Joel?",
+        "choices": [
+          "Pethuel's",
+          "Beeri's",
+          "Amoz's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What are the priests told to put on?",
+        "choices": [
+          "Linen",
+          "Armor",
+          "Sackcloth"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What are they told to tear?",
+        "choices": [
+          "Their scrolls",
+          "Their nets",
+          "Their heart, not their garments"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who will dream dreams?",
+        "choices": [
+          "Old men",
+          "Young children",
+          "Kings"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Into what will the moon be turned?",
+        "choices": [
+          "Ice",
+          "Gold",
+          "Blood"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Into what are plowshares to be beaten?",
+        "choices": [
+          "Cups",
+          "Swords",
+          "Bells"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To which valley will the nations be brought?",
+        "choices": [
+          "Jehoshaphat",
+          "Hinnom",
+          "Elah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will the mountains drop down?",
+        "choices": [
+          "Sweet wine",
+          "Honey",
+          "Snow"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

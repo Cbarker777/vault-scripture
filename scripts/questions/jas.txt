@@ -1,0 +1,15 @@
+1:1|To how many tribes is the letter written?|Twelve|Ten|Two
+1:6|To what is one who doubts compared?|A wave of the sea|A broken reed|A dry leaf
+1:5|What is one told to ask God for if he lacks it?|Wisdom|Bread|Strength
+2:3|Who is given a good place to sit?|The one in fine clothing|The poor man|The oldest man
+2:17|What is faith without works?|Dead|Small|Blind
+2:25|Which woman received the messengers?|Rahab|Deborah|Esther
+3:4|What turns a great ship?|A small rudder|A strong rope|A large sail
+3:6|To what is the tongue compared?|A fire|A river|A stone
+3:3|What is put into horses' mouths?|Bits|Grain|Coals
+4:14|To what is life compared?|A vapor|A river|A shadow
+4:7|What will the devil do if resisted?|Flee|Laugh|Return
+4:6|To whom does God give grace?|The humble|The proud|The wealthy
+5:11|Whose patience is mentioned?|Job's|Noah's|Moses'
+5:17|Who prayed that it might not rain?|Elijah|Elisha|Samuel
+5:14|With what are the elders to anoint the sick?|Oil|Water|Wine

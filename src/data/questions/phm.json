@@ -1,0 +1,34 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "For whom does Paul plead?",
+        "choices": [
+          "Archippus",
+          "Epaphras",
+          "Onesimus"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "As what is he to be received, more than a servant?",
+        "choices": [
+          "A beloved brother",
+          "A hired worker",
+          "A soldier"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does Paul ask Philemon to prepare?",
+        "choices": [
+          "A guest room",
+          "A ship",
+          "A feast"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

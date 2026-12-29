@@ -1,0 +1,194 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Which two men are named as having been delivered to Satan?",
+        "choices": [
+          "Demas and Crescens",
+          "Hymenaeus and Alexander",
+          "Jannes and Jambres"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where was Timothy urged to stay?",
+        "choices": [
+          "Rome",
+          "Lystra",
+          "Ephesus"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom did Christ come into the world to save?",
+        "choices": [
+          "Sinners",
+          "Angels",
+          "Kings"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "How many mediators are there between God and men?",
+        "choices": [
+          "Two",
+          "Seven",
+          "One"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was formed first?",
+        "choices": [
+          "Adam",
+          "Eve",
+          "Abel"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "For whom are prayers to be made?",
+        "choices": [
+          "Farmers only",
+          "The angels",
+          "Kings and all in high places"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What does a man desire who seeks to be an overseer?",
+        "choices": [
+          "Great riches",
+          "A long life",
+          "A good work"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Of what must an overseer not be a lover?",
+        "choices": [
+          "Money",
+          "Music",
+          "Books"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What must servants not be addicted to?",
+        "choices": [
+          "Much wine",
+          "Much sleep",
+          "Much talk"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "For what is no man to despise Timothy?",
+        "choices": [
+          "His poverty",
+          "His youth",
+          "His accent"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What fables is he to refuse?",
+        "choices": [
+          "Sailors' fables",
+          "Children's fables",
+          "Old wives' fables"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What has some value?",
+        "choices": [
+          "Bodily exercise",
+          "Long speeches",
+          "Fine clothing"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What was Timothy told to use for his stomach's sake?",
+        "choices": [
+          "Bitter herbs",
+          "A little wine",
+          "Honey"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "At what age may a widow be enrolled?",
+        "choices": [
+          "Sixty",
+          "Forty",
+          "Seventy"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who is worthy of his wages?",
+        "choices": [
+          "The king",
+          "The soldier",
+          "The laborer"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "What is a root of all kinds of evil?",
+        "choices": [
+          "The fear of death",
+          "The lack of sleep",
+          "The love of money"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did we bring into the world?",
+        "choices": [
+          "Nothing",
+          "Sorrow",
+          "Wisdom"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Before whom did Christ Jesus testify the good confession?",
+        "choices": [
+          "Pontius Pilate",
+          "Herod",
+          "Caesar"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

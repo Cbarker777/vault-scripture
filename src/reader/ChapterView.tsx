@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { Book, Chapter } from "../data/bible/types";
 import { loadChapterQuestions } from "../data/questions";
-import { gradeComprehensionCheck } from "../data/questions/grade";
 import { pickQuestions } from "../data/questions/pickQuestions";
 import type { ComprehensionQuestion } from "../data/questions/types";
 import {
@@ -21,6 +20,7 @@ import { useScrollCompletion } from "../session/useScrollCompletion";
 import { isVerified } from "../session/verify";
 import { useGameEventsStore } from "../store/gameEvents";
 import { SaveVersePanel } from "../verses/SaveVersePanel";
+import { ComprehensionCheck } from "./ComprehensionCheck";
 
 type LoggedState = {
   verified: boolean;
@@ -36,7 +36,8 @@ type SelectedVerse = {
 export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter }) {
   const [reflection, setReflection] = useState("");
   const [questions, setQuestions] = useState<ComprehensionQuestion[] | null>(null);
-  const [answers, setAnswers] = useState<(number | null)[]>([]);
+  // null until the check is submitted; unsubmitted answers never count.
+  const [comprehensionPassed, setComprehensionPassed] = useState<boolean | null>(null);
   const [logged, setLogged] = useState<LoggedState | null>(null);
   const [logging, setLogging] = useState(false);
   const [logError, setLogError] = useState<string | null>(null);
@@ -53,33 +54,18 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
     let cancelled = false;
     void loadChapterQuestions(book.id, chapter.number).then((all) => {
       if (cancelled || !all) return;
-      const picked = pickQuestions(all);
-      setQuestions(picked);
-      setAnswers(new Array(picked.length).fill(null));
+      setQuestions(pickQuestions(all));
     });
     return () => {
       cancelled = true;
     };
   }, [book.id, chapter.number]);
 
-  function selectAnswer(questionIndex: number, choiceIndex: number) {
-    setAnswers((prev) => {
-      const next = [...prev];
-      next[questionIndex] = choiceIndex;
-      return next;
-    });
-  }
-
   async function handleLogSession() {
     setLogging(true);
     setLogError(null);
 
     try {
-      const allAnswered = questions !== null && answers.every((a) => a !== null);
-      const comprehensionPassed = allAnswered
-        ? gradeComprehensionCheck(questions!, answers as number[])
-        : null;
-
       const verified = isVerified({
         dwellSeconds,
         wordCount: chapter.wordCount,
@@ -190,39 +176,11 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
           />
 
           {questions && (
-            <div className="mt-6">
-              <div className="chrome-label mb-1" style={{ color: "var(--amber)" }}>
-                Comprehension Check (optional)
-              </div>
-              <p className="mb-3" style={{ color: "var(--phosphor-dim)" }}>
-                Answer all {questions.length} to verify instead of writing a reflection —
-                answering here takes priority over the reflection above.
-              </p>
-              <div className="flex flex-col gap-4">
-                {questions.map((q, qi) => (
-                  <div key={q.question}>
-                    <div className="chrome-label mb-2">{q.question}</div>
-                    <div className="flex flex-wrap gap-2">
-                      {q.choices.map((choice, ci) => (
-                        <button
-                          key={choice}
-                          type="button"
-                          disabled={logged !== null}
-                          className="border border-current px-2 py-1 disabled:opacity-40"
-                          style={{
-                            background: answers[qi] === ci ? "var(--phosphor)" : "transparent",
-                            color: answers[qi] === ci ? "var(--vault)" : "var(--phosphor)",
-                          }}
-                          onClick={() => selectAnswer(qi, ci)}
-                        >
-                          {choice}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
+            <ComprehensionCheck
+              questions={questions}
+              disabled={logged !== null || logging}
+              onSubmitted={setComprehensionPassed}
+            />
           )}
 
           <div className="mt-3 flex items-center gap-3">

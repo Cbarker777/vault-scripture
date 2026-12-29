@@ -1,0 +1,418 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What was Nehemiah's job?",
+        "choices": [
+          "Scribe",
+          "Captain of the guard",
+          "Cup bearer to the king"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the condition of Jerusalem's gates?",
+        "choices": [
+          "Newly painted",
+          "Locked with iron",
+          "Burned with fire"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In which palace was Nehemiah?",
+        "choices": [
+          "Shushan",
+          "Babylon",
+          "Nineveh"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What did Nehemiah give to the king?",
+        "choices": [
+          "Bread",
+          "Wine",
+          "A letter"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who was grieved that someone had come to help Israel?",
+        "choices": [
+          "Sanballat and Tobiah",
+          "Ezra and Eliashib",
+          "Haggai and Zechariah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "When did Nehemiah go out to inspect the walls?",
+        "choices": [
+          "At noon",
+          "On the Sabbath",
+          "At night"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Which gate did Eliashib and the priests build?",
+        "choices": [
+          "The fish gate",
+          "The dung gate",
+          "The sheep gate"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who helped Shallum with repairs?",
+        "choices": [
+          "His daughters",
+          "His servants",
+          "His brothers"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who did not put their necks to the work?",
+        "choices": [
+          "The nobles of the Tekoites",
+          "The goldsmiths",
+          "The Levites"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What animal did Tobiah say could break down the wall?",
+        "choices": [
+          "A lion",
+          "A bull",
+          "A fox"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the builders hold in one hand while working?",
+        "choices": [
+          "A weapon",
+          "A torch",
+          "A scroll"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What sound would gather the people?",
+        "choices": [
+          "A bell",
+          "A drum",
+          "The trumpet"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What did Nehemiah accuse the nobles of doing?",
+        "choices": [
+          "Worshiping idols",
+          "Charging usury",
+          "Selling the gates"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "For how many years did Nehemiah not eat the governor's bread?",
+        "choices": [
+          "Seven",
+          "Two",
+          "Twelve"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Nehemiah shake out as a sign?",
+        "choices": [
+          "His sandals",
+          "His lap",
+          "A sack of grain"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "In how many days was the wall finished?",
+        "choices": [
+          "Forty",
+          "Fifty-two",
+          "One hundred"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did Sanballat ask Nehemiah to meet?",
+        "choices": [
+          "The Mount of Olives",
+          "Samaria",
+          "The plain of Ono"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which prophetess tried to frighten Nehemiah?",
+        "choices": [
+          "Huldah",
+          "Noadiah",
+          "Miriam"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "Whom did Nehemiah put in charge of Jerusalem?",
+        "choices": [
+          "Sanballat and Tobiah",
+          "Ezra and Joiada",
+          "Hanani and Hananiah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "When were the gates to be opened?",
+        "choices": [
+          "At first light",
+          "At midnight",
+          "When the sun was hot"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many were in the whole assembly?",
+        "choices": [
+          "42,360",
+          "7,337",
+          "22,000"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "Who brought the law before the assembly?",
+        "choices": [
+          "Nehemiah",
+          "Eliashib",
+          "Ezra"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "On what did the scribe stand?",
+        "choices": [
+          "The city wall",
+          "A pile of stones",
+          "A pulpit of wood"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In what were they to dwell during the feast?",
+        "choices": [
+          "Caves",
+          "Booths",
+          "The temple"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What were the people wearing at the assembly?",
+        "choices": [
+          "Sackcloth",
+          "White linen",
+          "Purple robes"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "For how much of the day did they read from the law?",
+        "choices": [
+          "A half",
+          "A fourth part",
+          "The whole day"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From which city was Abram brought out?",
+        "choices": [
+          "Ur",
+          "Haran",
+          "Babel"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "Which governor sealed the covenant first?",
+        "choices": [
+          "Zerubbabel",
+          "Nehemiah",
+          "Tattenai"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What part of a shekel did they pledge yearly?",
+        "choices": [
+          "A third",
+          "A half",
+          "A tenth"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did they promise not to buy on the Sabbath?",
+        "choices": [
+          "Wares or grain",
+          "Horses",
+          "Land"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "How were people chosen to live in Jerusalem?",
+        "choices": [
+          "By age",
+          "By wealth",
+          "By lots"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What portion was to live in Jerusalem?",
+        "choices": [
+          "One of two",
+          "One of ten",
+          "One of seven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who led the thanksgiving in prayer?",
+        "choices": [
+          "Mattaniah",
+          "Shabbethai",
+          "Uzzi"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "What event brought the Levites to Jerusalem?",
+        "choices": [
+          "The coronation of a king",
+          "A funeral",
+          "The dedication of the wall"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many great companies gave thanks on the wall?",
+        "choices": [
+          "Seven",
+          "Twelve",
+          "Two"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was heard far off?",
+        "choices": [
+          "The joy of Jerusalem",
+          "The sound of battle",
+          "Weeping"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "For whom had Eliashib prepared a room in God's house?",
+        "choices": [
+          "Tobiah",
+          "Sanballat",
+          "Ezra"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Nehemiah shut before the Sabbath?",
+        "choices": [
+          "The gates",
+          "The wells",
+          "The markets of Tyre"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which king did Nehemiah say sinned through foreign women?",
+        "choices": [
+          "Solomon",
+          "David",
+          "Josiah"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

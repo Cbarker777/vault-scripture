@@ -4,18 +4,62 @@
     "questions": [
       {
         "question": "On which day did God create the sun, moon, and stars?",
-        "choices": ["The third day", "The fourth day", "The sixth day"],
+        "choices": [
+          "The third day",
+          "The fourth day",
+          "The sixth day"
+        ],
         "correctIndex": 1
       },
       {
         "question": "What did God create on the sixth day?",
-        "choices": ["Fish and birds", "Plants and trees", "Land animals and man"],
+        "choices": [
+          "Fish and birds",
+          "Plants and trees",
+          "Land animals and man"
+        ],
         "correctIndex": 2
       },
       {
         "question": "What did God call the light he created?",
-        "choices": ["Day", "Morning", "Sky"],
+        "choices": [
+          "Day",
+          "Morning",
+          "Sky"
+        ],
         "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What did Yahweh God form man from?",
+        "choices": [
+          "Clay from the river",
+          "The dust of the ground",
+          "A rib"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which tree was the man told not to eat from?",
+        "choices": [
+          "The tree of the knowledge of good and evil",
+          "The tree of life",
+          "The fig tree"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Yahweh God make the woman from?",
+        "choices": [
+          "The dust",
+          "The man's rib",
+          "The water"
+        ],
+        "correctIndex": 1
       }
     ]
   },
@@ -24,17 +68,125 @@
     "questions": [
       {
         "question": "Who spoke to the woman first in this chapter?",
-        "choices": ["God", "Adam", "The serpent"],
+        "choices": [
+          "God",
+          "Adam",
+          "The serpent"
+        ],
         "correctIndex": 2
       },
       {
         "question": "What did Yahweh God make for Adam and his wife before sending them out of the garden?",
-        "choices": ["Coats of animal skins", "Garments of fig leaves", "Nothing at all"],
+        "choices": [
+          "Coats of animal skins",
+          "Garments of fig leaves",
+          "Nothing at all"
+        ],
         "correctIndex": 0
       },
       {
         "question": "What reason did the woman give for eating the fruit?",
-        "choices": ["She was hungry", "The serpent deceived her", "Adam told her to"],
+        "choices": [
+          "She was hungry",
+          "The serpent deceived her",
+          "Adam told her to"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What was Abel's occupation?",
+        "choices": [
+          "A tiller of the ground",
+          "A keeper of sheep",
+          "A hunter"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "In which land did Cain live after leaving Yahweh's presence?",
+        "choices": [
+          "Nod",
+          "Havilah",
+          "Shinar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom did Eve bear in place of Abel?",
+        "choices": [
+          "Seth",
+          "Enoch",
+          "Lamech"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "How old was Adam when he died?",
+        "choices": [
+          "777 years",
+          "930 years",
+          "969 years"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What happened to Enoch?",
+        "choices": [
+          "He was killed in battle",
+          "He drowned in the flood",
+          "God took him"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long did Methuselah live?",
+        "choices": [
+          "930 years",
+          "969 years",
+          "365 years"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "What wood was Noah told to build the ship from?",
+        "choices": [
+          "Cedar wood",
+          "Gopher wood",
+          "Acacia wood"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How long was the ship to be?",
+        "choices": [
+          "150 cubits",
+          "300 cubits",
+          "500 cubits"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which three sons did Noah father?",
+        "choices": [
+          "Cain, Abel, and Seth",
+          "Shem, Ham, and Japheth",
+          "Jabal, Jubal, and Tubal"
+        ],
         "correctIndex": 1
       }
     ]
@@ -44,17 +196,1405 @@
     "questions": [
       {
         "question": "How many pairs of clean animals did Noah take into the ship?",
-        "choices": ["One pair", "Two pairs", "Seven pairs"],
+        "choices": [
+          "One pair",
+          "Two pairs",
+          "Seven pairs"
+        ],
         "correctIndex": 2
       },
       {
         "question": "How old was Noah when the flood came on the earth?",
-        "choices": ["Five hundred years old", "Six hundred years old", "Nine hundred years old"],
+        "choices": [
+          "Five hundred years old",
+          "Six hundred years old",
+          "Nine hundred years old"
+        ],
         "correctIndex": 1
       },
       {
         "question": "How many days and nights did it rain?",
-        "choices": ["Seven days and nights", "Forty days and nights", "One hundred days and nights"],
+        "choices": [
+          "Seven days and nights",
+          "Forty days and nights",
+          "One hundred days and nights"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "On which mountains did the ship rest?",
+        "choices": [
+          "Ararat",
+          "Sinai",
+          "Gilead"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bird did Noah send out first?",
+        "choices": [
+          "A dove",
+          "An eagle",
+          "A raven"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the dove bring back to Noah?",
+        "choices": [
+          "An olive leaf",
+          "A fig",
+          "A palm branch"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What did God set in the cloud as a sign of the covenant?",
+        "choices": [
+          "A pillar of fire",
+          "A bright star",
+          "A rainbow"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Noah plant?",
+        "choices": [
+          "An olive grove",
+          "A field of barley",
+          "A vineyard"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom did Noah curse?",
+        "choices": [
+          "Shem",
+          "Japheth",
+          "Canaan"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What was Nimrod known as?",
+        "choices": [
+          "A wise king",
+          "A skilled builder",
+          "A mighty hunter"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whose name was given because the earth was divided in his days?",
+        "choices": [
+          "Joktan",
+          "Eber",
+          "Peleg"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the beginning of Nimrod's kingdom?",
+        "choices": [
+          "Sidon",
+          "Babel",
+          "Gaza"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "What did the builders use for mortar?",
+        "choices": [
+          "Clay",
+          "Lime",
+          "Tar"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the city called where the language was confused?",
+        "choices": [
+          "Babel",
+          "Ur",
+          "Nineveh"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which city did Terah's family leave to go toward Canaan?",
+        "choices": [
+          "Sodom",
+          "Ur",
+          "Damascus"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "How old was Abram when he departed from Haran?",
+        "choices": [
+          "Ninety-nine",
+          "Seventy-five",
+          "One hundred"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Why did Abram go down into Egypt?",
+        "choices": [
+          "There was a famine",
+          "There was a war",
+          "He wanted to trade livestock"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Abram ask Sarai to say she was?",
+        "choices": [
+          "His servant",
+          "His cousin",
+          "His sister"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "Between whom was there strife?",
+        "choices": [
+          "The herdsmen of Abram and Lot",
+          "Abram and Pharaoh",
+          "Sarai and Lot's wife"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which land did Lot choose?",
+        "choices": [
+          "The hill country of Hebron",
+          "The land of Egypt",
+          "The Plain of the Jordan"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where did Abram live after separating from Lot?",
+        "choices": [
+          "In Sodom",
+          "At Bethel",
+          "By the oaks of Mamre"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "How many trained men did Abram lead out to rescue Lot?",
+        "choices": [
+          "120",
+          "600",
+          "318"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Melchizedek bring out to Abram?",
+        "choices": [
+          "Milk and honey",
+          "Gold and silver",
+          "Bread and wine"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Of which city was Melchizedek king?",
+        "choices": [
+          "Salem",
+          "Sodom",
+          "Gomorrah"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "To what did Yahweh compare the number of Abram's offspring?",
+        "choices": [
+          "The trees",
+          "The fish of the sea",
+          "The stars"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who did Abram say would inherit his estate?",
+        "choices": [
+          "Lot",
+          "Eliezer of Damascus",
+          "Ishmael"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many years would Abram's offspring be afflicted in a foreign land?",
+        "choices": [
+          "Seventy",
+          "Forty",
+          "Four hundred"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "Where was Hagar from?",
+        "choices": [
+          "Canaan",
+          "Haran",
+          "Egypt"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Hagar told to name her son?",
+        "choices": [
+          "Isaac",
+          "Ishmael",
+          "Eliezer"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How old was Abram when Hagar bore his son?",
+        "choices": [
+          "Seventy-five",
+          "One hundred",
+          "Eighty-six"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "What was Abram's name changed to?",
+        "choices": [
+          "Abraham",
+          "Israel",
+          "Isaac"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "At what age were males to be circumcised?",
+        "choices": [
+          "Eight days",
+          "Thirty days",
+          "One year"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How old was Ishmael when he was circumcised?",
+        "choices": [
+          "Thirteen",
+          "Eight",
+          "Twenty"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "How many men did Abraham see standing near him?",
+        "choices": [
+          "Three",
+          "Two",
+          "Seven"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Sarah do when she heard she would have a son?",
+        "choices": [
+          "She laughed",
+          "She wept",
+          "She sang"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "For how many righteous people would Sodom finally be spared?",
+        "choices": [
+          "Fifty",
+          "Ten",
+          "One"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "How many angels came to Sodom in the evening?",
+        "choices": [
+          "Two",
+          "Three",
+          "Seven"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Lot's wife become when she looked back?",
+        "choices": [
+          "A pillar of salt",
+          "A stone",
+          "Ashes"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To which city did Lot flee?",
+        "choices": [
+          "Gomorrah",
+          "Hebron",
+          "Zoar"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "Which king took Sarah?",
+        "choices": [
+          "Pharaoh",
+          "Chedorlaomer",
+          "Abimelech"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How did God warn the king about Sarah?",
+        "choices": [
+          "Through a prophet",
+          "In a dream",
+          "By a letter"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many pieces of silver did the king give?",
+        "choices": [
+          "Thirty",
+          "Four hundred",
+          "A thousand"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "How old was Abraham when Isaac was born?",
+        "choices": [
+          "One hundred",
+          "Ninety",
+          "Eighty-six"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Into which wilderness did Hagar wander?",
+        "choices": [
+          "Beersheba",
+          "Sinai",
+          "Zin"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Ishmael become as he grew up?",
+        "choices": [
+          "A shepherd",
+          "A farmer",
+          "An archer"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "To which land was Abraham told to take Isaac?",
+        "choices": [
+          "Goshen",
+          "Edom",
+          "Moriah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Abraham offer in place of Isaac?",
+        "choices": [
+          "A ram",
+          "A lamb",
+          "A young bull"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the animal caught in?",
+        "choices": [
+          "A thicket",
+          "A net",
+          "A pit"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "How old was Sarah when she died?",
+        "choices": [
+          "100 years",
+          "175 years",
+          "127 years"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many shekels of silver did Abraham pay for the burial field?",
+        "choices": [
+          "Thirty",
+          "One thousand",
+          "Four hundred"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "From whom did Abraham buy the field?",
+        "choices": [
+          "Abimelech the Philistine",
+          "Laban the Syrian",
+          "Ephron the Hittite"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "Who came out with her pitcher before the servant finished praying?",
+        "choices": [
+          "Rachel",
+          "Leah",
+          "Rebekah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was Rebekah's brother?",
+        "choices": [
+          "Bethuel",
+          "Nahor",
+          "Laban"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "For which animals did Rebekah also draw water?",
+        "choices": [
+          "Sheep",
+          "Camels",
+          "Donkeys"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "Whom did Abraham marry after Sarah?",
+        "choices": [
+          "Hagar",
+          "Milcah",
+          "Keturah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Jacob give Esau for his birthright?",
+        "choices": [
+          "Roasted venison",
+          "Bread and lentil stew",
+          "A flock of goats"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How old was Isaac when the twins were born?",
+        "choices": [
+          "Forty",
+          "Sixty",
+          "One hundred"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 26,
+    "questions": [
+      {
+        "question": "What did Isaac tell the men of Gerar about Rebekah?",
+        "choices": [
+          "She was his servant",
+          "She was his mother",
+          "She was his sister"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How much did Isaac reap in the year he sowed there?",
+        "choices": [
+          "Ten times what he planted",
+          "One hundred times what he planted",
+          "Nothing at all"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the Philistines stop up and fill with earth?",
+        "choices": [
+          "The city gates",
+          "The roads",
+          "The wells"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 27,
+    "questions": [
+      {
+        "question": "What did Rebekah put on Jacob's hands and neck?",
+        "choices": [
+          "Goat skins",
+          "Wool cloth",
+          "Oil"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Isaac said the voice was Jacob's, but whose were the hands?",
+        "choices": [
+          "Laban's",
+          "Esau's",
+          "Rebekah's"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To whom was Jacob told to flee?",
+        "choices": [
+          "Ishmael",
+          "Abimelech",
+          "Laban"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 28,
+    "questions": [
+      {
+        "question": "What did Jacob see in his dream?",
+        "choices": [
+          "A stairway reaching to heaven",
+          "A burning bush",
+          "Seven fat cattle"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Jacob name the place of his dream?",
+        "choices": [
+          "Bethel",
+          "Peniel",
+          "Mizpah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What had Jacob used as a pillow?",
+        "choices": [
+          "A saddle",
+          "A rolled cloak",
+          "A stone"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 29,
+    "questions": [
+      {
+        "question": "How many years did Jacob first offer to serve for Rachel?",
+        "choices": [
+          "Three",
+          "Seven",
+          "Fourteen"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom did Jacob find he had married in the morning?",
+        "choices": [
+          "Rachel",
+          "Bilhah",
+          "Leah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which son did Leah name when she said she would praise Yahweh?",
+        "choices": [
+          "Judah",
+          "Reuben",
+          "Simeon"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 30,
+    "questions": [
+      {
+        "question": "What did Reuben find in the field and bring to Leah?",
+        "choices": [
+          "Mandrakes",
+          "Honey",
+          "Figs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Rachel name her first son?",
+        "choices": [
+          "Dan",
+          "Benjamin",
+          "Joseph"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Jacob peel white streaks in?",
+        "choices": [
+          "Leather straps",
+          "Reeds from the river",
+          "Tree rods"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 31,
+    "questions": [
+      {
+        "question": "What did Rachel steal from her father?",
+        "choices": [
+          "His silver cup",
+          "His sheep",
+          "The teraphim (household idols)"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where did Rachel hide what she had stolen?",
+        "choices": [
+          "In a well",
+          "In the camel's saddle",
+          "Under the tent floor"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What name, besides Galeed, was given to the heap?",
+        "choices": [
+          "Mizpah",
+          "Bethel",
+          "Succoth"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 32,
+    "questions": [
+      {
+        "question": "How many men was Esau bringing to meet Jacob?",
+        "choices": [
+          "Fifty",
+          "Four hundred",
+          "One thousand"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What new name was Jacob given?",
+        "choices": [
+          "Abraham",
+          "Israel",
+          "Judah"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What part of Jacob's body was strained as he wrestled?",
+        "choices": [
+          "His arm",
+          "His neck",
+          "His thigh"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 33,
+    "questions": [
+      {
+        "question": "What did Esau do when he met Jacob?",
+        "choices": [
+          "He ran and embraced him",
+          "He drew his sword",
+          "He turned away"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where did Jacob build himself a house after leaving Esau?",
+        "choices": [
+          "Hebron",
+          "Beersheba",
+          "Succoth"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "From whose children did Jacob buy a piece of ground?",
+        "choices": [
+          "Heth",
+          "Laban",
+          "Hamor"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 34,
+    "questions": [
+      {
+        "question": "Who took Dinah and humbled her?",
+        "choices": [
+          "Shechem",
+          "Hamor",
+          "Esau"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which two brothers attacked the city with swords?",
+        "choices": [
+          "Reuben and Judah",
+          "Joseph and Benjamin",
+          "Simeon and Levi"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Jacob's sons require of the men of the city?",
+        "choices": [
+          "That they pay silver",
+          "That they give up their weapons",
+          "That they be circumcised"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 35,
+    "questions": [
+      {
+        "question": "What did Jacob call the son Rachel bore as she died?",
+        "choices": [
+          "Joseph",
+          "Benjamin",
+          "Manasseh"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Near which town was Rachel buried?",
+        "choices": [
+          "Hebron",
+          "Shechem",
+          "Bethlehem"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long did Isaac live?",
+        "choices": [
+          "180 years",
+          "175 years",
+          "147 years"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 36,
+    "questions": [
+      {
+        "question": "In which hill country did Esau live?",
+        "choices": [
+          "Ephraim",
+          "Gilead",
+          "Seir"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "By what other name is Esau called?",
+        "choices": [
+          "Moab",
+          "Ammon",
+          "Edom"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was the mother of Amalek?",
+        "choices": [
+          "Adah",
+          "Timna",
+          "Basemath"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 37,
+    "questions": [
+      {
+        "question": "What did Israel make for Joseph?",
+        "choices": [
+          "A silver cup",
+          "A signet ring",
+          "A coat of many colors"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "For how many pieces of silver was Joseph sold?",
+        "choices": [
+          "Thirty",
+          "Twenty",
+          "Fifty"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To whom was Joseph sold in Egypt?",
+        "choices": [
+          "Pharaoh",
+          "The chief baker",
+          "Potiphar"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 38,
+    "questions": [
+      {
+        "question": "Who was the wife of Judah's firstborn, Er?",
+        "choices": [
+          "Tamar",
+          "Dinah",
+          "Asenath"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Judah leave as a pledge?",
+        "choices": [
+          "His cloak, belt, and sandals",
+          "A young goat",
+          "His signet, cord, and staff"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What were the twins named?",
+        "choices": [
+          "Er and Onan",
+          "Perez and Zerah",
+          "Ephraim and Manasseh"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 39,
+    "questions": [
+      {
+        "question": "What was Potiphar's position?",
+        "choices": [
+          "Chief cup bearer",
+          "Captain of the guard",
+          "Priest of On"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Joseph leave in the hand of Potiphar's wife?",
+        "choices": [
+          "His ring",
+          "His staff",
+          "His garment"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What happened to Joseph after he was accused?",
+        "choices": [
+          "He was sent home",
+          "He was put to death",
+          "He was put in prison"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 40,
+    "questions": [
+      {
+        "question": "Which two officers of Pharaoh offended him?",
+        "choices": [
+          "The captain and the scribe",
+          "The priest and the cook",
+          "The butler and the baker"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many branches were on the vine in the first officer's dream?",
+        "choices": [
+          "Three",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What happened to the baker?",
+        "choices": [
+          "He was hanged",
+          "He was restored to his position",
+          "He escaped"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 41,
+    "questions": [
+      {
+        "question": "How many sleek and fat cattle came out of the river in Pharaoh's dream?",
+        "choices": [
+          "Three",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How old was Joseph when he stood before Pharaoh?",
+        "choices": [
+          "Thirty",
+          "Seventeen",
+          "Forty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were Joseph's two sons named?",
+        "choices": [
+          "Perez and Zerah",
+          "Gershom and Eliezer",
+          "Manasseh and Ephraim"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 42,
+    "questions": [
+      {
+        "question": "Which brother did Jacob not send to Egypt the first time?",
+        "choices": [
+          "Benjamin",
+          "Judah",
+          "Simeon"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which brother was bound and kept in Egypt?",
+        "choices": [
+          "Reuben",
+          "Levi",
+          "Simeon"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did a brother find in his sack at the lodging place?",
+        "choices": [
+          "A silver cup",
+          "A letter",
+          "His money"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 43,
+    "questions": [
+      {
+        "question": "Who offered himself as collateral for Benjamin?",
+        "choices": [
+          "Judah",
+          "Reuben",
+          "Simeon"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How much larger was Benjamin's portion than his brothers'?",
+        "choices": [
+          "Five times",
+          "Twice",
+          "Ten times"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Joseph do after seeing Benjamin?",
+        "choices": [
+          "He went to his room and wept",
+          "He struck the table",
+          "He sang a song"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 44,
+    "questions": [
+      {
+        "question": "What was placed in Benjamin's sack?",
+        "choices": [
+          "Joseph's silver cup",
+          "Pharaoh's ring",
+          "A gold chain"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In what order did the steward search the sacks?",
+        "choices": [
+          "From the youngest to the oldest",
+          "Benjamin's first",
+          "From the oldest to the youngest"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who offered to stay as a servant in place of Benjamin?",
+        "choices": [
+          "Simeon",
+          "Dan",
+          "Judah"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 45,
+    "questions": [
+      {
+        "question": "How many years of famine did Joseph say were still to come?",
+        "choices": [
+          "Two",
+          "Seven",
+          "Five"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In which land did Joseph say his family would live?",
+        "choices": [
+          "Goshen",
+          "Midian",
+          "Moab"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many pieces of silver did Joseph give Benjamin?",
+        "choices": [
+          "Twenty",
+          "One thousand",
+          "Three hundred"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 46,
+    "questions": [
+      {
+        "question": "Where did Israel stop to offer sacrifices on his way to Egypt?",
+        "choices": [
+          "Beersheba",
+          "Bethel",
+          "Shechem"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many souls of Jacob's house came into Egypt?",
+        "choices": [
+          "Seventy",
+          "Twelve",
+          "Four hundred"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What occupation was an abomination to the Egyptians?",
+        "choices": [
+          "Brick maker",
+          "Shepherd",
+          "Fisherman"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 47,
+    "questions": [
+      {
+        "question": "How old did Jacob say he was when he stood before Pharaoh?",
+        "choices": [
+          "147 years",
+          "130 years",
+          "110 years"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What share of the harvest was to be given to Pharaoh?",
+        "choices": [
+          "A tenth",
+          "A fifth",
+          "A half"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whose land did Joseph not buy?",
+        "choices": [
+          "The soldiers'",
+          "The shepherds'",
+          "The priests'"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 48,
+    "questions": [
+      {
+        "question": "On whose head did Israel lay his right hand?",
+        "choices": [
+          "Manasseh's",
+          "Joseph's",
+          "Ephraim's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How did Joseph react to where his father's right hand was laid?",
+        "choices": [
+          "He laughed",
+          "He was displeased",
+          "He gave thanks"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was wrong with Israel's eyes?",
+        "choices": [
+          "They had been injured",
+          "He had been blind from birth",
+          "They were dim with age"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 49,
+    "questions": [
+      {
+        "question": "To which animal did Jacob compare Judah?",
+        "choices": [
+          "A lion",
+          "A wolf",
+          "A donkey"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To which animal did Jacob compare Benjamin?",
+        "choices": [
+          "A lion",
+          "A wolf",
+          "A snake"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which son was called \"boiling over like water\"?",
+        "choices": [
+          "Gad",
+          "Asher",
+          "Reuben"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 50,
+    "questions": [
+      {
+        "question": "How many days did the Egyptians weep for Israel?",
+        "choices": [
+          "Forty",
+          "Seventy",
+          "Seven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How old was Joseph when he died?",
+        "choices": [
+          "147 years",
+          "110 years",
+          "120 years"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Joseph make the children of Israel swear to carry up from Egypt?",
+        "choices": [
+          "His treasure",
+          "His bones",
+          "His grain"
+        ],
         "correctIndex": 1
       }
     ]

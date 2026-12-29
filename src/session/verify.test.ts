@@ -47,14 +47,24 @@ describe("isVerified", () => {
     expect(isVerified({ ...base, reflection: "word ".repeat(15) })).toBe(true);
   });
 
-  it("defers to comprehension result when present, ignoring reflection", () => {
-    expect(isVerified({ ...base, comprehensionPassed: true, reflection: null })).toBe(true);
+  it("passes on a passed comprehension check with no reflection", () => {
+    expect(isVerified({ ...base, comprehensionPassed: true })).toBe(true);
+  });
+
+  it("passes on a good reflection even after a failed comprehension check", () => {
     expect(
-      isVerified({
-        ...base,
-        comprehensionPassed: false,
-        reflection: "word ".repeat(50),
-      }),
+      isVerified({ ...base, comprehensionPassed: false, reflection: "word ".repeat(15) }),
+    ).toBe(true);
+  });
+
+  it("fails after a failed comprehension check when the reflection is missing or too short", () => {
+    expect(isVerified({ ...base, comprehensionPassed: false })).toBe(false);
+    expect(
+      isVerified({ ...base, comprehensionPassed: false, reflection: "word ".repeat(14) }),
     ).toBe(false);
+  });
+
+  it("still requires dwell time when the comprehension check passed", () => {
+    expect(isVerified({ ...base, comprehensionPassed: true, dwellSeconds: 59 })).toBe(false);
   });
 });

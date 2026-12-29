@@ -1,0 +1,226 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What is Micah called?",
+        "choices": [
+          "The Morashtite",
+          "The Tekoite",
+          "The Tishbite"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like which animals will he howl?",
+        "choices": [
+          "Jackals",
+          "Wolves",
+          "Lions"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will Samaria be made like?",
+        "choices": [
+          "A rubble heap of the field",
+          "A green garden",
+          "A walled city"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Where do they devise iniquity?",
+        "choices": [
+          "On their beds",
+          "In the market",
+          "At the gates"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What do they covet and seize?",
+        "choices": [
+          "Horses",
+          "Fields",
+          "Ships"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what will they be put together?",
+        "choices": [
+          "Birds of the sky",
+          "Stones of a wall",
+          "Sheep of Bozrah"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "For what do her priests teach?",
+        "choices": [
+          "Honor",
+          "A price",
+          "Love"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what will Zion be plowed?",
+        "choices": [
+          "A garden",
+          "A field",
+          "A road"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What do the rulers hate?",
+        "choices": [
+          "The good",
+          "The rich",
+          "The night"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "Under what will every man sit?",
+        "choices": [
+          "His roof",
+          "His vine and fig tree",
+          "A cedar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Into what will spears be beaten?",
+        "choices": [
+          "Pruning hooks",
+          "Cups",
+          "Nails"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To where will the daughter of Zion come?",
+        "choices": [
+          "Babylon",
+          "Egypt",
+          "Nineveh"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "From which town will a ruler come?",
+        "choices": [
+          "Bethlehem",
+          "Hebron",
+          "Jerusalem"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many shepherds will be raised up?",
+        "choices": [
+          "Three",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what will the remnant of Jacob be among the animals of the forest?",
+        "choices": [
+          "A lamb",
+          "An ox",
+          "A lion"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "With whom is one to walk humbly?",
+        "choices": [
+          "God",
+          "The king",
+          "The priests"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which king of Moab is mentioned?",
+        "choices": [
+          "Eglon",
+          "Mesha",
+          "Balak"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which three were sent before the people?",
+        "choices": [
+          "Abraham, Isaac, and Jacob",
+          "David, Saul, and Samuel",
+          "Moses, Aaron, and Miriam"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "Into where will their sins be cast?",
+        "choices": [
+          "The depths of the sea",
+          "The fire",
+          "The desert"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who are a man's enemies?",
+        "choices": [
+          "The kings of the earth",
+          "The men of his own house",
+          "The men of the city"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does he crave?",
+        "choices": [
+          "The early fig",
+          "Sweet wine",
+          "Honey"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

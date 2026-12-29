@@ -1,0 +1,34 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "To whom is the letter written?",
+        "choices": [
+          "Gaius the beloved",
+          "The chosen lady and her children",
+          "The twelve tribes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what did the writer not want to write?",
+        "choices": [
+          "Paper and ink",
+          "A pen of iron",
+          "His own hand"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What are they not to do with one who doesn't bring this teaching?",
+        "choices": [
+          "Pay him wages",
+          "Speak of him to others",
+          "Receive him into their house"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

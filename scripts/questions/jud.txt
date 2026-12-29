@@ -1,0 +1,3 @@
+1:1|Whose brother is Jude?|James|John|Peter
+1:9|About whose body did Michael argue with the devil?|Moses'|Elijah's|Adam's
+1:14|Who was the seventh from Adam?|Enoch|Noah|Lamech

@@ -4,18 +4,126 @@
     "questions": [
       {
         "question": "Where did Naomi's family go to live because of a famine?",
-        "choices": ["Egypt", "Moab", "Babylon"],
+        "choices": [
+          "Egypt",
+          "Moab",
+          "Babylon"
+        ],
         "correctIndex": 1
       },
       {
         "question": "Which daughter-in-law chose to stay with Naomi rather than return to her own people?",
-        "choices": ["Orpah", "Ruth", "Mahlon"],
+        "choices": [
+          "Orpah",
+          "Ruth",
+          "Mahlon"
+        ],
         "correctIndex": 1
       },
       {
         "question": "What name did Naomi ask people to call her instead of Naomi?",
-        "choices": ["Ruth", "Bethlehem", "Mara"],
+        "choices": [
+          "Ruth",
+          "Bethlehem",
+          "Mara"
+        ],
         "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "In whose field did Ruth glean?",
+        "choices": [
+          "Boaz's",
+          "Elimelech's",
+          "Obed's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "About how much barley did Ruth beat out?",
+        "choices": [
+          "A homer",
+          "An ephah",
+          "A handful"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Boaz tell Ruth to dip her bread in?",
+        "choices": [
+          "Honey",
+          "Vinegar",
+          "Oil"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Where did Boaz lie down?",
+        "choices": [
+          "At the end of the heap of grain",
+          "By the city gate",
+          "In his house"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many measures of barley did Boaz give Ruth?",
+        "choices": [
+          "Three",
+          "Six",
+          "Ten"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was Ruth told to uncover?",
+        "choices": [
+          "Boaz's feet",
+          "The grain",
+          "The well"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What did a man take off to confirm a transaction?",
+        "choices": [
+          "His ring",
+          "His belt",
+          "His shoe"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Ruth's son named?",
+        "choices": [
+          "Jesse",
+          "Obed",
+          "Boaz"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did Boaz go to settle the matter?",
+        "choices": [
+          "To the temple",
+          "To the gate",
+          "To the threshing floor"
+        ],
+        "correctIndex": 1
       }
     ]
   }

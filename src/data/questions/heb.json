@@ -1,0 +1,418 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Than whom has the Son become better?",
+        "choices": [
+          "The kings",
+          "The angels",
+          "The priests"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Through whom has God spoken at the end of these days?",
+        "choices": [
+          "The angels",
+          "His Son",
+          "Moses"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what will the heavens grow old?",
+        "choices": [
+          "A tree",
+          "A garment",
+          "A mountain"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Than whom was man made a little lower?",
+        "choices": [
+          "The angels",
+          "The stars",
+          "The prophets"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To whose offspring does he give help?",
+        "choices": [
+          "Adam's",
+          "Abraham's",
+          "Levi's"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who had the power of death?",
+        "choices": [
+          "The devil",
+          "Caesar",
+          "Moses"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Than whom has Jesus been counted worthy of more glory?",
+        "choices": [
+          "David",
+          "Moses",
+          "Elijah"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With whom was God displeased forty years?",
+        "choices": [
+          "Those who slept",
+          "Those who fought",
+          "Those who sinned"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What are they told not to harden?",
+        "choices": [
+          "Their hands",
+          "Their hearts",
+          "Their bread"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "Than what is the word of God sharper?",
+        "choices": [
+          "Any arrow",
+          "Any razor",
+          "Any two-edged sword"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "On which day did God rest?",
+        "choices": [
+          "The first",
+          "The sixth",
+          "The seventh"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is Jesus called?",
+        "choices": [
+          "A great high priest",
+          "A great soldier",
+          "A great scribe"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "After whose order is he a priest?",
+        "choices": [
+          "Melchizedek",
+          "Aaron",
+          "Zadok"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What do they need instead of solid food?",
+        "choices": [
+          "Milk",
+          "Water",
+          "Honey"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who is named as being called by God to the honor?",
+        "choices": [
+          "Levi",
+          "Eli",
+          "Aaron"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "To what is hope compared?",
+        "choices": [
+          "An anchor",
+          "A lamp",
+          "A shield"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "By whom did God swear?",
+        "choices": [
+          "Abraham",
+          "Himself",
+          "Heaven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What makes land rejected?",
+        "choices": [
+          "Bearing too much fruit",
+          "Bearing stones",
+          "Bearing thorns and thistles"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "What does \"king of Salem\" mean?",
+        "choices": [
+          "King of strength",
+          "King of light",
+          "King of peace"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Abraham give Melchizedek?",
+        "choices": [
+          "All his flocks",
+          "A tenth of the best plunder",
+          "A vineyard"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Out of which tribe did our Lord come?",
+        "choices": [
+          "Levi",
+          "Benjamin",
+          "Judah"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What does the Lord say he will make?",
+        "choices": [
+          "A new earth",
+          "A new covenant",
+          "A new temple"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who was warned to make everything according to the pattern?",
+        "choices": [
+          "Solomon",
+          "Moses",
+          "Aaron"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where will God write his laws?",
+        "choices": [
+          "On stone",
+          "On the doors",
+          "On their heart"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What was in the ark besides the tablets?",
+        "choices": [
+          "A crown and a ring",
+          "A scroll and a sword",
+          "A golden pot of manna and Aaron's rod"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How often did the high priest go into the second tent?",
+        "choices": [
+          "Every day",
+          "Once a month",
+          "Once a year"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Without the shedding of what is there no remission?",
+        "choices": [
+          "Blood",
+          "Tears",
+          "Oil"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What can't take away sins?",
+        "choices": [
+          "The blood of bulls and goats",
+          "The prayers of kings",
+          "The gifts of the rich"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many witnesses were needed under Moses' law?",
+        "choices": [
+          "One",
+          "Seven",
+          "Two or three"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does the law have of the good to come?",
+        "choices": [
+          "A shadow",
+          "A map",
+          "A song"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "Who prepared a ship to save his house?",
+        "choices": [
+          "Jonah",
+          "Noah",
+          "Abraham"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which woman received the spies in peace?",
+        "choices": [
+          "Deborah",
+          "Rahab",
+          "Ruth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What fell down after being encircled for seven days?",
+        "choices": [
+          "The tower of Babel",
+          "The temple of Dagon",
+          "The walls of Jericho"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "What surrounds us?",
+        "choices": [
+          "A mighty army",
+          "So great a cloud of witnesses",
+          "A wall of fire"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who sold his birthright for one meal?",
+        "choices": [
+          "Reuben",
+          "Esau",
+          "Ishmael"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is our God called?",
+        "choices": [
+          "A flowing river",
+          "A bright star",
+          "A consuming fire"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "Whom have some entertained without knowing it?",
+        "choices": [
+          "Kings",
+          "Prophets",
+          "Angels"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who had been set free?",
+        "choices": [
+          "Titus",
+          "Timothy",
+          "Mark"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did Jesus suffer?",
+        "choices": [
+          "Inside the temple",
+          "On the sea",
+          "Outside of the gate"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

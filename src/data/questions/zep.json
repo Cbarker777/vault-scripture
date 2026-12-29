@@ -1,0 +1,98 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "In the days of which king did the word come?",
+        "choices": [
+          "Josiah",
+          "Hezekiah",
+          "Ahaz"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With what will Jerusalem be searched?",
+        "choices": [
+          "Dogs",
+          "Lamps",
+          "Nets"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will not be able to deliver them?",
+        "choices": [
+          "Their horses",
+          "Their walls",
+          "Their silver and gold"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Which city will be forsaken?",
+        "choices": [
+          "Gaza",
+          "Tyre",
+          "Jericho"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like which city will Moab be?",
+        "choices": [
+          "Sodom",
+          "Babylon",
+          "Samaria"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which city will be made a desolation?",
+        "choices": [
+          "Thebes",
+          "Damascus",
+          "Nineveh"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What are her judges called?",
+        "choices": [
+          "Sleeping dogs",
+          "Evening wolves",
+          "Hungry foxes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How will Yahweh rejoice over them?",
+        "choices": [
+          "With singing",
+          "With trumpets",
+          "With fire"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What are her princes called?",
+        "choices": [
+          "Silent lambs",
+          "Roaring lions",
+          "Evening wolves"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,450 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Among which trees was the man on the red horse?",
+        "choices": [
+          "Myrtle trees",
+          "Olive trees",
+          "Cedars"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many horns did Zechariah see?",
+        "choices": [
+          "Four",
+          "Seven",
+          "Ten"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "For how many years had Yahweh had indignation?",
+        "choices": [
+          "Seventy",
+          "Forty",
+          "Seven"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What did the man have in his hand?",
+        "choices": [
+          "A sword",
+          "A scroll",
+          "A measuring line"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What will Yahweh be around Jerusalem?",
+        "choices": [
+          "A river",
+          "A wall of fire",
+          "A wall of stone"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does he who touches them touch?",
+        "choices": [
+          "The hem of his robe",
+          "The string of his bow",
+          "The apple of his eye"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Which high priest was standing before Yahweh's angel?",
+        "choices": [
+          "Joshua",
+          "Zerubbabel",
+          "Zadok"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was he clothed with?",
+        "choices": [
+          "Filthy garments",
+          "Purple robes",
+          "Armor"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many eyes were on the stone?",
+        "choices": [
+          "Seven",
+          "Four",
+          "Two"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What was the lamp stand made of?",
+        "choices": [
+          "Gold",
+          "Silver",
+          "Brass"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What stood beside it?",
+        "choices": [
+          "Two lions",
+          "Two olive trees",
+          "Two pillars"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "By what will it be done, not might or power?",
+        "choices": [
+          "Yahweh's Spirit",
+          "The king's command",
+          "The people's hands"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What did he see?",
+        "choices": [
+          "A flying scroll",
+          "A burning bush",
+          "A golden calf"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was sitting in the ephah basket?",
+        "choices": [
+          "A child",
+          "A woman",
+          "A king"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like which bird's were the women's wings?",
+        "choices": [
+          "A stork's",
+          "An eagle's",
+          "A dove's"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "How many chariots came out?",
+        "choices": [
+          "Two",
+          "Seven",
+          "Four"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What were the mountains made of?",
+        "choices": [
+          "Gold",
+          "Brass",
+          "Iron"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "On whose head was the crown set?",
+        "choices": [
+          "Zerubbabel's",
+          "Darius'",
+          "Joshua's"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "What did they make their hearts like?",
+        "choices": [
+          "Melted wax",
+          "Flowing water",
+          "Flint"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In which months had the people fasted?",
+        "choices": [
+          "The first and the third",
+          "The fifth and the seventh",
+          "The second and the tenth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom were they told not to oppress?",
+        "choices": [
+          "The king and the prince",
+          "The widow and the fatherless",
+          "The priest and the scribe"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What will fill the streets of the city?",
+        "choices": [
+          "Soldiers marching",
+          "Boys and girls playing",
+          "Merchants selling"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many men will take hold of the skirt of a Jew?",
+        "choices": [
+          "Seven",
+          "Ten",
+          "Two"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will old people have in their hands?",
+        "choices": [
+          "A lamp",
+          "A staff",
+          "A scroll"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "On what will the king come riding?",
+        "choices": [
+          "A white horse",
+          "A camel",
+          "A donkey"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which city heaped up silver like dust?",
+        "choices": [
+          "Gaza",
+          "Ashdod",
+          "Tyre"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What has Ephraim been used to fill?",
+        "choices": [
+          "The cup",
+          "The bow",
+          "The barn"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What are they told to ask of Yahweh?",
+        "choices": [
+          "Gold",
+          "A king",
+          "Rain"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What have spoken vanity?",
+        "choices": [
+          "The trumpets",
+          "The teraphim",
+          "The rivers"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what will the house of Judah be made in battle?",
+        "choices": [
+          "His majestic horse",
+          "His sharp sword",
+          "His strong wall"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "How many pieces of silver were weighed for his wages?",
+        "choices": [
+          "Thirty",
+          "Fifteen",
+          "Fifty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were the two staffs called?",
+        "choices": [
+          "Favor and Union",
+          "Mercy and Truth",
+          "Jachin and Boaz"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To whom were the pieces thrown?",
+        "choices": [
+          "The king",
+          "The poor",
+          "The potter"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "What will Jerusalem be made to the peoples?",
+        "choices": [
+          "A lamp",
+          "A garden",
+          "A cup of reeling"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What kind of stone will Jerusalem be?",
+        "choices": [
+          "A shining stone",
+          "A burdensome stone",
+          "A broken stone"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "For whom will they mourn as for an only son?",
+        "choices": [
+          "The king of Egypt",
+          "The false prophet",
+          "Him whom they have pierced"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "What will be opened for the house of David?",
+        "choices": [
+          "A gate",
+          "A spring",
+          "A book"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What happens when the shepherd is struck?",
+        "choices": [
+          "The wolves will flee",
+          "The lambs will sing",
+          "The sheep will be scattered"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How much will be brought through the fire?",
+        "choices": [
+          "The third part",
+          "The half",
+          "The tenth part"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "What will split in two?",
+        "choices": [
+          "The Mount of Olives",
+          "The Red Sea",
+          "The city wall"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will go out from Jerusalem?",
+        "choices": [
+          "Living waters",
+          "A great army",
+          "Black smoke"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will be on the horses' bells?",
+        "choices": [
+          "\"KING OF KINGS\"",
+          "\"PEACE\"",
+          "\"HOLY TO YAHWEH\""
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

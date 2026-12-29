@@ -1,0 +1,1346 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "In which land did Job live?",
+        "choices": [
+          "Uz",
+          "Nod",
+          "Moab"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many sheep did Job have?",
+        "choices": [
+          "7,000",
+          "3,000",
+          "500"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What struck the house where Job's children were?",
+        "choices": [
+          "Lightning",
+          "A great wind",
+          "A flood"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "With what did Satan strike Job?",
+        "choices": [
+          "Blindness",
+          "Painful sores",
+          "Leprosy of the hand"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which three friends came to Job?",
+        "choices": [
+          "Elihu, Barachel, and Ram",
+          "Eliphaz, Bildad, and Zophar",
+          "Shem, Ham, and Japheth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How long did the friends sit with Job in silence?",
+        "choices": [
+          "Three days",
+          "Seven days and seven nights",
+          "One night"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What did Job curse?",
+        "choices": [
+          "His friends",
+          "The day of his birth",
+          "His wealth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What else did Job say should perish?",
+        "choices": [
+          "The sea",
+          "The night",
+          "The city"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom does Job mention being roused up?",
+        "choices": [
+          "Leviathan",
+          "Behemoth",
+          "Rahab"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "Who answers Job in this chapter?",
+        "choices": [
+          "Eliphaz",
+          "Bildad",
+          "Zophar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What passed before the speaker's face?",
+        "choices": [
+          "A spirit",
+          "A bird",
+          "A flame"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In what does Eliphaz say people dwell?",
+        "choices": [
+          "Houses of clay",
+          "Houses of gold",
+          "Tents of wool"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "To what does trouble-born man compare, as flying upward?",
+        "choices": [
+          "Eagles",
+          "Sparks",
+          "Arrows"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom does God take in their own craftiness?",
+        "choices": [
+          "The wise",
+          "The poor",
+          "The young"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In how many troubles will God deliver?",
+        "choices": [
+          "Six",
+          "Two",
+          "Ten"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "Job's anguish would be heavier than what?",
+        "choices": [
+          "The mountains",
+          "The sand of the seas",
+          "Iron chains"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what does Job compare his brothers?",
+        "choices": [
+          "A brook",
+          "A wall",
+          "A lion"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What food does Job say has no flavor without salt?",
+        "choices": [
+          "The white of an egg",
+          "Barley bread",
+          "Fish"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "Job's days are swifter than what?",
+        "choices": [
+          "An arrow",
+          "An eagle",
+          "A weaver's shuttle"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "With what does Job say his flesh is clothed?",
+        "choices": [
+          "Worms and clods of dust",
+          "Sackcloth",
+          "Scales"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does Job say his life is?",
+        "choices": [
+          "A song",
+          "A breath",
+          "A stone"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "Who speaks to Job in this chapter?",
+        "choices": [
+          "Bildad",
+          "Eliphaz",
+          "Elihu"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does the speaker ask whether it can grow without mire?",
+        "choices": [
+          "Papyrus",
+          "Wheat",
+          "Cedar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the trust of the godless compared to?",
+        "choices": [
+          "A broken sword",
+          "A dry well",
+          "A spider's web"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "Which stars does Job name?",
+        "choices": [
+          "The Lion and the Eagle",
+          "The Scales and the Archer",
+          "The Bear, Orion, and the Pleiades"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Job's days are swifter than what?",
+        "choices": [
+          "A river",
+          "A deer",
+          "A runner"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom does Job say there is none of between them?",
+        "choices": [
+          "A messenger",
+          "A soldier",
+          "An umpire"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "From what did Job say he was fashioned?",
+        "choices": [
+          "Gold",
+          "Clay",
+          "Fire"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Job says he was curdled like what?",
+        "choices": [
+          "Cheese",
+          "Blood",
+          "Wax"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With what did Job say he was knit together?",
+        "choices": [
+          "Threads of gold",
+          "Reeds",
+          "Bones and sinews"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "Who speaks in this chapter?",
+        "choices": [
+          "Bildad",
+          "Zophar",
+          "Elihu"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "An empty-headed man becomes wise when a man is born as what?",
+        "choices": [
+          "A lion's cub",
+          "A wild donkey's colt",
+          "An eagle's chick"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "God's measure is broader than what?",
+        "choices": [
+          "The desert",
+          "The sea",
+          "The sky"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "What did Job say would die with his friends?",
+        "choices": [
+          "Hope",
+          "Wisdom",
+          "Love"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom does Job say to ask for teaching?",
+        "choices": [
+          "The animals",
+          "The kings",
+          "The children"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How do leaders without light stagger?",
+        "choices": [
+          "Like a wounded deer",
+          "Like a blind ox",
+          "Like a drunken man"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "What did Job call his friends?",
+        "choices": [
+          "Faithful brothers",
+          "Roaring lions",
+          "Physicians of no value"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Job say his friends' sayings were?",
+        "choices": [
+          "Words of gold",
+          "Proverbs of ashes",
+          "Songs of joy"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did Job say his feet were put?",
+        "choices": [
+          "In the river",
+          "In the stocks",
+          "On a rock"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "What are man's days said to be?",
+        "choices": [
+          "Few and full of trouble",
+          "Long and full of joy",
+          "Many and quiet"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what does Job compare man's growth and fading?",
+        "choices": [
+          "A flower",
+          "An oak",
+          "A river"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "For what does Job say there is hope if cut down?",
+        "choices": [
+          "A tree",
+          "A man",
+          "A lamb"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "Who answers Job in this chapter?",
+        "choices": [
+          "Bildad",
+          "Eliphaz",
+          "Zophar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what might a wise man fill himself, he asks?",
+        "choices": [
+          "Sweet wine",
+          "Fine bread",
+          "The east wind"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Like what does the wicked shake off unripe grapes?",
+        "choices": [
+          "The fig tree",
+          "The vine",
+          "The palm"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "What did Job call his friends?",
+        "choices": [
+          "Wise teachers",
+          "Miserable comforters",
+          "Swift runners"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Job sew on his skin?",
+        "choices": [
+          "Leather",
+          "Fine linen",
+          "Sackcloth"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where did Job say his witness is?",
+        "choices": [
+          "In Uz",
+          "In heaven",
+          "In the grave"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "What did Job say was ready for him?",
+        "choices": [
+          "The grave",
+          "A crown",
+          "A feast"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was Job made among the people?",
+        "choices": [
+          "A king",
+          "A judge",
+          "A byword"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Job call the worm?",
+        "choices": [
+          "\"My enemy\"",
+          "\"My king\"",
+          "\"My mother\" and \"my sister\""
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "Who speaks in this chapter?",
+        "choices": [
+          "Zophar",
+          "Elihu",
+          "Bildad"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What of the wicked will be put out?",
+        "choices": [
+          "His eyes",
+          "His sons",
+          "His light"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To whom will the wicked be brought?",
+        "choices": [
+          "The judge of Uz",
+          "The captain of the guard",
+          "The king of terrors"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "By what did Job say he had escaped?",
+        "choices": [
+          "The hair of his head",
+          "The edge of a sword",
+          "The skin of his teeth"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who does Job say he knows lives?",
+        "choices": [
+          "His servant",
+          "His father",
+          "His Redeemer"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "With what did Job wish his words were engraved?",
+        "choices": [
+          "An iron pen and lead",
+          "Gold and silver",
+          "Ink on a scroll"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "Who speaks in this chapter?",
+        "choices": [
+          "Zophar",
+          "Eliphaz",
+          "Elihu"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will the wicked man's food become within him?",
+        "choices": [
+          "Cobra venom",
+          "Honey",
+          "Dust"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will strike him through when he flees the iron weapon?",
+        "choices": [
+          "The wooden spear",
+          "The golden sword",
+          "The bronze arrow"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "What does Job ask about the wicked?",
+        "choices": [
+          "Why they never sleep",
+          "Why they are poor",
+          "Why they live and become old"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does Job ask if the wicked are like before the wind?",
+        "choices": [
+          "Oaks",
+          "Mountains",
+          "Stubble"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does Job say shall be sweet to the wicked in burial?",
+        "choices": [
+          "The sound of the harp",
+          "The wine of the feast",
+          "The clods of the valley"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "Who speaks in this chapter?",
+        "choices": [
+          "Bildad",
+          "Zophar",
+          "Eliphaz"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "From whom does he accuse Job of taking pledges?",
+        "choices": [
+          "His brother",
+          "The king",
+          "The priests"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does he tell Job to lay in the dust?",
+        "choices": [
+          "His sword",
+          "His robe",
+          "His treasure"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "How does Job say he will come out after being tried?",
+        "choices": [
+          "Like gold",
+          "Like iron",
+          "Like ashes"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Job wish he knew?",
+        "choices": [
+          "Where he might find God",
+          "When he would die",
+          "Who took his oxen"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Job treasure more than his necessary food?",
+        "choices": [
+          "His friends' advice",
+          "The words of God's mouth",
+          "His gold"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "What do some remove?",
+        "choices": [
+          "Wells",
+          "Landmarks",
+          "Altars"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What do they drive away from the fatherless?",
+        "choices": [
+          "The camel",
+          "The donkey",
+          "The sheep"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "For what does the adulterer's eye wait?",
+        "choices": [
+          "Noon",
+          "Rain",
+          "Twilight"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "Who speaks in this chapter?",
+        "choices": [
+          "Bildad",
+          "Zophar",
+          "Eliphaz"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does he say has no brightness in God's sight?",
+        "choices": [
+          "The sea",
+          "Gold",
+          "The moon"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To what is man compared?",
+        "choices": [
+          "A worm",
+          "A lion",
+          "A reed"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 26,
+    "questions": [
+      {
+        "question": "On what does God hang the earth?",
+        "choices": [
+          "Four pillars",
+          "Nothing",
+          "The clouds"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "In what does God bind up the waters?",
+        "choices": [
+          "A great net",
+          "His thick clouds",
+          "Deep caves"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did God's hand pierce?",
+        "choices": [
+          "The great whale",
+          "The lion",
+          "The swift serpent"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 27,
+    "questions": [
+      {
+        "question": "What did Job say was in his nostrils?",
+        "choices": [
+          "The smoke of incense",
+          "The spirit of God",
+          "The dust of earth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "The wicked man builds his house like what?",
+        "choices": [
+          "An eagle",
+          "A moth",
+          "A bee"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what does the wicked man heap silver up like?",
+        "choices": [
+          "Snow",
+          "Dust",
+          "Wheat"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 28,
+    "questions": [
+      {
+        "question": "The price of wisdom is above what?",
+        "choices": [
+          "Cattle",
+          "Cedar",
+          "Rubies"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is wisdom said to be?",
+        "choices": [
+          "The fear of the Lord",
+          "The count of years",
+          "The skill of kings"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which bird has not seen the path?",
+        "choices": [
+          "The dove",
+          "The raven",
+          "The falcon"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 29,
+    "questions": [
+      {
+        "question": "With what did Job say his steps were washed?",
+        "choices": [
+          "Water",
+          "Wine",
+          "Butter"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Job to the blind?",
+        "choices": [
+          "A staff",
+          "Eyes",
+          "A lamp"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did Job prepare his seat?",
+        "choices": [
+          "In the temple",
+          "On a hill",
+          "In the street by the city gate"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 30,
+    "questions": [
+      {
+        "question": "What did the fathers of those who mocked Job not deserve?",
+        "choices": [
+          "To sit at his table",
+          "To wear his clothes",
+          "To be with the dogs of his flock"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Job says he is a brother to what?",
+        "choices": [
+          "Lions",
+          "Doves",
+          "Jackals"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What has Job's harp turned to?",
+        "choices": [
+          "Dancing",
+          "Silence",
+          "Mourning"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 31,
+    "questions": [
+      {
+        "question": "With what did Job make a covenant?",
+        "choices": [
+          "His eyes",
+          "His hands",
+          "His friends"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What should grow instead of wheat if Job were guilty?",
+        "choices": [
+          "Vines",
+          "Briers",
+          "Barley"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Job wish his accuser had written?",
+        "choices": [
+          "A song",
+          "A pardon",
+          "The indictment"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 32,
+    "questions": [
+      {
+        "question": "Who became angry at Job and his three friends?",
+        "choices": [
+          "Barachel",
+          "Elihu",
+          "Satan"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Why had he waited to speak?",
+        "choices": [
+          "He was young and they were old",
+          "He was ill",
+          "He was away"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does he say his breast is like?",
+        "choices": [
+          "Wine with no vent",
+          "A burning lamp",
+          "A dry well"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 33,
+    "questions": [
+      {
+        "question": "From what did Elihu say he was formed?",
+        "choices": [
+          "Fire",
+          "Clay",
+          "Gold"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "In what does God speak, according to Elihu?",
+        "choices": [
+          "A dream",
+          "An earthquake",
+          "A song"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whose flesh would the restored man's be fresher than?",
+        "choices": [
+          "A lamb's",
+          "A child's",
+          "A king's"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 34,
+    "questions": [
+      {
+        "question": "What does the ear try, as the palate tastes food?",
+        "choices": [
+          "Music",
+          "Thunder",
+          "Words"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does Elihu say Job drinks like water?",
+        "choices": [
+          "Wine",
+          "Tears",
+          "Scorn"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To what would man turn again?",
+        "choices": [
+          "Water",
+          "Fire",
+          "Dust"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 35,
+    "questions": [
+      {
+        "question": "What did Elihu tell Job to look at?",
+        "choices": [
+          "The skies",
+          "The sea",
+          "The mountains"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does God give in the night?",
+        "choices": [
+          "Songs",
+          "Rain",
+          "Silver"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Than what does God make us wiser?",
+        "choices": [
+          "The kings of the earth",
+          "The angels",
+          "The birds of the sky"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 36,
+    "questions": [
+      {
+        "question": "What does Elihu say is with Job?",
+        "choices": [
+          "One who is perfect in knowledge",
+          "One who is rich in cattle",
+          "One who is mighty in war"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does God draw up?",
+        "choices": [
+          "Sheaves of grain",
+          "Pillars of stone",
+          "Drops of water"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "With what does God cover his hands?",
+        "choices": [
+          "The clouds",
+          "The lightning",
+          "Snow"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 37,
+    "questions": [
+      {
+        "question": "What does God tell to fall on the earth?",
+        "choices": [
+          "The stars",
+          "The dust",
+          "The snow"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is given by the breath of God?",
+        "choices": [
+          "Fire",
+          "Grain",
+          "Ice"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What are the skies said to be strong as?",
+        "choices": [
+          "A cast metal mirror",
+          "A wall of stone",
+          "A shield of gold"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 38,
+    "questions": [
+      {
+        "question": "From where did Yahweh answer Job?",
+        "choices": [
+          "The whirlwind",
+          "The burning bush",
+          "The temple"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What sang together?",
+        "choices": [
+          "The mountains",
+          "The rivers",
+          "The morning stars"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Yahweh ask Job if he could bind?",
+        "choices": [
+          "The horns of the ox",
+          "The cluster of the Pleiades",
+          "The wings of the eagle"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 39,
+    "questions": [
+      {
+        "question": "Which bird's wings wave proudly?",
+        "choices": [
+          "The eagle's",
+          "The dove's",
+          "The ostrich's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does the horse say at the trumpet's sound?",
+        "choices": [
+          "\"Peace!\"",
+          "\"Amen!\"",
+          "\"Aha!\""
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which bird mounts up at God's command and nests on high?",
+        "choices": [
+          "The stork",
+          "The raven",
+          "The eagle"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 40,
+    "questions": [
+      {
+        "question": "What did Job lay on his mouth?",
+        "choices": [
+          "A cloth",
+          "Ashes",
+          "His hand"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which creature eats grass as an ox?",
+        "choices": [
+          "Leviathan",
+          "The wild donkey",
+          "Behemoth"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What are its bones like?",
+        "choices": [
+          "Tubes of brass",
+          "Reeds",
+          "Pillars of stone"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 41,
+    "questions": [
+      {
+        "question": "Which creature is asked about being drawn out with a hook?",
+        "choices": [
+          "Behemoth",
+          "The whale",
+          "Leviathan"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What do his sneezes flash out?",
+        "choices": [
+          "Water",
+          "Light",
+          "Dust"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does he count iron as?",
+        "choices": [
+          "Gold",
+          "Clay",
+          "Straw"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 42,
+    "questions": [
+      {
+        "question": "How much did Yahweh give Job compared to before?",
+        "choices": [
+          "Twice as much",
+          "Ten times as much",
+          "The same amount"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Job name his first daughter?",
+        "choices": [
+          "Keziah",
+          "Dinah",
+          "Jemimah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long did Job live after this?",
+        "choices": [
+          "40 years",
+          "140 years",
+          "70 years"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

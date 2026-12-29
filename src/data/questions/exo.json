@@ -1,5 +1,613 @@
 [
   {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Which storage cities did the Israelites build for Pharaoh?",
+        "choices": [
+          "Sodom and Gomorrah",
+          "Pithom and Raamses",
+          "Memphis and Tahpanhes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were the names of the Hebrew midwives?",
+        "choices": [
+          "Leah and Zilpah",
+          "Shiphrah and Puah",
+          "Miriam and Zipporah"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did Pharaoh command that newborn sons be cast?",
+        "choices": [
+          "Into the fire",
+          "Into the desert",
+          "Into the river"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What was the baby placed in?",
+        "choices": [
+          "A papyrus basket",
+          "A clay jar",
+          "A wooden manger"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who named the child Moses?",
+        "choices": [
+          "His sister",
+          "Pharaoh's daughter",
+          "His father"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom was Moses given as a wife?",
+        "choices": [
+          "Miriam",
+          "Asenath",
+          "Zipporah"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "From what did Yahweh's angel appear to Moses?",
+        "choices": [
+          "The middle of a bush",
+          "A cloud over the sea",
+          "A cave"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was Moses told to take off?",
+        "choices": [
+          "His sandals",
+          "His cloak",
+          "His belt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whose flock was Moses keeping?",
+        "choices": [
+          "Aaron's",
+          "Pharaoh's",
+          "Jethro's"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What did Moses' rod become when he threw it down?",
+        "choices": [
+          "A branch",
+          "A flame",
+          "A snake"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What happened to Moses' hand when he took it out of his cloak?",
+        "choices": [
+          "It was leprous",
+          "It was burned",
+          "It was withered"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who would speak for Moses?",
+        "choices": [
+          "Jethro",
+          "Joshua",
+          "Aaron"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What were the people no longer given for making bricks?",
+        "choices": [
+          "Straw",
+          "Water",
+          "Clay"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Pharaoh say about Yahweh?",
+        "choices": [
+          "\"I don't know Yahweh\"",
+          "\"I fear Yahweh\"",
+          "\"I will worship Yahweh\""
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who were beaten by Pharaoh's taskmasters?",
+        "choices": [
+          "The Egyptian priests",
+          "The officers of the children of Israel",
+          "Moses and Aaron"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "By what name did God say he was not known to Abraham, Isaac, and Jacob?",
+        "choices": [
+          "Yahweh",
+          "God Almighty",
+          "The Holy One"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was the mother of Aaron and Moses?",
+        "choices": [
+          "Elisheba",
+          "Jochebed",
+          "Miriam"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Moses say was wrong with him as a speaker?",
+        "choices": [
+          "He had uncircumcised lips",
+          "He was too young",
+          "He did not know the language"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "How old was Moses when he spoke to Pharaoh?",
+        "choices": [
+          "Eighty",
+          "Forty",
+          "One hundred twenty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Aaron's rod do to the magicians' rods?",
+        "choices": [
+          "It burned them",
+          "It swallowed them",
+          "It broke them"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the river's water turn into?",
+        "choices": [
+          "Ice",
+          "Blood",
+          "Mud"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What did Yahweh threaten to plague Egypt's borders with?",
+        "choices": [
+          "Locusts",
+          "Hail",
+          "Frogs"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the dust of the earth become?",
+        "choices": [
+          "Ashes",
+          "Flies",
+          "Lice"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the magicians say to Pharaoh about the plague?",
+        "choices": [
+          "\"This is a trick\"",
+          "\"This will pass\"",
+          "\"This is God's finger\""
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What died in Egypt while Israel's did not?",
+        "choices": [
+          "Livestock",
+          "Fish",
+          "Vineyards"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Moses throw toward the sky to bring boils?",
+        "choices": [
+          "Water from the river",
+          "Sand from the desert",
+          "Ashes from the furnace"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where was there no hail?",
+        "choices": [
+          "Memphis",
+          "Goshen",
+          "Midian"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What did the east wind bring?",
+        "choices": [
+          "Rain",
+          "Quails",
+          "Locusts"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Into what were the locusts driven?",
+        "choices": [
+          "The Red Sea",
+          "The desert",
+          "The Nile delta"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How long did the thick darkness last?",
+        "choices": [
+          "Seven days",
+          "Three days",
+          "One night"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "At what time did Yahweh say he would go out into Egypt?",
+        "choices": [
+          "Sunrise",
+          "Midnight",
+          "Noon"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who in Egypt would die?",
+        "choices": [
+          "The firstborn",
+          "The soldiers",
+          "The magicians"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were the people told to ask of their neighbors?",
+        "choices": [
+          "Horses and chariots",
+          "Jewels of silver and gold",
+          "Bread and wine"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "Where was the lamb's blood to be put?",
+        "choices": [
+          "On the roof",
+          "On the altar",
+          "On the door posts and lintel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many days was unleavened bread to be eaten?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Forty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How long did the children of Israel live in Egypt?",
+        "choices": [
+          "70 years",
+          "430 years",
+          "210 years"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "Whose bones did Moses take with him?",
+        "choices": [
+          "Joseph's",
+          "Jacob's",
+          "Abraham's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How did Yahweh lead the people by night?",
+        "choices": [
+          "In a pillar of fire",
+          "By a bright star",
+          "By the sound of a trumpet"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whose land did God not lead them through, although it was near?",
+        "choices": [
+          "The Edomites'",
+          "The Philistines'",
+          "The Moabites'"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "What did Yahweh use to drive back the sea?",
+        "choices": [
+          "An earthquake",
+          "A pillar of fire",
+          "A strong east wind"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many chosen chariots did Pharaoh take?",
+        "choices": [
+          "Six hundred",
+          "Three hundred",
+          "One thousand"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What happened to Pharaoh's army?",
+        "choices": [
+          "The waters covered it",
+          "It returned to Egypt",
+          "It surrendered to Moses"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "What did Miriam take in her hand?",
+        "choices": [
+          "A harp",
+          "A trumpet",
+          "A tambourine"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Moses throw into the bitter waters to make them sweet?",
+        "choices": [
+          "A tree",
+          "Salt",
+          "A stone"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many springs of water were at Elim?",
+        "choices": [
+          "Seven",
+          "Twelve",
+          "Seventy"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "What covered the camp in the evening?",
+        "choices": [
+          "Locusts",
+          "Frogs",
+          "Quails"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did manna taste like?",
+        "choices": [
+          "Bitter herbs",
+          "Wafers with honey",
+          "Roasted meat"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many years did the children of Israel eat manna?",
+        "choices": [
+          "Forty",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "What did Moses strike to bring out water?",
+        "choices": [
+          "The rock",
+          "The river",
+          "The ground"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who held up Moses' hands?",
+        "choices": [
+          "Joshua and Caleb",
+          "Aaron and Hur",
+          "Nadab and Abihu"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who came to fight with Israel in Rephidim?",
+        "choices": [
+          "Amalek",
+          "Moab",
+          "Edom"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "What were the names of Moses' two sons?",
+        "choices": [
+          "Nadab and Abihu",
+          "Gershom and Eliezer",
+          "Hophni and Phinehas"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What relation was Jethro to Moses?",
+        "choices": [
+          "Father-in-law",
+          "Uncle",
+          "Brother"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Moses do on Jethro's advice?",
+        "choices": [
+          "He built a tent for judging",
+          "He chose able men as rulers over the people",
+          "He returned to Midian"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "In which month after leaving Egypt did the people reach Sinai?",
+        "choices": [
+          "The first",
+          "The seventh",
+          "The third"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Why was all of Mount Sinai covered in smoke?",
+        "choices": [
+          "Yahweh descended on it in fire",
+          "The people burned offerings on it",
+          "Lightning struck the trees"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "On which day was the people to be ready?",
+        "choices": [
+          "The third",
+          "The seventh",
+          "The tenth"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
     "chapter": 20,
     "questions": [
       {
@@ -13,12 +621,660 @@
       },
       {
         "question": "How did the people react when they saw the thunder, lightning, and smoking mountain?",
-        "choices": ["They trembled and stayed at a distance", "They danced for joy", "They climbed the mountain"],
+        "choices": [
+          "They trembled and stayed at a distance",
+          "They danced for joy",
+          "They climbed the mountain"
+        ],
         "correctIndex": 0
       },
       {
         "question": "Which of these is one of the commandments listed in this chapter?",
-        "choices": ["\"You shall not steal\"", "\"You shall not lie to your parents\"", "\"You shall keep the feast\""],
+        "choices": [
+          "\"You shall not steal\"",
+          "\"You shall not lie to your parents\"",
+          "\"You shall keep the feast\""
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "In which year was a Hebrew servant to go free?",
+        "choices": [
+          "The third",
+          "The seventh",
+          "The fiftieth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was to be bored through with an awl if a servant chose to stay?",
+        "choices": [
+          "His ear",
+          "His hand",
+          "His belt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How much was owed if a bull gored a servant?",
+        "choices": [
+          "Twenty shekels of silver",
+          "Five shekels of silver",
+          "Thirty shekels of silver"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "How many oxen were to be paid back for one stolen and killed?",
+        "choices": [
+          "Two",
+          "Five",
+          "Seven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "When was a neighbor's garment taken as a pledge to be returned?",
+        "choices": [
+          "Before the sun goes down",
+          "After seven days",
+          "At the new moon"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were they not to charge the poor to whom they lent money?",
+        "choices": [
+          "Rent",
+          "Interest",
+          "A tithe"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "In which year was the land to rest?",
+        "choices": [
+          "The third",
+          "The seventh",
+          "The tenth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many times a year was a feast to be observed?",
+        "choices": [
+          "Three",
+          "One",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In what was a young goat not to be boiled?",
+        "choices": [
+          "Its mother's milk",
+          "Sea water",
+          "Oil"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "How many pillars did Moses build for the tribes?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Twelve"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long was Moses on the mountain?",
+        "choices": [
+          "Seven days",
+          "Three days",
+          "Forty days and forty nights"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Moses sprinkle on the people?",
+        "choices": [
+          "Water",
+          "Blood",
+          "Oil"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "What wood was the ark to be made of?",
+        "choices": [
+          "Acacia wood",
+          "Cedar wood",
+          "Olive wood"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were to be placed at the ends of the mercy seat?",
+        "choices": [
+          "Two cherubim of gold",
+          "Two silver trumpets",
+          "Two lamps"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many lamps was the lamp stand to have?",
+        "choices": [
+          "Three",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 26,
+    "questions": [
+      {
+        "question": "How many curtains of fine linen was the tabernacle to have?",
+        "choices": [
+          "Ten",
+          "Seven",
+          "Twenty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the veil to separate?",
+        "choices": [
+          "The court from the camp",
+          "The altar from the basin",
+          "The holy place from the most holy"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What hair were the tent's covering curtains made of?",
+        "choices": [
+          "Camels' hair",
+          "Goats' hair",
+          "Horses' hair"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 27,
+    "questions": [
+      {
+        "question": "Where were the horns of the altar to be?",
+        "choices": [
+          "At its center",
+          "On its front side only",
+          "On its four corners"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What kind of oil was to be brought for the light?",
+        "choices": [
+          "Pure olive oil",
+          "Fish oil",
+          "Myrrh oil"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How long was the court to be?",
+        "choices": [
+          "One hundred cubits",
+          "Fifty cubits",
+          "Three hundred cubits"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 28,
+    "questions": [
+      {
+        "question": "How many rows of stones were set in the breastplate?",
+        "choices": [
+          "Four",
+          "Three",
+          "Seven"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was engraved on the gold plate?",
+        "choices": [
+          "\"Holy to Yahweh\"",
+          "\"Aaron the priest\"",
+          "\"Peace to Israel\""
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were on the hem of the robe between the bells?",
+        "choices": [
+          "Figs",
+          "Olives",
+          "Pomegranates"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 29,
+    "questions": [
+      {
+        "question": "Which animals were taken to consecrate the priests?",
+        "choices": [
+          "Seven lambs",
+          "One young bull and two rams",
+          "Two doves and a goat"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where was the ram's blood put on Aaron and his sons?",
+        "choices": [
+          "On the forehead only",
+          "On both palms",
+          "On the right ear, thumb, and big toe"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many lambs were to be offered each day?",
+        "choices": [
+          "Two",
+          "One",
+          "Seven"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 30,
+    "questions": [
+      {
+        "question": "How much was each person counted to give?",
+        "choices": [
+          "Five shekels",
+          "One talent",
+          "Half a shekel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the basin to be made of?",
+        "choices": [
+          "Gold",
+          "Brass",
+          "Silver"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was the basin for?",
+        "choices": [
+          "Cooking",
+          "Washing",
+          "Collecting offerings"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 31,
+    "questions": [
+      {
+        "question": "Which craftsman did Yahweh call by name?",
+        "choices": [
+          "Joshua",
+          "Hur",
+          "Bezalel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was appointed to help the craftsman?",
+        "choices": [
+          "Oholiab",
+          "Caleb",
+          "Eleazar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With what were the stone tablets written?",
+        "choices": [
+          "Moses' rod",
+          "God's finger",
+          "An iron pen"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 32,
+    "questions": [
+      {
+        "question": "What did Aaron make from the gold?",
+        "choices": [
+          "A serpent",
+          "A molten calf",
+          "A crown"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Moses do with the tablets when he saw the dancing?",
+        "choices": [
+          "He broke them",
+          "He hid them",
+          "He gave them to Aaron"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "About how many men fell that day?",
+        "choices": [
+          "Seventy",
+          "Six hundred",
+          "Three thousand"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 33,
+    "questions": [
+      {
+        "question": "What stood at the door of the Tent when Moses entered?",
+        "choices": [
+          "The pillar of cloud",
+          "An angel with a sword",
+          "A burning lamp"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who did not depart from the Tent?",
+        "choices": [
+          "Aaron",
+          "Caleb",
+          "Joshua"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What part of Yahweh was Moses told he would see?",
+        "choices": [
+          "His face",
+          "His hands",
+          "His back"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 34,
+    "questions": [
+      {
+        "question": "What was Moses told to cut?",
+        "choices": [
+          "Two stone tablets",
+          "Twelve pillars",
+          "A wooden ark"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was different about Moses when he came down?",
+        "choices": [
+          "His hair was white",
+          "His face shone",
+          "He could not speak"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Moses put on his face?",
+        "choices": [
+          "A veil",
+          "Oil",
+          "Ashes"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 35,
+    "questions": [
+      {
+        "question": "What were they not to kindle on the Sabbath?",
+        "choices": [
+          "Incense",
+          "A fire",
+          "A torch at the altar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the people bring as an offering?",
+        "choices": [
+          "Jewels of gold",
+          "Swords",
+          "Horses"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the wise-hearted women do?",
+        "choices": [
+          "They carved wood",
+          "They melted brass",
+          "They spun with their hands"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 36,
+    "questions": [
+      {
+        "question": "Why were the people told to stop bringing offerings?",
+        "choices": [
+          "They brought damaged goods",
+          "They brought more than enough",
+          "The work was cancelled"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were the tabernacle's upright boards made of?",
+        "choices": [
+          "Acacia wood",
+          "Cedar wood",
+          "Stone"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What dyed skins covered the tent?",
+        "choices": [
+          "Rams' skins dyed red",
+          "Goat skins dyed blue",
+          "Calf skins dyed purple"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 37,
+    "questions": [
+      {
+        "question": "Who made the ark?",
+        "choices": [
+          "Moses",
+          "Bezalel",
+          "Aaron"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was the lamp stand made of?",
+        "choices": [
+          "Brass",
+          "Pure gold",
+          "Silver"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many branches went out of the lamp stand's sides?",
+        "choices": [
+          "Four",
+          "Six",
+          "Twelve"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 38,
+    "questions": [
+      {
+        "question": "What was the brass for the basin taken from?",
+        "choices": [
+          "The soldiers' shields",
+          "The mirrors of the ministering women",
+          "The Egyptians' chariots"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Under whose hand was the Levites' service?",
+        "choices": [
+          "Eleazar",
+          "Ithamar",
+          "Nadab"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many men were numbered?",
+        "choices": [
+          "144,000",
+          "22,000",
+          "603,550"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 39,
+    "questions": [
+      {
+        "question": "What did they beat thin and cut into wires?",
+        "choices": [
+          "Gold",
+          "Silver",
+          "Brass"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many names were on the stones?",
+        "choices": [
+          "Seven",
+          "Twelve",
+          "Ten"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Moses do when he saw all the finished work?",
+        "choices": [
+          "He blessed them",
+          "He wept",
+          "He tore his clothes"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 40,
+    "questions": [
+      {
+        "question": "On what day was the tabernacle to be raised up?",
+        "choices": [
+          "The tenth day of the seventh month",
+          "The first day of the first month",
+          "The last day of the year"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Moses put into the ark?",
+        "choices": [
+          "The anointing oil",
+          "The brass basin",
+          "The testimony"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Why was Moses not able to enter the Tent?",
+        "choices": [
+          "The cloud stayed on it",
+          "The door was sealed",
+          "The altar was burning"
+        ],
         "correctIndex": 0
       }
     ]

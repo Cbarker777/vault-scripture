@@ -1,0 +1,27 @@
+1:1|From which town was Amos?|Tekoa|Bethlehem|Anathoth
+1:1|What work did Amos do?|He was a herdsman|He was a priest|He was a carpenter
+1:3|How is the number of transgressions expressed?|For three, yes, for four|For one, yes, for two|For six, yes, for seven
+2:6|For what have they sold the needy?|A pair of shoes|A loaf of bread|A cup of wine
+2:4|Which nation is judged for rejecting Yahweh's law?|Judah|Moab|Edom
+2:12|What did they give the Nazirites to drink?|Wine|Water|Vinegar
+3:3|What do two need to do to walk together?|Agree|Sing|Run
+3:12|What does the shepherd rescue from the lion's mouth?|Two legs or a piece of an ear|A whole lamb|The fleece
+3:15|What will perish?|The houses of ivory|The ships of Tarshish|The cedars of Lebanon
+4:1|What are the women on the mountain of Samaria called?|Cows of Bashan|Daughters of kings|Doves of Zion
+4:9|What devoured the fig and olive trees?|Locusts|Fire|Goats
+4:11|Like what were they plucked out of the fire?|A burning stick|A gold ring|A clay pot
+5:24|Like what is justice to roll on?|Rivers|Wheels|Thunder
+5:19|After fleeing a lion, what does the man meet?|A bear|A wolf|A robber
+5:8|Which stars are named?|The Pleiades and Orion|The Bear and the Lion|The Scales and the Archer
+6:4|On what do they lie?|Beds of ivory|Mats of straw|Heaps of gold
+6:5|Who is mentioned as inventing instruments of music?|David|Jubal|Asaph
+6:12|What does he ask if horses do?|Run on the rocks|Swim the sea|Climb trees
+7:7|What did the Lord have in his hand?|A plumb line|A sword|A basket
+7:14|Of what fruit was Amos a farmer?|Sycamore figs|Olives|Grapes
+7:10|Which priest of Bethel accused Amos?|Amaziah|Pashhur|Zadok
+8:1|What was Amos shown?|A basket of summer fruit|A boiling pot|A flying scroll
+8:11|For what will there be a famine?|Hearing Yahweh's words|Bread|Water
+8:9|When will the sun go down?|At noon|At midnight|At dawn
+9:11|What will be raised up?|The tent of David|The tower of Babel|The house of Omri
+9:3|What will bite those who hide in the sea?|The serpent|The shark|The crab
+9:13|Who will overtake the reaper?|The plowman|The shepherd|The merchant

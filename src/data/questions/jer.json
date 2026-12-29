@@ -1,0 +1,1666 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What did Jeremiah say he was?",
+        "choices": [
+          "A child",
+          "A sinner",
+          "A stranger"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Jeremiah see a branch of?",
+        "choices": [
+          "An almond tree",
+          "An olive tree",
+          "A fig tree"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "From which direction was the boiling cauldron tipping?",
+        "choices": [
+          "The south",
+          "The west",
+          "The north"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What have the people cut out for themselves?",
+        "choices": [
+          "Stone tablets",
+          "New roads",
+          "Broken cisterns"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does Yahweh remember about Jerusalem?",
+        "choices": [
+          "The kindness of her youth",
+          "The height of her walls",
+          "The beauty of her kings"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With what might they wash and still be stained?",
+        "choices": [
+          "Lye and soap",
+          "Oil and wine",
+          "Sand and water"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What did Yahweh give backsliding Israel?",
+        "choices": [
+          "A new king",
+          "A crown",
+          "A bill of divorce"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What will Yahweh give them according to his heart?",
+        "choices": [
+          "Shepherds",
+          "Vineyards",
+          "Soldiers"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will no longer come to mind?",
+        "choices": [
+          "The ark of the covenant",
+          "The Red Sea",
+          "The city of David"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What are they told not to sow among?",
+        "choices": [
+          "Stones",
+          "Thorns",
+          "Weeds"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Than what are his horses swifter?",
+        "choices": [
+          "Lions",
+          "Winds",
+          "Eagles"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What are they told to circumcise?",
+        "choices": [
+          "Their ears",
+          "Their lips",
+          "Their heart"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What are they to look for in the streets of Jerusalem?",
+        "choices": [
+          "A lost child",
+          "A man who does justly",
+          "A hidden treasure"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is placed as a bound of the sea?",
+        "choices": [
+          "The rocks",
+          "The sand",
+          "The mountains"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which animals would attack them?",
+        "choices": [
+          "A bear, a dog, and a fox",
+          "A lion, a wolf, and a leopard",
+          "A boar, a snake, and an eagle"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "What are they told to ask for?",
+        "choices": [
+          "New land",
+          "A strong king",
+          "The old paths"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What do they say when there is no peace?",
+        "choices": [
+          "\"War, war!\"",
+          "\"Peace, peace!\"",
+          "\"Woe, woe!\""
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From where does frankincense come?",
+        "choices": [
+          "Egypt",
+          "Tyre",
+          "Sheba"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "What has the house become in their eyes?",
+        "choices": [
+          "A house of cedar",
+          "A den of robbers",
+          "A place of rest"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To which former place of Yahweh's name are they told to go?",
+        "choices": [
+          "Shiloh",
+          "Bethel",
+          "Gilgal"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "For whom do the women make cakes?",
+        "choices": [
+          "The king of Babylon",
+          "The widows",
+          "The queen of the sky"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "Which bird knows her appointed times?",
+        "choices": [
+          "The eagle",
+          "The stork",
+          "The raven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where does he ask if there is no balm?",
+        "choices": [
+          "Gilead",
+          "Hebron",
+          "Lebanon"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is past while they are not saved?",
+        "choices": [
+          "The harvest",
+          "The winter",
+          "The feast"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What does he wish his eyes were?",
+        "choices": [
+          "A spring of tears",
+          "A burning lamp",
+          "A watchtower"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In what is the wise man not to glory?",
+        "choices": [
+          "His wisdom",
+          "His horse",
+          "His sons"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will Yahweh make Jerusalem?",
+        "choices": [
+          "A garden",
+          "A fortress",
+          "Heaps"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "To what are the idols compared?",
+        "choices": [
+          "A palm tree",
+          "A strong bull",
+          "A golden lamp"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "From where is silver brought?",
+        "choices": [
+          "Egypt",
+          "Edom",
+          "Tarshish"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What isn't in man who walks?",
+        "choices": [
+          "To see the sky",
+          "To direct his steps",
+          "To grow weary"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "To what does he compare himself?",
+        "choices": [
+          "A roaring lion",
+          "A gentle lamb",
+          "A broken jar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What had Yahweh called them?",
+        "choices": [
+          "A tall cedar",
+          "A fruitful vine",
+          "A green olive tree"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "The men of which place sought his life?",
+        "choices": [
+          "Anathoth",
+          "Hebron",
+          "Gibeah"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "If he can't keep up with footmen, how can he contend with whom?",
+        "choices": [
+          "Lions",
+          "Horses",
+          "Giants"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What has his heritage become to him?",
+        "choices": [
+          "A lamb in the field",
+          "A lion in the forest",
+          "A bird in a cage"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who have destroyed his vineyard?",
+        "choices": [
+          "Many shepherds",
+          "Many foxes",
+          "Many soldiers"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "What was Jeremiah told to buy?",
+        "choices": [
+          "A clay jar",
+          "A linen belt",
+          "A leather bag"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which animal can't change its spots?",
+        "choices": [
+          "The deer",
+          "The snake",
+          "The leopard"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What had happened to it when he dug it up?",
+        "choices": [
+          "It was marred and good for nothing",
+          "It was as good as new",
+          "It was gone"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "Why is the ground cracked?",
+        "choices": [
+          "There was an earthquake",
+          "There was a fire",
+          "There has been no rain"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which animal forsakes her young because there is no grass?",
+        "choices": [
+          "The lioness",
+          "The donkey",
+          "The hind"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What do the prophets speak in Yahweh's name?",
+        "choices": [
+          "Lies",
+          "Songs",
+          "Riddles"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "Which two men are named as standing before Yahweh?",
+        "choices": [
+          "David and Solomon",
+          "Abraham and Isaac",
+          "Moses and Samuel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many kinds of destroyers are appointed?",
+        "choices": [
+          "Four",
+          "Seven",
+          "Three"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did he do with Yahweh's words when they were found?",
+        "choices": [
+          "He buried them",
+          "He sang them",
+          "He ate them"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "What was Jeremiah told not to take?",
+        "choices": [
+          "A wife",
+          "A sword",
+          "A house"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom will Yahweh send for to catch them?",
+        "choices": [
+          "Shepherds",
+          "Fishermen",
+          "Thieves"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which house was he told not to enter?",
+        "choices": [
+          "The house of mourning",
+          "The king's house",
+          "The house of bread"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "With what is the sin of Judah written?",
+        "choices": [
+          "A brush of gold",
+          "A pen of iron",
+          "Ink"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is deceitful above all things?",
+        "choices": [
+          "The tongue",
+          "The heart",
+          "The eye"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which bird sits on eggs she has not laid?",
+        "choices": [
+          "The partridge",
+          "The ostrich",
+          "The dove"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "To whose house was Jeremiah told to go?",
+        "choices": [
+          "The king's",
+          "The baker's",
+          "The potter's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the potter do with the marred vessel?",
+        "choices": [
+          "He threw it away",
+          "He sold it cheaply",
+          "He made it again into another vessel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "With what do the people plan to strike Jeremiah?",
+        "choices": [
+          "A sword",
+          "Stones",
+          "The tongue"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "What was Jeremiah told to buy?",
+        "choices": [
+          "A linen belt",
+          "A field",
+          "A potter's earthen bottle"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was he told to do with it?",
+        "choices": [
+          "Break it",
+          "Bury it",
+          "Fill it with oil"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will Topheth be called?",
+        "choices": [
+          "The valley of Blessing",
+          "The valley of Slaughter",
+          "The valley of Kings"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "Who struck Jeremiah and put him in the stocks?",
+        "choices": [
+          "Hananiah",
+          "Baruch",
+          "Pashhur"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the word like in his heart?",
+        "choices": [
+          "A burning fire",
+          "A cool stream",
+          "A heavy stone"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Jeremiah curse?",
+        "choices": [
+          "The day he was born",
+          "The king of Judah",
+          "The city gate"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "Which king sent Pashhur to Jeremiah?",
+        "choices": [
+          "Zedekiah",
+          "Josiah",
+          "Hezekiah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Yahweh set before the people?",
+        "choices": [
+          "Bread and water",
+          "The way of life and the way of death",
+          "Gold and silver"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will the king of Babylon do to the city?",
+        "choices": [
+          "Burn it with fire",
+          "Rebuild it",
+          "Buy it"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "With what kind of burial will Jehoiakim be buried?",
+        "choices": [
+          "The burial of a donkey",
+          "The burial of a king",
+          "The burial of a soldier"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what is Coniah compared on Yahweh's hand?",
+        "choices": [
+          "A signet",
+          "A glove",
+          "A scar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "For whom are they told to weep?",
+        "choices": [
+          "Him who goes away",
+          "Him who is dead",
+          "Him who is king"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "What will be raised to David?",
+        "choices": [
+          "A golden throne",
+          "A righteous Branch",
+          "A high tower"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what is Yahweh's word compared, besides fire?",
+        "choices": [
+          "A hammer",
+          "A sword",
+          "A river"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who is told woe for scattering the sheep?",
+        "choices": [
+          "The wolves",
+          "The merchants",
+          "The shepherds"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "How many baskets of figs did Jeremiah see?",
+        "choices": [
+          "Three",
+          "Seven",
+          "Two"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To whom are the good figs compared?",
+        "choices": [
+          "The kings of Egypt",
+          "The priests of Baal",
+          "The captives of Judah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To which king are the bad figs compared?",
+        "choices": [
+          "Josiah",
+          "Zedekiah",
+          "Jeconiah"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "How many years would the nations serve the king of Babylon?",
+        "choices": [
+          "Forty",
+          "Seven",
+          "Seventy"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Jeremiah told to make the nations drink?",
+        "choices": [
+          "The cup of the wine of wrath",
+          "The water of Siloam",
+          "The milk of kindness"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many years had Yahweh's word come to him?",
+        "choices": [
+          "Twenty-three",
+          "Forty",
+          "Seven"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 26,
+    "questions": [
+      {
+        "question": "What did the priests and people say to Jeremiah?",
+        "choices": [
+          "\"You shall be king!\"",
+          "\"Tell us more!\"",
+          "\"You shall surely die!\""
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which earlier prophet is quoted?",
+        "choices": [
+          "Amos",
+          "Micah",
+          "Joel"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What happened to Uriah the prophet?",
+        "choices": [
+          "He was made a priest",
+          "He was killed with the sword",
+          "He escaped to Moab"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 27,
+    "questions": [
+      {
+        "question": "What was Jeremiah told to put on his neck?",
+        "choices": [
+          "Bonds and bars",
+          "A gold chain",
+          "A linen cloth"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Into whose hand were the lands given?",
+        "choices": [
+          "Pharaoh's",
+          "Nebuchadnezzar's",
+          "Cyrus's"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did false prophets say would be brought again from Babylon?",
+        "choices": [
+          "The king's horses",
+          "The vessels of Yahweh's house",
+          "The captives' children"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 28,
+    "questions": [
+      {
+        "question": "Who took the bar from Jeremiah's neck and broke it?",
+        "choices": [
+          "Pashhur",
+          "Shemaiah",
+          "Hananiah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What would replace the bars of wood?",
+        "choices": [
+          "Bars of gold",
+          "Bars of iron",
+          "Ropes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "When did Hananiah die?",
+        "choices": [
+          "After two years",
+          "In the seventh month",
+          "On the next day"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 29,
+    "questions": [
+      {
+        "question": "To whom did Jeremiah send a letter?",
+        "choices": [
+          "The king of Egypt",
+          "The captives in Babylon",
+          "The people of Moab"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were they told to build?",
+        "choices": [
+          "Altars",
+          "Ships",
+          "Houses"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "After how many years would Yahweh visit them?",
+        "choices": [
+          "Forty",
+          "Seventy",
+          "Seven"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 30,
+    "questions": [
+      {
+        "question": "In what was Jeremiah told to write the words?",
+        "choices": [
+          "A stone tablet",
+          "A clay jar",
+          "A book"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is that day called?",
+        "choices": [
+          "The day of rest",
+          "The time of Jacob's trouble",
+          "The year of jubilee"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom will they serve besides Yahweh?",
+        "choices": [
+          "David their king",
+          "The king of Babylon",
+          "The sons of Levi"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 31,
+    "questions": [
+      {
+        "question": "Who weeps for her children?",
+        "choices": [
+          "Leah",
+          "Sarah",
+          "Rachel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What will Yahweh make with Israel and Judah?",
+        "choices": [
+          "A new city",
+          "A new covenant",
+          "A new tent"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where will Yahweh write his law?",
+        "choices": [
+          "On the door posts",
+          "On stone",
+          "In their heart"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 32,
+    "questions": [
+      {
+        "question": "How much did Jeremiah pay for the field?",
+        "choices": [
+          "Seventeen shekels of silver",
+          "Thirty shekels of silver",
+          "Fifty shekels of gold"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In what were the deeds to be put?",
+        "choices": [
+          "A wooden chest",
+          "A leather bag",
+          "An earthen vessel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "From whom did Jeremiah buy the field?",
+        "choices": [
+          "Baruch",
+          "Hanamel",
+          "Zedekiah"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 33,
+    "questions": [
+      {
+        "question": "Where was Jeremiah shut up?",
+        "choices": [
+          "In a cave",
+          "In the court of the guard",
+          "In Babylon"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what does Yahweh have a covenant that can't be broken?",
+        "choices": [
+          "The day and the night",
+          "The sea and the land",
+          "The sun and the stars"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will grow up to David?",
+        "choices": [
+          "A golden vine",
+          "A Branch of righteousness",
+          "A mighty oak"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 34,
+    "questions": [
+      {
+        "question": "Whom were the people to let go free?",
+        "choices": [
+          "Hebrew servants",
+          "Egyptian soldiers",
+          "Babylonian traders"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Between what parts did they pass to make the covenant?",
+        "choices": [
+          "Two rows of stones",
+          "Two fires",
+          "A calf cut in two"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which two fortified cities remained besides Jerusalem?",
+        "choices": [
+          "Lachish and Azekah",
+          "Hebron and Gaza",
+          "Bethel and Dan"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 35,
+    "questions": [
+      {
+        "question": "What did the Rechabites refuse to drink?",
+        "choices": [
+          "Wine",
+          "Water",
+          "Milk"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In what did they live?",
+        "choices": [
+          "Tents",
+          "Caves",
+          "Palaces"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whose command did they obey?",
+        "choices": [
+          "Jeremiah's",
+          "Jonadab's",
+          "Moses'"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 36,
+    "questions": [
+      {
+        "question": "Who wrote down Jeremiah's words?",
+        "choices": [
+          "Ebedmelech",
+          "Gedaliah",
+          "Baruch"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the king do with the scroll?",
+        "choices": [
+          "He read it to the people",
+          "He hid it in the temple",
+          "He cut it and threw it into the fire"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In which house was the king sitting?",
+        "choices": [
+          "The summer house",
+          "The winter house",
+          "The house of cedar"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 37,
+    "questions": [
+      {
+        "question": "In whose house was Jeremiah imprisoned?",
+        "choices": [
+          "Baruch's",
+          "Pashhur's",
+          "Jonathan the scribe's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Jeremiah given to eat daily?",
+        "choices": [
+          "A basket of figs",
+          "A loaf of bread",
+          "A bowl of stew"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Irijah accuse Jeremiah of?",
+        "choices": [
+          "Stealing the vessels",
+          "Killing a priest",
+          "Defecting to the Chaldeans"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 38,
+    "questions": [
+      {
+        "question": "Into what was Jeremiah thrown?",
+        "choices": [
+          "The dungeon",
+          "A furnace",
+          "A river"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who asked the king to rescue Jeremiah?",
+        "choices": [
+          "Ebedmelech",
+          "Baruch",
+          "Hanamel"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was let down to him with the cords?",
+        "choices": [
+          "Bread and water",
+          "A sword and a shield",
+          "Rags and worn-out garments"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 39,
+    "questions": [
+      {
+        "question": "What was done to Zedekiah's eyes?",
+        "choices": [
+          "They were put out",
+          "They were healed",
+          "They were covered"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who gave orders to take care of Jeremiah?",
+        "choices": [
+          "Pharaoh",
+          "Nebuchadnezzar",
+          "Ishmael"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "At what time did Zedekiah flee?",
+        "choices": [
+          "By night",
+          "At noon",
+          "At dawn on the Sabbath"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 40,
+    "questions": [
+      {
+        "question": "Who was made governor over the cities of Judah?",
+        "choices": [
+          "Ishmael",
+          "Gedaliah",
+          "Johanan"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From what did the captain release Jeremiah?",
+        "choices": [
+          "Chains",
+          "A well",
+          "A cage"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom had Baalis sent to kill the governor?",
+        "choices": [
+          "Baruch",
+          "Pashhur",
+          "Ishmael"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 41,
+    "questions": [
+      {
+        "question": "Who struck Gedaliah with the sword?",
+        "choices": [
+          "Johanan",
+          "Nebuzaradan",
+          "Ishmael"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Into what were the slain men thrown?",
+        "choices": [
+          "The sea",
+          "A fire",
+          "A pit"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many men came with their beards shaved?",
+        "choices": [
+          "Seven",
+          "Forty",
+          "Eighty"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 42,
+    "questions": [
+      {
+        "question": "After how many days did Yahweh's word come?",
+        "choices": [
+          "Three",
+          "Forty",
+          "Ten"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where were they told not to go?",
+        "choices": [
+          "Babylon",
+          "Egypt",
+          "Moab"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who came to Jeremiah with a request?",
+        "choices": [
+          "Ishmael",
+          "Johanan",
+          "Zedekiah"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 43,
+    "questions": [
+      {
+        "question": "What did the proud men say to Jeremiah?",
+        "choices": [
+          "\"You speak falsely\"",
+          "\"You speak well\"",
+          "\"You are our king\""
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To which Egyptian city did they come?",
+        "choices": [
+          "Tahpanhes",
+          "Pithom",
+          "On"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was Jeremiah told to hide in mortar?",
+        "choices": [
+          "Great stones",
+          "Gold coins",
+          "A scroll"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 44,
+    "questions": [
+      {
+        "question": "To whom did the people vow to burn incense?",
+        "choices": [
+          "Baal Peor",
+          "The golden calf",
+          "The queen of the sky"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which Pharaoh would be given to his enemies?",
+        "choices": [
+          "Shishak",
+          "Necoh",
+          "Hophra"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many who escape the sword will return to Judah?",
+        "choices": [
+          "Few",
+          "All",
+          "Seventy thousand"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 45,
+    "questions": [
+      {
+        "question": "To whom is this message given?",
+        "choices": [
+          "Gedaliah",
+          "Baruch",
+          "Ebedmelech"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is he told not to seek?",
+        "choices": [
+          "New friends",
+          "A wife",
+          "Great things"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What will be given to him for a prey?",
+        "choices": [
+          "A field",
+          "His life",
+          "A crown"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 46,
+    "questions": [
+      {
+        "question": "By which river was Pharaoh Necoh's army?",
+        "choices": [
+          "The Nile",
+          "The Euphrates",
+          "The Jordan"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is Egypt called?",
+        "choices": [
+          "A roaring lion",
+          "A very beautiful heifer",
+          "A broken reed"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where are they to go to take balm?",
+        "choices": [
+          "Gilead",
+          "Sheba",
+          "Hebron"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 47,
+    "questions": [
+      {
+        "question": "About whom is this message?",
+        "choices": [
+          "The Philistines",
+          "The Moabites",
+          "The Edomites"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "From where do waters rise up?",
+        "choices": [
+          "The south",
+          "The sea",
+          "The north"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What has come on Gaza?",
+        "choices": [
+          "Baldness",
+          "Peace",
+          "Snow"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 48,
+    "questions": [
+      {
+        "question": "About whom is this message?",
+        "choices": [
+          "Egypt",
+          "Moab",
+          "Elam"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which god will go into captivity?",
+        "choices": [
+          "Dagon",
+          "Bel",
+          "Chemosh"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "On what has Moab settled?",
+        "choices": [
+          "His throne",
+          "His riches",
+          "His lees"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 49,
+    "questions": [
+      {
+        "question": "About which people does he ask, \"Is wisdom no more in Teman?\"",
+        "choices": [
+          "Edom",
+          "Ammon",
+          "Elam"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will Yahweh break of Elam?",
+        "choices": [
+          "The gate",
+          "The bow",
+          "The crown"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what have they made their nest high?",
+        "choices": [
+          "The eagle",
+          "The stork",
+          "The raven"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 50,
+    "questions": [
+      {
+        "question": "What has been taken?",
+        "choices": [
+          "Babylon",
+          "Tyre",
+          "Jerusalem"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What have Yahweh's people been?",
+        "choices": [
+          "Strong lions",
+          "Wise sons",
+          "Lost sheep"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which animals have driven Israel away?",
+        "choices": [
+          "Lions",
+          "Wolves",
+          "Dogs"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 51,
+    "questions": [
+      {
+        "question": "What has Babylon been in Yahweh's hand?",
+        "choices": [
+          "An iron rod",
+          "A golden cup",
+          "A clay jar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was bound to the book before it was thrown into the river?",
+        "choices": [
+          "A stone",
+          "A rope of gold",
+          "A lamp"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To whom did Jeremiah give the message for Babylon?",
+        "choices": [
+          "Baruch",
+          "Gedaliah",
+          "Seraiah"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 52,
+    "questions": [
+      {
+        "question": "Where was Zedekiah kept until his death?",
+        "choices": [
+          "In the temple",
+          "In Egypt",
+          "In prison"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which king of Babylon freed Jehoiachin?",
+        "choices": [
+          "Evilmerodach",
+          "Nebuchadnezzar",
+          "Belshazzar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who came into Jerusalem for the king of Babylon?",
+        "choices": [
+          "Rabshakeh",
+          "Nebuzaradan",
+          "Tartan"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

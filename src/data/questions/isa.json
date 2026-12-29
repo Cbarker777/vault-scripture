@@ -1,0 +1,2114 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Whose son was Isaiah?",
+        "choices": [
+          "Hilkiah's",
+          "Buzi's",
+          "Amoz's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Sins as scarlet shall become as white as what?",
+        "choices": [
+          "Snow",
+          "Milk",
+          "Salt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which animals know their owner or master's crib?",
+        "choices": [
+          "The sheep and the goat",
+          "The ox and the donkey",
+          "The horse and the camel"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Into what will swords be beaten?",
+        "choices": [
+          "Shields",
+          "Bells",
+          "Plowshares"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "From where will the law go out?",
+        "choices": [
+          "Zion",
+          "Sinai",
+          "Babylon"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To which creatures will men throw their idols?",
+        "choices": [
+          "Moles and bats",
+          "Dogs and wolves",
+          "Fish and frogs"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Whom will Yahweh give to be their princes?",
+        "choices": [
+          "Boys",
+          "Strangers",
+          "Old men"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom does Yahweh call haughty?",
+        "choices": [
+          "The kings of Edom",
+          "The daughters of Zion",
+          "The sons of Egypt"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will there be instead of sweet spices?",
+        "choices": [
+          "Smoke",
+          "Rottenness",
+          "Salt"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "How many women will take hold of one man?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Ten"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will be created over Mount Zion by night?",
+        "choices": [
+          "A thick darkness",
+          "The shining of a flaming fire",
+          "A ring of stars"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will be beautiful and glorious in that day?",
+        "choices": [
+          "The king's palace",
+          "The city wall",
+          "Yahweh's branch"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What did the vineyard yield instead of grapes?",
+        "choices": [
+          "Thorns only",
+          "Wild grapes",
+          "Figs"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is Yahweh's vineyard?",
+        "choices": [
+          "The city of Tyre",
+          "The land of Egypt",
+          "The house of Israel"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Woe to those who call evil what?",
+        "choices": [
+          "Strong",
+          "Good",
+          "Wise"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "How many wings did each seraph have?",
+        "choices": [
+          "Four",
+          "Two",
+          "Six"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the seraph take from the altar?",
+        "choices": [
+          "A live coal",
+          "A scroll",
+          "A golden bowl"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In the year of which king's death did Isaiah see the Lord?",
+        "choices": [
+          "Hezekiah",
+          "Uzziah",
+          "Ahaz"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "What will the virgin's son be named?",
+        "choices": [
+          "Immanuel",
+          "Shearjashub",
+          "David"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who went with Isaiah to meet Ahaz?",
+        "choices": [
+          "The priest Uriah",
+          "His son Shearjashub",
+          "The king of Syria"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will Yahweh whistle for from Assyria?",
+        "choices": [
+          "The fly",
+          "The wolf",
+          "The bee"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What was the prophet's son to be named?",
+        "choices": [
+          "Maher Shalal Hash Baz",
+          "Immanuel",
+          "Shearjashub"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which gently flowing waters did the people refuse?",
+        "choices": [
+          "Jordan",
+          "Shiloah",
+          "Kishon"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will Yahweh be to both houses of Israel?",
+        "choices": [
+          "A shining lamp",
+          "A river",
+          "A trap and a snare"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What did the people who walked in darkness see?",
+        "choices": [
+          "A great light",
+          "A great army",
+          "A burning city"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which of these is a name of the child?",
+        "choices": [
+          "Prince of Peace",
+          "Son of Thunder",
+          "King of Salem"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will each one eat in his hunger?",
+        "choices": [
+          "The flesh of his own arm",
+          "The grass of the field",
+          "The bread of angels"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What is the Assyrian called?",
+        "choices": [
+          "The lamp of the nations",
+          "The rod of Yahweh's anger",
+          "The shield of Jacob"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What tool does the prophet ask about boasting?",
+        "choices": [
+          "A plow",
+          "A needle",
+          "An ax"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To what is the number of Israel compared?",
+        "choices": [
+          "The sand of the sea",
+          "The stars of heaven",
+          "The leaves of the forest"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "From whose stock will a shoot come?",
+        "choices": [
+          "Levi's",
+          "Jesse's",
+          "Joseph's"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With which animal will the wolf live?",
+        "choices": [
+          "The lion",
+          "The lamb",
+          "The ox"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will the lion eat?",
+        "choices": [
+          "Honey",
+          "Straw",
+          "Bread"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "From where will they draw water with joy?",
+        "choices": [
+          "The river of life",
+          "The pools of Siloam",
+          "The wells of salvation"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What has Yah become to him?",
+        "choices": [
+          "A wall",
+          "A king",
+          "Salvation"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does the speaker say has turned away?",
+        "choices": [
+          "The enemy",
+          "The river",
+          "God's anger"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "Whom will Yahweh stir up against Babylon?",
+        "choices": [
+          "The Egyptians",
+          "The Philistines",
+          "The Medes"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To which cities' overthrow will Babylon's be compared?",
+        "choices": [
+          "Tyre and Sidon",
+          "Ai and Jericho",
+          "Sodom and Gomorrah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which creatures will live in the ruined city?",
+        "choices": [
+          "Sheep and cattle",
+          "Wild animals of the desert",
+          "Fish and birds of the sea"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "From where has the \"morning star\" fallen?",
+        "choices": [
+          "Heaven",
+          "The palace",
+          "Lebanon"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Against which king is the parable?",
+        "choices": [
+          "The king of Babylon",
+          "The king of Moab",
+          "The king of Egypt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is spread out under the fallen king?",
+        "choices": [
+          "Roses",
+          "Maggots",
+          "Ashes"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "Whose burden is given here?",
+        "choices": [
+          "Edom's",
+          "Tyre's",
+          "Moab's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To where do her nobles flee?",
+        "choices": [
+          "Joppa",
+          "Zoar",
+          "Haran"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is on all of their heads in mourning?",
+        "choices": [
+          "Baldness",
+          "Crowns",
+          "Ashes"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "What has been heard of Moab?",
+        "choices": [
+          "His pride",
+          "His wisdom",
+          "His kindness"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what are the daughters of Moab compared?",
+        "choices": [
+          "Wandering birds",
+          "Lost sheep",
+          "Broken jars"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Within how many years will Moab's glory be brought into contempt?",
+        "choices": [
+          "Seven",
+          "Forty",
+          "Three"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "Which city will be a ruinous heap?",
+        "choices": [
+          "Tyre",
+          "Damascus",
+          "Babylon"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will be left as when an olive tree is shaken?",
+        "choices": [
+          "A broken branch",
+          "A few olives",
+          "Dry leaves"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what do the peoples roar?",
+        "choices": [
+          "The seas",
+          "Lions",
+          "Thunder"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "Beyond which land's rivers is the land of rustling wings?",
+        "choices": [
+          "Egypt",
+          "Assyria",
+          "Ethiopia"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In what do the ambassadors travel on the waters?",
+        "choices": [
+          "Vessels of papyrus",
+          "Ships of cedar",
+          "Boats of iron"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what will they be left on the mountains?",
+        "choices": [
+          "Ravenous birds",
+          "The snow",
+          "The sheep"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "On what does Yahweh ride into Egypt?",
+        "choices": [
+          "A white horse",
+          "A chariot of fire",
+          "A swift cloud"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Between which two lands will there be a highway?",
+        "choices": [
+          "Israel and Edom",
+          "Egypt and Assyria",
+          "Babylon and Tyre"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many cities in Egypt will speak the language of Canaan?",
+        "choices": [
+          "Five",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "How did Isaiah walk?",
+        "choices": [
+          "In armor",
+          "Naked and barefoot",
+          "In royal robes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many years did Isaiah do this as a sign?",
+        "choices": [
+          "Seven",
+          "Three",
+          "One"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which city did Tartan fight against?",
+        "choices": [
+          "Ashdod",
+          "Gaza",
+          "Jerusalem"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "What has fallen?",
+        "choices": [
+          "Egypt",
+          "Babylon",
+          "Damascus"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom was the prophet told to set?",
+        "choices": [
+          "A king",
+          "A watchman",
+          "A judge"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does the caller from Seir ask about?",
+        "choices": [
+          "The harvest",
+          "The road",
+          "The night"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "What will be laid on Eliakim's shoulder?",
+        "choices": [
+          "The key of David's house",
+          "A yoke of iron",
+          "A purple robe"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Over what was Shebna?",
+        "choices": [
+          "The army",
+          "The house",
+          "The vineyards"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the people say instead of weeping?",
+        "choices": [
+          "\"Let's eat and drink, for tomorrow we will die\"",
+          "\"Let's go up to Zion\"",
+          "\"Let's return to Egypt\""
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "Whose burden is given here?",
+        "choices": [
+          "Tyre's",
+          "Moab's",
+          "Egypt's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many years will the city be forgotten?",
+        "choices": [
+          "Forty",
+          "Seventy",
+          "Seven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whose harvest was her revenue?",
+        "choices": [
+          "The Jordan's",
+          "The Nile's",
+          "The Euphrates'"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "Like whom will the earth stagger?",
+        "choices": [
+          "A wounded lion",
+          "A drunken man",
+          "A blind man"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will be confounded and ashamed?",
+        "choices": [
+          "The sea and the land",
+          "The kings and priests",
+          "The moon and the sun"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What has the earth been because of its inhabitants?",
+        "choices": [
+          "Blessed",
+          "Divided",
+          "Polluted"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "What will the Lord wipe away from all faces?",
+        "choices": [
+          "Tears",
+          "Dust",
+          "Smiles"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will Yahweh make for all peoples on this mountain?",
+        "choices": [
+          "A feast",
+          "A tower",
+          "A throne"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what will Moab be trodden down?",
+        "choices": [
+          "Straw",
+          "Grapes",
+          "Clay"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 26,
+    "questions": [
+      {
+        "question": "In what will God keep the steadfast mind?",
+        "choices": [
+          "Great wealth",
+          "Deep sleep",
+          "Perfect peace"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is Yahweh called?",
+        "choices": [
+          "A burning lamp",
+          "An everlasting Rock",
+          "A flowing river"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What are those who dwell in the dust told to do?",
+        "choices": [
+          "Be silent",
+          "Return to sleep",
+          "Awake and sing"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 27,
+    "questions": [
+      {
+        "question": "Which creature will Yahweh punish with his sword?",
+        "choices": [
+          "Behemoth",
+          "The boar",
+          "Leviathan"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "About what are they to sing?",
+        "choices": [
+          "A mighty river",
+          "A pleasant vineyard",
+          "A golden city"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will be blown in that day?",
+        "choices": [
+          "A strong wind",
+          "A great trumpet",
+          "A shepherd's pipe"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 28,
+    "questions": [
+      {
+        "question": "What do the drunkards of Ephraim have?",
+        "choices": [
+          "A cup of gold",
+          "A crown of pride",
+          "A sword of iron"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is laid in Zion for a foundation?",
+        "choices": [
+          "A tried and precious cornerstone",
+          "A bar of gold",
+          "A cedar beam"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is too short to stretch out on?",
+        "choices": [
+          "The road",
+          "The bed",
+          "The roof"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 29,
+    "questions": [
+      {
+        "question": "By what name is the city David encamped at called?",
+        "choices": [
+          "Shiloh",
+          "Ariel",
+          "Hephzibah"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what are men who turn things upside down compared?",
+        "choices": [
+          "A ship without a sail",
+          "Sheep without a shepherd",
+          "Clay questioning the potter"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "With what do the people honor Yahweh while their heart is far?",
+        "choices": [
+          "Their lips",
+          "Their gold",
+          "Their hands"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 30,
+    "questions": [
+      {
+        "question": "Where did they set out to go without asking?",
+        "choices": [
+          "Babylon",
+          "Tyre",
+          "Egypt"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In what will be their strength?",
+        "choices": [
+          "Quietness and confidence",
+          "Horses and chariots",
+          "Gold and silver"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many times brighter will the sun's light be?",
+        "choices": [
+          "Two",
+          "Seven",
+          "Ten"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 31,
+    "questions": [
+      {
+        "question": "Where do they go down for help?",
+        "choices": [
+          "Egypt",
+          "Assyria",
+          "Edom"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what will Yahweh protect Jerusalem?",
+        "choices": [
+          "Birds hovering",
+          "A wall of fire",
+          "A sleeping lion"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What are the Egyptians' horses said to be?",
+        "choices": [
+          "Swift as eagles",
+          "Strong as iron",
+          "Flesh, not spirit"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 32,
+    "questions": [
+      {
+        "question": "What will a man be like in a dry land?",
+        "choices": [
+          "Streams of water",
+          "A burning sun",
+          "A tall palm"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which women are told to rise up and listen?",
+        "choices": [
+          "Those who are at ease",
+          "Those who are in mourning",
+          "Those who are queens"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will be the work of righteousness?",
+        "choices": [
+          "War",
+          "Peace",
+          "Riches"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 33,
+    "questions": [
+      {
+        "question": "Which three things is Yahweh said to be?",
+        "choices": [
+          "Shepherd, potter, and builder",
+          "Priest, prophet, and scribe",
+          "Judge, lawgiver, and king"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What withers away?",
+        "choices": [
+          "Babylon",
+          "Tarshish",
+          "Lebanon"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What won't the inhabitant say?",
+        "choices": [
+          "\"I am rich\"",
+          "\"I am sick\"",
+          "\"I am home\""
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 34,
+    "questions": [
+      {
+        "question": "Like what will the sky be rolled up?",
+        "choices": [
+          "A tent",
+          "A scroll",
+          "A carpet"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "In which city does Yahweh have a sacrifice?",
+        "choices": [
+          "Damascus",
+          "Tyre",
+          "Bozrah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which creature will meet with the wolves?",
+        "choices": [
+          "Tame oxen",
+          "Wild animals of the desert",
+          "Lambs"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 35,
+    "questions": [
+      {
+        "question": "Like what will the desert blossom?",
+        "choices": [
+          "A rose",
+          "A cedar",
+          "A lily pond"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How will the lame man leap?",
+        "choices": [
+          "Like a lamb",
+          "Like a deer",
+          "Like a lion"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will the highway be called?",
+        "choices": [
+          "The Holy Way",
+          "The King's Road",
+          "The Way of the Sea"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 36,
+    "questions": [
+      {
+        "question": "Whom did the king of Assyria send to Jerusalem?",
+        "choices": [
+          "Rabshakeh",
+          "Tartan",
+          "Nebuzaradan"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what did he compare Egypt?",
+        "choices": [
+          "A strong tower",
+          "A bruised reed",
+          "A lame horse"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which language did they not want him to use?",
+        "choices": [
+          "The Jews' language",
+          "The Syrian language",
+          "The Egyptian language"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 37,
+    "questions": [
+      {
+        "question": "To which prophet did Hezekiah send?",
+        "choices": [
+          "Isaiah",
+          "Jeremiah",
+          "Micah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will Yahweh put in Sennacherib's nose?",
+        "choices": [
+          "A ring of gold",
+          "His hook",
+          "Smoke"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many men in the Assyrian camp were struck?",
+        "choices": [
+          "70,000",
+          "24,000",
+          "185,000"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 38,
+    "questions": [
+      {
+        "question": "How many years were added to Hezekiah's life?",
+        "choices": [
+          "Fifteen",
+          "Seven",
+          "Forty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What moved back ten steps?",
+        "choices": [
+          "The city gate",
+          "The army",
+          "The shadow on the sundial"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was laid on the boil?",
+        "choices": [
+          "Oil",
+          "A cake of figs",
+          "Honey"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 39,
+    "questions": [
+      {
+        "question": "Who sent letters and a present to Hezekiah?",
+        "choices": [
+          "Sennacherib",
+          "Merodach Baladan",
+          "Tirhakah"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Hezekiah show the messengers?",
+        "choices": [
+          "All his treasures",
+          "His army only",
+          "The temple scrolls"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To where would everything be carried?",
+        "choices": [
+          "Assyria",
+          "Babylon",
+          "Egypt"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 40,
+    "questions": [
+      {
+        "question": "What does the voice call out to prepare?",
+        "choices": [
+          "A feast",
+          "The way of Yahweh",
+          "A battle"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With wings like what will they mount up?",
+        "choices": [
+          "Doves",
+          "Eagles",
+          "Angels"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is all flesh?",
+        "choices": [
+          "Dust",
+          "Grass",
+          "Stone"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 41,
+    "questions": [
+      {
+        "question": "Whom does Yahweh call his friend?",
+        "choices": [
+          "Abraham",
+          "Moses",
+          "Noah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does Yahweh call Jacob?",
+        "choices": [
+          "A lion",
+          "A worm",
+          "A tree"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Into what will Yahweh make Israel?",
+        "choices": [
+          "A golden cup",
+          "A strong ship",
+          "A threshing instrument"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 42,
+    "questions": [
+      {
+        "question": "What will the servant not break?",
+        "choices": [
+          "A bruised reed",
+          "A clay pot",
+          "A strong bow"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What are they to sing to Yahweh?",
+        "choices": [
+          "A new song",
+          "A lament",
+          "A battle cry"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who is said to be blind?",
+        "choices": [
+          "The king of Tyre",
+          "Yahweh's servant",
+          "The watchman"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 43,
+    "questions": [
+      {
+        "question": "What will not burn you when you walk through it?",
+        "choices": [
+          "The sun",
+          "The fire",
+          "The desert"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which land was given as Israel's ransom?",
+        "choices": [
+          "Edom",
+          "Babylon",
+          "Egypt"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What will Yahweh make in the wilderness?",
+        "choices": [
+          "A wall",
+          "A throne",
+          "A way"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 44,
+    "questions": [
+      {
+        "question": "Whom does Yahweh call his shepherd?",
+        "choices": [
+          "Cyrus",
+          "David",
+          "Hezekiah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which tree does the idol maker cut down?",
+        "choices": [
+          "Willow",
+          "Cedar",
+          "Fig"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does he do with part of the wood?",
+        "choices": [
+          "He builds a boat",
+          "He makes a bow",
+          "He warms himself and bakes bread"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 45,
+    "questions": [
+      {
+        "question": "Who is called Yahweh's anointed?",
+        "choices": [
+          "Darius",
+          "Uzziah",
+          "Cyrus"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To what is one who strives with his Maker compared?",
+        "choices": [
+          "A wild ox",
+          "A clay pot",
+          "A broken sword"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will every knee do?",
+        "choices": [
+          "Break",
+          "Tremble",
+          "Bow"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 46,
+    "questions": [
+      {
+        "question": "Which two gods bow down and stoop?",
+        "choices": [
+          "Bel and Nebo",
+          "Baal and Dagon",
+          "Molech and Chemosh"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Until when will Yahweh carry them?",
+        "choices": [
+          "The harvest",
+          "Old age",
+          "The seventh year"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does Yahweh call from the east?",
+        "choices": [
+          "A ravenous bird",
+          "A great wind",
+          "A white horse"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 47,
+    "questions": [
+      {
+        "question": "Whose virgin daughter is told to sit in the dust?",
+        "choices": [
+          "Zion's",
+          "Babylon's",
+          "Egypt's"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is she told to take?",
+        "choices": [
+          "The millstones",
+          "The harp",
+          "The crown"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who are told to stand up and save her?",
+        "choices": [
+          "The soldiers",
+          "The priests of Zion",
+          "The stargazers"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 48,
+    "questions": [
+      {
+        "question": "In what has Yahweh chosen them?",
+        "choices": [
+          "The furnace of affliction",
+          "The time of plenty",
+          "The house of kings"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what would their peace have been?",
+        "choices": [
+          "A mountain",
+          "A river",
+          "A garden"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "For whom is there no peace?",
+        "choices": [
+          "The poor",
+          "The young",
+          "The wicked"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 49,
+    "questions": [
+      {
+        "question": "Where has Yahweh engraved Zion?",
+        "choices": [
+          "On a stone tablet",
+          "On the gates",
+          "On the palms of his hands"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom does he ask whether she can forget her nursing child?",
+        "choices": [
+          "A woman",
+          "A queen",
+          "A widow"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what has Yahweh made the servant's mouth?",
+        "choices": [
+          "A sharp sword",
+          "A trumpet",
+          "A river"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 50,
+    "questions": [
+      {
+        "question": "To whom did he give his back?",
+        "choices": [
+          "Those who carried him",
+          "Those who loved him",
+          "Those who beat him"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the Lord Yahweh give him?",
+        "choices": [
+          "The tongue of those who are taught",
+          "The sword of a king",
+          "The harp of David"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what has he set his face?",
+        "choices": [
+          "A lion",
+          "A lamp",
+          "A flint"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 51,
+    "questions": [
+      {
+        "question": "To whom are they told to look?",
+        "choices": [
+          "Moses and Miriam",
+          "David and Bathsheba",
+          "Abraham and Sarah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What will Yahweh make Zion's wilderness like?",
+        "choices": [
+          "Goshen",
+          "Lebanon",
+          "Eden"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What has Jerusalem drunk from Yahweh's hand?",
+        "choices": [
+          "The cup of his wrath",
+          "The water of life",
+          "The wine of joy"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 52,
+    "questions": [
+      {
+        "question": "What is beautiful on the mountains?",
+        "choices": [
+          "The snow in winter",
+          "The walls of the city",
+          "The feet of him who brings good news"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is Zion told to put on?",
+        "choices": [
+          "Her sandals",
+          "Her strength",
+          "Her veil"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "For what were they sold?",
+        "choices": [
+          "Nothing",
+          "Thirty shekels",
+          "A field"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 53,
+    "questions": [
+      {
+        "question": "Like what was he led to the slaughter?",
+        "choices": [
+          "An ox",
+          "A lamb",
+          "A dove"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what have we all gone astray?",
+        "choices": [
+          "Sheep",
+          "Birds",
+          "Oxen"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With whom did they make his grave?",
+        "choices": [
+          "The kings",
+          "The prophets",
+          "The wicked"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 54,
+    "questions": [
+      {
+        "question": "What are they told to enlarge?",
+        "choices": [
+          "The place of their tent",
+          "The field of wheat",
+          "The city gate"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To the waters of whom does Yahweh compare this?",
+        "choices": [
+          "Moses",
+          "Jonah",
+          "Noah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What won't prevail against them?",
+        "choices": [
+          "Any song sung to them",
+          "Any weapon formed against them",
+          "Any storm at sea"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 55,
+    "questions": [
+      {
+        "question": "For what price may they buy wine and milk?",
+        "choices": [
+          "For silver",
+          "For a day's labor",
+          "Without money"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Than what are the heavens higher?",
+        "choices": [
+          "The earth",
+          "The sea",
+          "The stars"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will the trees of the fields do?",
+        "choices": [
+          "Bow down",
+          "Wither",
+          "Clap their hands"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 56,
+    "questions": [
+      {
+        "question": "What will Yahweh's house be called?",
+        "choices": [
+          "A house of cedar",
+          "A house of kings",
+          "A house of prayer"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To what are the watchmen compared?",
+        "choices": [
+          "Sleeping lions",
+          "Broken bells",
+          "Mute dogs"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the blessed man to keep?",
+        "choices": [
+          "The Sabbath",
+          "The gate",
+          "The vineyard"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 57,
+    "questions": [
+      {
+        "question": "To what are the wicked compared?",
+        "choices": [
+          "The troubled sea",
+          "A dry land",
+          "A burning fire"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With whom does the high and lofty One dwell?",
+        "choices": [
+          "Him who has a contrite and humble spirit",
+          "Him who has great wealth",
+          "Him who rules nations"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is there not for the wicked?",
+        "choices": [
+          "Bread",
+          "Peace",
+          "Work"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 58,
+    "questions": [
+      {
+        "question": "What is one to do with his bread?",
+        "choices": [
+          "Share it with the hungry",
+          "Store it for winter",
+          "Burn it as an offering"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what is the voice to be lifted up?",
+        "choices": [
+          "A trumpet",
+          "A drum",
+          "A bell"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what will they be?",
+        "choices": [
+          "A watered garden",
+          "A strong wall",
+          "A tall cedar"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 59,
+    "questions": [
+      {
+        "question": "What is not shortened?",
+        "choices": [
+          "The day",
+          "The king's rule",
+          "Yahweh's hand"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did he put on his head?",
+        "choices": [
+          "A crown of gold",
+          "A turban of linen",
+          "A helmet of salvation"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What do they hatch?",
+        "choices": [
+          "Eagles' eggs",
+          "Raven's eggs",
+          "Adders' eggs"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 60,
+    "questions": [
+      {
+        "question": "What do those from Sheba bring?",
+        "choices": [
+          "Cedar and stone",
+          "Gold and frankincense",
+          "Horses and mules"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What are they told to do because their light has come?",
+        "choices": [
+          "Arise and shine",
+          "Sleep and rest",
+          "Fast and mourn"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will the walls be called?",
+        "choices": [
+          "Strength",
+          "Zion",
+          "Salvation"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 61,
+    "questions": [
+      {
+        "question": "What will be given for ashes?",
+        "choices": [
+          "A garland",
+          "A sword",
+          "A lamp"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What good is the anointed one to do to the humble?",
+        "choices": [
+          "Give silver",
+          "Build houses",
+          "Preach good news"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does Yahweh hate?",
+        "choices": [
+          "Robbery and iniquity",
+          "Songs and dancing",
+          "Silver and gold"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 62,
+    "questions": [
+      {
+        "question": "What will the land be called?",
+        "choices": [
+          "Ariel",
+          "Ephrathah",
+          "Beulah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom has Yahweh set on the walls?",
+        "choices": [
+          "Watchmen",
+          "Archers",
+          "Singers"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Over whom does a bridegroom rejoice?",
+        "choices": [
+          "His bride",
+          "His friends",
+          "His harvest"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 63,
+    "questions": [
+      {
+        "question": "From where does the one with dyed garments come?",
+        "choices": [
+          "Edom",
+          "Egypt",
+          "Tyre"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What has he trodden alone?",
+        "choices": [
+          "The road",
+          "The threshing floor",
+          "The wine press"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whose days did he remember?",
+        "choices": [
+          "Moses'",
+          "David's",
+          "Solomon's"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 64,
+    "questions": [
+      {
+        "question": "What is Yahweh to the clay?",
+        "choices": [
+          "The river",
+          "The potter",
+          "The kiln"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what is all our righteousness compared?",
+        "choices": [
+          "A golden crown",
+          "A dry well",
+          "A polluted garment"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does he ask Yahweh to tear?",
+        "choices": [
+          "The veil",
+          "The nets",
+          "The heavens"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 65,
+    "questions": [
+      {
+        "question": "What will be the serpent's food?",
+        "choices": [
+          "Straw",
+          "Dust",
+          "Honey"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does Yahweh create?",
+        "choices": [
+          "A new sea",
+          "New heavens and a new earth",
+          "A new temple of gold"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "At what age would one who dies be considered a youth?",
+        "choices": [
+          "Seventy",
+          "Forty",
+          "One hundred"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 66,
+    "questions": [
+      {
+        "question": "What is heaven called?",
+        "choices": [
+          "Yahweh's footstool",
+          "Yahweh's throne",
+          "Yahweh's garden"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like whom will Yahweh comfort them?",
+        "choices": [
+          "A king",
+          "A shepherd",
+          "A mother"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What will not die?",
+        "choices": [
+          "Their king",
+          "Their worm",
+          "Their name"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,706 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Who was brought to keep King David warm?",
+        "choices": [
+          "Bathsheba",
+          "Abishag",
+          "Haggith"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who exalted himself, saying \"I will be king\"?",
+        "choices": [
+          "Absalom",
+          "Joab",
+          "Adonijah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who anointed Solomon with oil?",
+        "choices": [
+          "Zadok",
+          "Abiathar",
+          "Joab"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "How many years did David reign over Israel?",
+        "choices": [
+          "Forty",
+          "Seven",
+          "Thirty-three"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Joab take hold of in Yahweh's Tent?",
+        "choices": [
+          "The horns of the altar",
+          "The ark",
+          "The veil"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was Shimei told to stay?",
+        "choices": [
+          "Hebron",
+          "Bahurim",
+          "Jerusalem"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What did Solomon ask God for?",
+        "choices": [
+          "Long life",
+          "Riches",
+          "An understanding heart"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Solomon order to be done to the living child?",
+        "choices": [
+          "Sent to Egypt",
+          "Given to the priests",
+          "Divided in two"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How did Yahweh appear to Solomon at Gibeon?",
+        "choices": [
+          "In a dream",
+          "In a fire",
+          "In a cloud"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "How many proverbs did Solomon speak?",
+        "choices": [
+          "One thousand",
+          "Seven hundred",
+          "Three thousand"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many officers provided food for the king?",
+        "choices": [
+          "Seven",
+          "Thirty",
+          "Twelve"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Solomon's largeness of heart compared to?",
+        "choices": [
+          "The stars of the sky",
+          "The cedars of Lebanon",
+          "The sand on the seashore"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What trees did Solomon ask to be cut from Lebanon?",
+        "choices": [
+          "Acacia",
+          "Olive",
+          "Cedar"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was king of Tyre?",
+        "choices": [
+          "Toi",
+          "Hiram",
+          "Shishak"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Solomon give Hiram's household for food?",
+        "choices": [
+          "Fish",
+          "Wheat",
+          "Dates"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "How many years did it take to build the house?",
+        "choices": [
+          "Seven",
+          "Thirteen",
+          "Forty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How long was the house Solomon built for Yahweh?",
+        "choices": [
+          "Sixty cubits",
+          "One hundred cubits",
+          "Thirty cubits"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was not heard in the house while it was being built?",
+        "choices": [
+          "Any singing",
+          "Any tool of iron",
+          "Any foreign speech"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "How many years did Solomon spend building his own house?",
+        "choices": [
+          "Thirteen",
+          "Seven",
+          "Twenty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were the two pillars named?",
+        "choices": [
+          "Gerizim and Ebal",
+          "Urim and Thummim",
+          "Jachin and Boaz"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "On what did the molten sea stand?",
+        "choices": [
+          "Twelve oxen",
+          "Four lions",
+          "Ten wheels"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What was in the ark?",
+        "choices": [
+          "A jar of manna",
+          "Aaron's rod",
+          "Two stone tablets"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What filled Yahweh's house?",
+        "choices": [
+          "A strong wind",
+          "The cloud",
+          "Bright light"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many cattle did Solomon offer?",
+        "choices": [
+          "Three thousand",
+          "Seven hundred",
+          "Twenty-two thousand"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "How many cities did Solomon give Hiram?",
+        "choices": [
+          "Twenty",
+          "Twelve",
+          "Forty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Hiram call the cities?",
+        "choices": [
+          "The land of Nod",
+          "The land of Ophir",
+          "The land of Cabul"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which city did Pharaoh give his daughter?",
+        "choices": [
+          "Hazor",
+          "Gezer",
+          "Megiddo"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "Who came to test Solomon with hard questions?",
+        "choices": [
+          "The king of Tyre",
+          "The queen of Sheba",
+          "Pharaoh's daughter"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was the king's throne made of?",
+        "choices": [
+          "Ivory overlaid with gold",
+          "Cedar overlaid with silver",
+          "Marble"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How often did the ships of Tarshish return?",
+        "choices": [
+          "Every three years",
+          "Every month",
+          "Every seven years"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "How many wives, princesses, did Solomon have?",
+        "choices": [
+          "Three hundred",
+          "Seven hundred",
+          "Seventy"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Into how many pieces did Ahijah tear the garment?",
+        "choices": [
+          "Ten",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many tribes would be given to Jeroboam?",
+        "choices": [
+          "Twelve",
+          "Ten",
+          "Two"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "Whose advice did Rehoboam follow?",
+        "choices": [
+          "The young men's",
+          "The old men's",
+          "The prophets'"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Jeroboam make?",
+        "choices": [
+          "A bronze serpent",
+          "A silver ark",
+          "Two calves of gold"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In which two places did Jeroboam set them?",
+        "choices": [
+          "Bethel and Dan",
+          "Shechem and Hebron",
+          "Gilgal and Shiloh"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "What happened to Jeroboam's hand?",
+        "choices": [
+          "It dried up",
+          "It turned leprous",
+          "It was cut off"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What killed the man of God on the road?",
+        "choices": [
+          "A robber",
+          "A lion",
+          "A bear"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which future king was named?",
+        "choices": [
+          "Josiah",
+          "Hezekiah",
+          "Asa"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "Which son of Jeroboam became sick?",
+        "choices": [
+          "Nadab",
+          "Abijah",
+          "Asa"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was wrong with the prophet Ahijah?",
+        "choices": [
+          "He could not walk",
+          "He could not see",
+          "He could not speak"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which king of Egypt came up against Jerusalem?",
+        "choices": [
+          "Necho",
+          "So",
+          "Shishak"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "Whom did Asa remove from being queen?",
+        "choices": [
+          "His wife Azubah",
+          "His sister",
+          "His mother Maacah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In what was Asa diseased in his old age?",
+        "choices": [
+          "His eyes",
+          "His lungs",
+          "His feet"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who conspired against Nadab and struck him?",
+        "choices": [
+          "Omri",
+          "Baasha",
+          "Zimri"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "How long did Zimri reign in Tirzah?",
+        "choices": [
+          "Two years",
+          "Seven days",
+          "Twelve years"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From whom did Omri buy the hill of Samaria?",
+        "choices": [
+          "Shemer",
+          "Naboth",
+          "Hiram"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom did Ahab take as his wife?",
+        "choices": [
+          "Athaliah",
+          "Maacah",
+          "Jezebel"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "What birds fed Elijah by the brook?",
+        "choices": [
+          "Ravens",
+          "Doves",
+          "Eagles"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In which town did a widow provide for Elijah?",
+        "choices": [
+          "Zarephath",
+          "Tekoa",
+          "Shunem"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What would not run out until rain came?",
+        "choices": [
+          "The wine and the figs",
+          "The meal and the oil",
+          "The water and the salt"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "How many prophets of Baal were gathered?",
+        "choices": [
+          "450",
+          "400",
+          "850"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many stones did Elijah take for the altar?",
+        "choices": [
+          "Twelve",
+          "Seven",
+          "Three"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the servant see rising out of the sea?",
+        "choices": [
+          "A small cloud like a man's hand",
+          "A great wave",
+          "A flock of birds"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "Under what kind of tree did Elijah sit?",
+        "choices": [
+          "An oak",
+          "A juniper tree",
+          "A fig tree"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What came after the fire?",
+        "choices": [
+          "A great flood",
+          "A still small voice",
+          "A trumpet blast"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was Elisha doing when Elijah found him?",
+        "choices": [
+          "Tending sheep",
+          "Repairing nets",
+          "Plowing with oxen"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "Who was the king of Syria that besieged Samaria?",
+        "choices": [
+          "Hazael",
+          "Rezin",
+          "Ben Hadad"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the Syrians say Israel's god was a god of?",
+        "choices": [
+          "The valleys",
+          "The hills",
+          "The sea"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What fell on the men who fled to Aphek?",
+        "choices": [
+          "Hail",
+          "The wall",
+          "Fire"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "What did Naboth own that Ahab wanted?",
+        "choices": [
+          "A vineyard",
+          "A horse",
+          "A well"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How was Naboth killed?",
+        "choices": [
+          "He was stoned",
+          "He was hanged",
+          "He was drowned"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What would eat Jezebel by the rampart of Jezreel?",
+        "choices": [
+          "Lions",
+          "Dogs",
+          "Ravens"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "Which prophet did Ahab hate?",
+        "choices": [
+          "Zedekiah",
+          "Elisha",
+          "Micaiah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How was Ahab wounded?",
+        "choices": [
+          "By a stone from a sling",
+          "By an arrow drawn at random",
+          "By a fall from his chariot"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Zedekiah make for himself?",
+        "choices": [
+          "Horns of iron",
+          "A yoke of wood",
+          "A crown of gold"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

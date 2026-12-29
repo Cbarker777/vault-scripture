@@ -1,0 +1,34 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "About which people is the vision?",
+        "choices": [
+          "Moab",
+          "Ammon",
+          "Edom"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Like what do they mount on high?",
+        "choices": [
+          "The raven",
+          "The eagle",
+          "The cloud"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To whom did Edom do violence?",
+        "choices": [
+          "His father Isaac",
+          "His cousin Lot",
+          "His brother Jacob"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

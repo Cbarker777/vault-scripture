@@ -11,6 +11,7 @@ npm install
 npm run dev       # dev server
 npm test          # vitest
 npm run ingest:bible   # re-pull the WEB text into src/data/bible/*.json
+npm run build:questions # recompile scripts/questions/*.txt into src/data/questions/*.json
 ```
 
 ## Deploying on Unraid (Docker)

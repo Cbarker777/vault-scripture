@@ -1,0 +1,98 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What are they to supply in their faith?",
+        "choices": [
+          "Moral excellence",
+          "Great wealth",
+          "Physical strength"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what is the word of prophecy compared?",
+        "choices": [
+          "A trumpet in battle",
+          "A lamp shining in a dark place",
+          "A well in a desert"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where were they when they heard the voice?",
+        "choices": [
+          "In the temple",
+          "In a boat",
+          "On the holy mountain"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Which animal spoke and stopped the prophet's madness?",
+        "choices": [
+          "A serpent",
+          "An ox",
+          "A donkey"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom did God deliver from the distress of the wicked?",
+        "choices": [
+          "Jonah",
+          "Daniel",
+          "Lot"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What returns to its own vomit?",
+        "choices": [
+          "The sow",
+          "The dog",
+          "The wolf"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What is one day like with the Lord?",
+        "choices": [
+          "A thousand years",
+          "A single hour",
+          "Seventy years"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whose letters does Peter mention?",
+        "choices": [
+          "John's",
+          "Paul's",
+          "James'"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Like what will the day of the Lord come?",
+        "choices": [
+          "A gentle rain",
+          "A great ship",
+          "A thief in the night"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

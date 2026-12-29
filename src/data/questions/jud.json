@@ -1,0 +1,34 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Whose brother is Jude?",
+        "choices": [
+          "John",
+          "Peter",
+          "James"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "About whose body did Michael argue with the devil?",
+        "choices": [
+          "Moses'",
+          "Elijah's",
+          "Adam's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was the seventh from Adam?",
+        "choices": [
+          "Noah",
+          "Lamech",
+          "Enoch"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

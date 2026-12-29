@@ -1,0 +1,162 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "To how many tribes is the letter written?",
+        "choices": [
+          "Twelve",
+          "Ten",
+          "Two"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what is one who doubts compared?",
+        "choices": [
+          "A broken reed",
+          "A wave of the sea",
+          "A dry leaf"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is one told to ask God for if he lacks it?",
+        "choices": [
+          "Bread",
+          "Wisdom",
+          "Strength"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Who is given a good place to sit?",
+        "choices": [
+          "The poor man",
+          "The oldest man",
+          "The one in fine clothing"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is faith without works?",
+        "choices": [
+          "Small",
+          "Blind",
+          "Dead"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which woman received the messengers?",
+        "choices": [
+          "Rahab",
+          "Deborah",
+          "Esther"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What turns a great ship?",
+        "choices": [
+          "A small rudder",
+          "A strong rope",
+          "A large sail"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what is the tongue compared?",
+        "choices": [
+          "A river",
+          "A fire",
+          "A stone"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is put into horses' mouths?",
+        "choices": [
+          "Bits",
+          "Grain",
+          "Coals"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "To what is life compared?",
+        "choices": [
+          "A river",
+          "A vapor",
+          "A shadow"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will the devil do if resisted?",
+        "choices": [
+          "Laugh",
+          "Return",
+          "Flee"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To whom does God give grace?",
+        "choices": [
+          "The proud",
+          "The humble",
+          "The wealthy"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "Whose patience is mentioned?",
+        "choices": [
+          "Noah's",
+          "Moses'",
+          "Job's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who prayed that it might not rain?",
+        "choices": [
+          "Elisha",
+          "Elijah",
+          "Samuel"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what are the elders to anoint the sick?",
+        "choices": [
+          "Water",
+          "Wine",
+          "Oil"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

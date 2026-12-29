@@ -1,0 +1,194 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "To the saints of which city is this written?",
+        "choices": [
+          "Corinth",
+          "Rome",
+          "Ephesus"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "With what were they sealed?",
+        "choices": [
+          "A king's ring",
+          "The promised Holy Spirit",
+          "Hot wax"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was Christ made over all things for the assembly?",
+        "choices": [
+          "Gate",
+          "Head",
+          "Lamp"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "By what have they been saved through faith?",
+        "choices": [
+          "Works",
+          "Grace",
+          "Wealth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is Christ Jesus called?",
+        "choices": [
+          "The chief cornerstone",
+          "The outer wall",
+          "The door post"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Christ break down?",
+        "choices": [
+          "The city gate",
+          "The altar",
+          "The middle wall of partition"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What does Paul call himself?",
+        "choices": [
+          "The king of the Gentiles",
+          "The scribe of the law",
+          "The prisoner of Christ Jesus"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does Paul do before the Father?",
+        "choices": [
+          "He lifts a cup",
+          "He sings",
+          "He bows his knees"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does Paul say he is among the saints?",
+        "choices": [
+          "The oldest",
+          "The very least",
+          "The strongest"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What are they not to let go down on their wrath?",
+        "choices": [
+          "The sun",
+          "The rain",
+          "The curtain"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many Lords, faiths, and baptisms are there?",
+        "choices": [
+          "Three",
+          "Seven",
+          "One"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is one who stole told to do?",
+        "choices": [
+          "Leave the city",
+          "Work with his hands",
+          "Pay a tax"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "With what are they told not to be drunken?",
+        "choices": [
+          "Power",
+          "Wine",
+          "Anger"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom are husbands told to love?",
+        "choices": [
+          "Their servants",
+          "Their neighbors",
+          "Their wives"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "As children of what are they to walk?",
+        "choices": [
+          "Light",
+          "Darkness",
+          "Kings"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "What is faith called in the armor?",
+        "choices": [
+          "The helmet",
+          "The belt",
+          "The shield"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the sword called?",
+        "choices": [
+          "The sword of the Spirit",
+          "The sword of Gideon",
+          "The sword of Rome"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who would make Paul's affairs known to them?",
+        "choices": [
+          "Titus",
+          "Demas",
+          "Tychicus"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

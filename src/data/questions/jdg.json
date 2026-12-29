@@ -1,0 +1,674 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Which tribe was to go up first against the Canaanites?",
+        "choices": [
+          "Judah",
+          "Benjamin",
+          "Dan"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was cut off from Adoni-Bezek?",
+        "choices": [
+          "His hair",
+          "His ears",
+          "His thumbs and big toes"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whose descendants were the Kenites who went up from the city of palm trees?",
+        "choices": [
+          "Moses' brother-in-law",
+          "Caleb's cousin",
+          "Joshua's father"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Who came up from Gilgal to Bochim?",
+        "choices": [
+          "Yahweh's angel",
+          "Phinehas",
+          "The king of Hazor"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom did Yahweh raise up to save the people?",
+        "choices": [
+          "Kings",
+          "Judges",
+          "Giants"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How old was Joshua when he died?",
+        "choices": [
+          "120",
+          "80",
+          "110"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Which judge was left-handed?",
+        "choices": [
+          "Othniel",
+          "Shamgar",
+          "Ehud"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which king is described as a very fat man?",
+        "choices": [
+          "Jabin",
+          "Sisera",
+          "Eglon"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Shamgar use to strike six hundred Philistines?",
+        "choices": [
+          "A jawbone",
+          "An ox goad",
+          "A sling"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "Who was the prophetess judging Israel?",
+        "choices": [
+          "Jael",
+          "Huldah",
+          "Deborah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How did Jael kill Sisera?",
+        "choices": [
+          "With poison",
+          "With a tent peg",
+          "With a sword"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many chariots of iron did Jabin have?",
+        "choices": [
+          "Nine hundred",
+          "Three hundred",
+          "Six hundred"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "Who sang with Deborah?",
+        "choices": [
+          "Barak",
+          "Gideon",
+          "Jael"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Jael give Sisera when he asked for water?",
+        "choices": [
+          "Wine",
+          "Honey",
+          "Milk"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who looked out the window waiting for Sisera?",
+        "choices": [
+          "His wife",
+          "His sister",
+          "His mother"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "Where was Gideon beating out wheat?",
+        "choices": [
+          "On the roof",
+          "In the wine press",
+          "In a cave"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Gideon put on the threshing floor?",
+        "choices": [
+          "A fleece of wool",
+          "A bowl of oil",
+          "A sword"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was Gideon told to throw down?",
+        "choices": [
+          "The city wall",
+          "The watchtower",
+          "The altar of Baal"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "How many men lapped the water?",
+        "choices": [
+          "Ten thousand",
+          "Three hundred",
+          "Twenty-two thousand"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Gideon put in each man's hands?",
+        "choices": [
+          "A bow and a quiver",
+          "A sword and a shield",
+          "A trumpet and an empty pitcher with a torch"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What tumbled into the camp of Midian in the dream?",
+        "choices": [
+          "A great stone",
+          "A burning star",
+          "A cake of barley bread"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What did Gideon make out of the gold?",
+        "choices": [
+          "An ephod",
+          "A crown",
+          "A calf"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many sons did Gideon have?",
+        "choices": [
+          "Twelve",
+          "Seventy",
+          "Thirty"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who killed Zebah and Zalmunna?",
+        "choices": [
+          "Jether",
+          "Abimelech",
+          "Gideon"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "How did Abimelech's youngest brother Jotham survive?",
+        "choices": [
+          "He paid a ransom",
+          "He hid himself",
+          "He fled to Egypt"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which plant did the trees finally ask to be king?",
+        "choices": [
+          "The bramble",
+          "The olive tree",
+          "The vine"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did a woman throw on Abimelech's head?",
+        "choices": [
+          "A pot of boiling water",
+          "An upper millstone",
+          "A roof beam"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "How many sons did Jair have?",
+        "choices": [
+          "Thirty",
+          "Seventy",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How long did Tola judge Israel?",
+        "choices": [
+          "Twenty-three years",
+          "Forty years",
+          "Seven years"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the people do with the foreign gods?",
+        "choices": [
+          "They hid them in a cave",
+          "They sold them",
+          "They put them away"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "Whose son was Jephthah?",
+        "choices": [
+          "Gilead's",
+          "Gideon's",
+          "Jair's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who came out first to meet Jephthah on his return?",
+        "choices": [
+          "His wife",
+          "His daughter",
+          "His servant"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How long did Jephthah's daughter ask to be left alone?",
+        "choices": [
+          "Two months",
+          "Seven days",
+          "One year"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "Which word could the Ephraimites not pronounce?",
+        "choices": [
+          "Mizpah",
+          "Shibboleth",
+          "Gilead"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How long did Jephthah judge Israel?",
+        "choices": [
+          "Twenty years",
+          "Six years",
+          "Forty years"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "On what did Abdon's sons and grandsons ride?",
+        "choices": [
+          "Donkey colts",
+          "Camels",
+          "Horses"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "What was the name of Samson's father?",
+        "choices": [
+          "Jephthah",
+          "Elkanah",
+          "Manoah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the child to be from the womb?",
+        "choices": [
+          "A priest",
+          "A king",
+          "A Nazirite"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In what did Yahweh's angel ascend?",
+        "choices": [
+          "A chariot",
+          "A whirlwind",
+          "The flame of the altar"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "Which animal did Samson tear apart?",
+        "choices": [
+          "A bear",
+          "A young lion",
+          "A wolf"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Samson find in the carcass?",
+        "choices": [
+          "A sword",
+          "Bees and honey",
+          "Gold coins"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was the prize for solving Samson's riddle?",
+        "choices": [
+          "Thirty shekels of silver",
+          "Three hundred sheep",
+          "Thirty linen garments and thirty changes of clothing"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "How many foxes did Samson catch?",
+        "choices": [
+          "Thirty",
+          "One thousand",
+          "Three hundred"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Samson use to strike a thousand men?",
+        "choices": [
+          "An ox goad",
+          "The jawbone of a donkey",
+          "An iron rod"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How long did Samson judge Israel?",
+        "choices": [
+          "Forty years",
+          "Twenty years",
+          "Seven years"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "Whom did Samson love in the valley of Sorek?",
+        "choices": [
+          "Delilah",
+          "Jael",
+          "Michal"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was done to Samson as he slept?",
+        "choices": [
+          "His feet were bound with gold",
+          "His sword was taken",
+          "His hair was shaved off"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Samson take hold of in the house of the Philistines?",
+        "choices": [
+          "The great door",
+          "The two middle pillars",
+          "The altar"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "How many pieces of silver had Micah taken from his mother?",
+        "choices": [
+          "30",
+          "1,100",
+          "200"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Micah ask the Levite to be to him?",
+        "choices": [
+          "A son and a servant",
+          "A father and a priest",
+          "A guard and a guide"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From which town did the young Levite come?",
+        "choices": [
+          "Bethlehem",
+          "Shiloh",
+          "Hebron"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "How many men did the children of Dan send to explore?",
+        "choices": [
+          "Five",
+          "Two",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which city did the Danites burn?",
+        "choices": [
+          "Gibeah",
+          "Laish",
+          "Jericho"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the Danites take from Micah's house?",
+        "choices": [
+          "The oxen and plow",
+          "The engraved image, ephod, and teraphim",
+          "The grain and wine"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "In which city of Benjamin did the Levite stop to lodge?",
+        "choices": [
+          "Ramah",
+          "Gibeah",
+          "Jerusalem"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Into how many pieces was the concubine's body divided?",
+        "choices": [
+          "Seven",
+          "Twelve",
+          "Three"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who took the travelers in at evening?",
+        "choices": [
+          "An old man",
+          "A young widow",
+          "A priest"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "How many chosen left-handed men could sling stones without missing?",
+        "choices": [
+          "Three hundred",
+          "Six hundred",
+          "Seven hundred"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where did six hundred men flee?",
+        "choices": [
+          "The cave of Adullam",
+          "The rock of Rimmon",
+          "The oak of Mamre"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did the congregation assemble?",
+        "choices": [
+          "Shiloh",
+          "Mizpah",
+          "Gilgal"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "How many young virgins were found in Jabesh Gilead?",
+        "choices": [
+          "Two hundred",
+          "Four hundred",
+          "Six hundred"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were the daughters of Shiloh doing when taken?",
+        "choices": [
+          "Dancing",
+          "Drawing water",
+          "Gleaning"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did everyone do when there was no king in Israel?",
+        "choices": [
+          "What was right in his own eyes",
+          "What the elders commanded",
+          "What the priests taught"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

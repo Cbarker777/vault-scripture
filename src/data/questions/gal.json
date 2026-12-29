@@ -1,0 +1,194 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "How long did Paul stay with Peter?",
+        "choices": [
+          "Three years",
+          "Forty days",
+          "Fifteen days"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To where did Paul go away before returning to Damascus?",
+        "choices": [
+          "Egypt",
+          "Spain",
+          "Arabia"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom else did Paul see among the apostles?",
+        "choices": [
+          "James, the Lord's brother",
+          "John",
+          "Andrew"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "After how many years did Paul go up again to Jerusalem?",
+        "choices": [
+          "Fourteen",
+          "Three",
+          "Seven"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom did Paul resist to his face?",
+        "choices": [
+          "Peter",
+          "James",
+          "Barnabas"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which Greek companion went along?",
+        "choices": [
+          "Titus",
+          "Luke",
+          "Demas"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What does Paul call the law?",
+        "choices": [
+          "A tutor",
+          "A wall",
+          "A king"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many years later did the law come?",
+        "choices": [
+          "400",
+          "70",
+          "430"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who believed God, and it was counted to him for righteousness?",
+        "choices": [
+          "Abraham",
+          "Moses",
+          "David"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "Which mountain represents Hagar?",
+        "choices": [
+          "Sinai",
+          "Zion",
+          "Hermon"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What would they have plucked out and given to Paul?",
+        "choices": [
+          "Their hair",
+          "Their teeth",
+          "Their eyes"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many sons did Abraham have, in Paul's example?",
+        "choices": [
+          "Two",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "Which is listed first in the fruit of the Spirit?",
+        "choices": [
+          "Love",
+          "Joy",
+          "Patience"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What grows through the whole lump?",
+        "choices": [
+          "A little salt",
+          "A little oil",
+          "A little yeast"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In which word is the whole law fulfilled?",
+        "choices": [
+          "\"You shall not steal\"",
+          "\"You shall love your neighbor as yourself\"",
+          "\"Remember the Sabbath\""
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "What will a man reap?",
+        "choices": [
+          "What he sows",
+          "What he buys",
+          "What he finds"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How did Paul write with his own hand?",
+        "choices": [
+          "In a foreign language",
+          "In red ink",
+          "With large letters"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Paul bear on his body?",
+        "choices": [
+          "The marks of the Lord Jesus",
+          "A coat of armor",
+          "A golden chain"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "About which city is the burden?",
+        "choices": [
+          "Nineveh",
+          "Babylon",
+          "Tyre"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What are the clouds said to be?",
+        "choices": [
+          "The dust of his feet",
+          "The smoke of his anger",
+          "The walls of his house"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is Yahweh in the day of trouble?",
+        "choices": [
+          "A lamp",
+          "A judge",
+          "A stronghold"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What color are the shields of the mighty men?",
+        "choices": [
+          "Red",
+          "Black",
+          "White"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where do the chariots rage?",
+        "choices": [
+          "On the hills",
+          "In the streets",
+          "In the river"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What animal's den does he ask about?",
+        "choices": [
+          "The bears'",
+          "The lions'",
+          "The foxes'"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What is the city called?",
+        "choices": [
+          "The bloody city",
+          "The holy city",
+          "The silent city"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To which city is it compared?",
+        "choices": [
+          "No-Amon",
+          "Jericho",
+          "Damascus"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what will the fortresses be?",
+        "choices": [
+          "Walls of iron",
+          "Nests of eagles",
+          "Fig trees with ripe figs"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

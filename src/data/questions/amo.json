@@ -1,0 +1,290 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "From which town was Amos?",
+        "choices": [
+          "Bethlehem",
+          "Tekoa",
+          "Anathoth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What work did Amos do?",
+        "choices": [
+          "He was a herdsman",
+          "He was a priest",
+          "He was a carpenter"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How is the number of transgressions expressed?",
+        "choices": [
+          "For one, yes, for two",
+          "For six, yes, for seven",
+          "For three, yes, for four"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "For what have they sold the needy?",
+        "choices": [
+          "A loaf of bread",
+          "A pair of shoes",
+          "A cup of wine"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which nation is judged for rejecting Yahweh's law?",
+        "choices": [
+          "Moab",
+          "Edom",
+          "Judah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did they give the Nazirites to drink?",
+        "choices": [
+          "Wine",
+          "Water",
+          "Vinegar"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What do two need to do to walk together?",
+        "choices": [
+          "Agree",
+          "Sing",
+          "Run"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does the shepherd rescue from the lion's mouth?",
+        "choices": [
+          "A whole lamb",
+          "Two legs or a piece of an ear",
+          "The fleece"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will perish?",
+        "choices": [
+          "The ships of Tarshish",
+          "The houses of ivory",
+          "The cedars of Lebanon"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What are the women on the mountain of Samaria called?",
+        "choices": [
+          "Cows of Bashan",
+          "Daughters of kings",
+          "Doves of Zion"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What devoured the fig and olive trees?",
+        "choices": [
+          "Locusts",
+          "Fire",
+          "Goats"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Like what were they plucked out of the fire?",
+        "choices": [
+          "A burning stick",
+          "A gold ring",
+          "A clay pot"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "Like what is justice to roll on?",
+        "choices": [
+          "Wheels",
+          "Thunder",
+          "Rivers"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "After fleeing a lion, what does the man meet?",
+        "choices": [
+          "A wolf",
+          "A robber",
+          "A bear"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which stars are named?",
+        "choices": [
+          "The Bear and the Lion",
+          "The Scales and the Archer",
+          "The Pleiades and Orion"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "On what do they lie?",
+        "choices": [
+          "Mats of straw",
+          "Beds of ivory",
+          "Heaps of gold"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who is mentioned as inventing instruments of music?",
+        "choices": [
+          "Jubal",
+          "Asaph",
+          "David"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does he ask if horses do?",
+        "choices": [
+          "Swim the sea",
+          "Run on the rocks",
+          "Climb trees"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "What did the Lord have in his hand?",
+        "choices": [
+          "A sword",
+          "A plumb line",
+          "A basket"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Of what fruit was Amos a farmer?",
+        "choices": [
+          "Olives",
+          "Sycamore figs",
+          "Grapes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which priest of Bethel accused Amos?",
+        "choices": [
+          "Pashhur",
+          "Amaziah",
+          "Zadok"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What was Amos shown?",
+        "choices": [
+          "A boiling pot",
+          "A flying scroll",
+          "A basket of summer fruit"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "For what will there be a famine?",
+        "choices": [
+          "Bread",
+          "Water",
+          "Hearing Yahweh's words"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "When will the sun go down?",
+        "choices": [
+          "At midnight",
+          "At noon",
+          "At dawn"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "What will be raised up?",
+        "choices": [
+          "The tower of Babel",
+          "The tent of David",
+          "The house of Omri"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will bite those who hide in the sea?",
+        "choices": [
+          "The shark",
+          "The crab",
+          "The serpent"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who will overtake the reaper?",
+        "choices": [
+          "The plowman",
+          "The shepherd",
+          "The merchant"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

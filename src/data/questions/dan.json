@@ -1,21 +1,385 @@
 [
   {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What new name was Daniel given?",
+        "choices": [
+          "Shadrach",
+          "Abednego",
+          "Belteshazzar"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Daniel ask to eat and drink?",
+        "choices": [
+          "Vegetables and water",
+          "Meat and wine",
+          "Bread and milk"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many days did the test last?",
+        "choices": [
+          "Ten",
+          "Seven",
+          "Forty"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "What was the head of the image made of?",
+        "choices": [
+          "Silver",
+          "Iron",
+          "Gold"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What struck the image on its feet?",
+        "choices": [
+          "A stone cut without hands",
+          "A bolt of lightning",
+          "A great hammer"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were the feet made of?",
+        "choices": [
+          "Iron and clay",
+          "Brass and wood",
+          "Silver and stone"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "How high was the golden image?",
+        "choices": [
+          "Six cubits",
+          "One hundred cubits",
+          "Sixty cubits"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How much hotter was the furnace made?",
+        "choices": [
+          "Twice",
+          "Seven times",
+          "Ten times"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many men did the king see walking in the fire?",
+        "choices": [
+          "Four",
+          "Three",
+          "Two"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "Like what did Nebuchadnezzar eat grass?",
+        "choices": [
+          "Oxen",
+          "Sheep",
+          "Horses"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the king see in the middle of the earth?",
+        "choices": [
+          "A tower",
+          "A tree",
+          "A river"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were his nails like?",
+        "choices": [
+          "Birds' claws",
+          "Lions' teeth",
+          "Iron hooks"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What wrote on the wall?",
+        "choices": [
+          "A pen of iron",
+          "The fingers of a man's hand",
+          "A flame"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From what did the king drink?",
+        "choices": [
+          "Vessels from the temple in Jerusalem",
+          "A skull",
+          "Clay jars from Egypt"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who received the kingdom?",
+        "choices": [
+          "Darius the Mede",
+          "Cyrus the Persian",
+          "Nebuchadnezzar"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
     "chapter": 6,
     "questions": [
       {
         "question": "What was Daniel doing when he was caught breaking the king's decree?",
-        "choices": ["Praying three times a day", "Eating forbidden food", "Worshiping an idol"],
+        "choices": [
+          "Praying three times a day",
+          "Eating forbidden food",
+          "Worshiping an idol"
+        ],
         "correctIndex": 0
       },
       {
         "question": "Which king had Daniel cast into the den of lions?",
-        "choices": ["Nebuchadnezzar", "Darius", "Cyrus"],
+        "choices": [
+          "Nebuchadnezzar",
+          "Darius",
+          "Cyrus"
+        ],
         "correctIndex": 1
       },
       {
         "question": "What happened to Daniel's accusers at the end of the chapter?",
-        "choices": ["They were exiled", "They were forgiven", "They were thrown into the den of lions"],
+        "choices": [
+          "They were exiled",
+          "They were forgiven",
+          "They were thrown into the den of lions"
+        ],
         "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "How many great animals came up from the sea?",
+        "choices": [
+          "Seven",
+          "Ten",
+          "Four"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the first animal like?",
+        "choices": [
+          "A bear",
+          "A leopard",
+          "A lion with eagle's wings"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the hair of the ancient of days like?",
+        "choices": [
+          "Black night",
+          "Pure wool",
+          "Gold thread"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "How many horns did the ram have?",
+        "choices": [
+          "One",
+          "Two",
+          "Four"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From which direction did the male goat come?",
+        "choices": [
+          "The north",
+          "The west",
+          "The south"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who was told to explain the vision to Daniel?",
+        "choices": [
+          "Michael",
+          "Gabriel",
+          "Belteshazzar"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "Which prophet's books did Daniel consult?",
+        "choices": [
+          "Isaiah",
+          "Jeremiah",
+          "Ezekiel"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many weeks are decreed?",
+        "choices": [
+          "Seven",
+          "Forty",
+          "Seventy"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who came to Daniel while he was praying?",
+        "choices": [
+          "Michael",
+          "Gabriel",
+          "Darius"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "By which river was Daniel?",
+        "choices": [
+          "The Hiddekel",
+          "The Nile",
+          "The Jordan"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many weeks did Daniel mourn?",
+        "choices": [
+          "Seven",
+          "One",
+          "Three"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who came to help against the prince of Persia?",
+        "choices": [
+          "Michael",
+          "Gabriel",
+          "Darius"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "How many more kings would stand up in Persia before the rich fourth?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Ten"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which king shall be strong first among the two directions?",
+        "choices": [
+          "The king of the east",
+          "The king of the west",
+          "The king of the south"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which peoples will be delivered out of his hand?",
+        "choices": [
+          "Edom, Moab, and Ammon",
+          "Egypt, Libya, and Ethiopia",
+          "Tyre, Sidon, and Gaza"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "Who will stand up?",
+        "choices": [
+          "Gabriel",
+          "Darius",
+          "Michael"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Daniel told to do with the book?",
+        "choices": [
+          "Burn it",
+          "Read it aloud",
+          "Seal it"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Like what will those who are wise shine?",
+        "choices": [
+          "The brightness of the expanse",
+          "Polished brass",
+          "Fire in the night"
+        ],
+        "correctIndex": 0
       }
     ]
   }

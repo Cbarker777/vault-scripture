@@ -21,6 +21,6 @@ export function isVerified(params: {
   const dwellOk = params.dwellSeconds >= expectedSeconds(params.wordCount);
   if (!dwellOk || !params.scrollCompleted) return false;
 
-  if (params.comprehensionPassed !== null) return params.comprehensionPassed;
-  return countWords(params.reflection ?? "") >= REFLECTION_MIN_WORDS;
+  // Either path is enough: a failed check never cancels a good reflection.
+  return params.comprehensionPassed === true || countWords(params.reflection ?? "") >= REFLECTION_MIN_WORDS;
 }

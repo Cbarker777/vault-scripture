@@ -1,0 +1,802 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Through what did Ahaziah fall?",
+        "choices": [
+          "A pit in the garden",
+          "A gate of the city",
+          "The lattice in his upper room"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Elijah wearing around his waist?",
+        "choices": [
+          "A gold chain",
+          "A linen sash",
+          "A leather belt"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What came down on the captain and his fifty?",
+        "choices": [
+          "Hail",
+          "Fire",
+          "Stones"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "How did Elijah go up into heaven?",
+        "choices": [
+          "On an eagle",
+          "By a whirlwind",
+          "On a ladder"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Elisha ask Elijah for?",
+        "choices": [
+          "His staff",
+          "A long life",
+          "A double portion of his spirit"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What came out of the woods and mauled the youths?",
+        "choices": [
+          "Two female bears",
+          "A lion",
+          "Wolves"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What did King Mesha of Moab breed?",
+        "choices": [
+          "Horses",
+          "Camels",
+          "Sheep"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom did Elisha ask to be brought?",
+        "choices": [
+          "A musician",
+          "A scribe",
+          "A priest"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the water look like to the Moabites?",
+        "choices": [
+          "Fire",
+          "Blood",
+          "Gold"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What did the widow have in her house?",
+        "choices": [
+          "A sack of flour",
+          "A silver coin",
+          "A pot of oil"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many times did the child sneeze?",
+        "choices": [
+          "Three",
+          "Twelve",
+          "Seven"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Elisha put in the pot to fix the stew?",
+        "choices": [
+          "Meal",
+          "Salt",
+          "Honey"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What was Naaman's illness?",
+        "choices": [
+          "Leprosy",
+          "Blindness",
+          "Fever"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many times did Naaman dip in the Jordan?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Ten"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was struck with Naaman's disease?",
+        "choices": [
+          "Elisha",
+          "Gehazi",
+          "The king of Israel"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "What did Elisha make float?",
+        "choices": [
+          "Iron",
+          "A stone",
+          "A gold cup"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the servant see on the mountain?",
+        "choices": [
+          "A great lion",
+          "Horses and chariots of fire",
+          "A burning tree"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With what did Yahweh strike the Syrians?",
+        "choices": [
+          "Leprosy",
+          "Blindness",
+          "Hail"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "Who discovered the empty Syrian camp?",
+        "choices": [
+          "Four leprous men",
+          "Two spies",
+          "A shepherd boy"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did the Syrians hear?",
+        "choices": [
+          "A loud trumpet",
+          "Thunder",
+          "The noise of chariots and horses"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What happened to the captain at the gate?",
+        "choices": [
+          "He was promoted",
+          "He was trampled",
+          "He escaped"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "How many years of famine did Elisha tell the woman about?",
+        "choices": [
+          "Three",
+          "Ten",
+          "Seven"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Hazael use to kill the king?",
+        "choices": [
+          "A sword",
+          "Poison",
+          "A thick wet cloth"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Elisha do before Hazael?",
+        "choices": [
+          "He wept",
+          "He laughed",
+          "He sang"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "How was Jehu recognized from far off?",
+        "choices": [
+          "He carried a torch",
+          "He drove furiously",
+          "He rode a white horse"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How did Jezebel die?",
+        "choices": [
+          "She was stoned",
+          "She was thrown down from a window",
+          "She drank poison"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who was struck between the arms with Jehu's arrow?",
+        "choices": [
+          "Ahaziah",
+          "Naboth",
+          "Joram"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "How many sons did Ahab have in Samaria?",
+        "choices": [
+          "Thirty",
+          "Seventy",
+          "Seven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom did Jehu take up into his chariot?",
+        "choices": [
+          "Jehonadab",
+          "Elisha",
+          "Bidkar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the house of Baal made into?",
+        "choices": [
+          "A latrine",
+          "A stable",
+          "A granary"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "Who destroyed the royal offspring?",
+        "choices": [
+          "Athaliah",
+          "Jezebel",
+          "Maacah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which child was hidden from being killed?",
+        "choices": [
+          "Josiah",
+          "Hezekiah",
+          "Joash"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How old was Jehoash when he began to reign?",
+        "choices": [
+          "Twelve",
+          "Seven",
+          "Twenty-five"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "What did Jehoiada bore a hole in to collect money?",
+        "choices": [
+          "The lid of a chest",
+          "The temple wall",
+          "A stone jar"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which king of Syria set out against Jerusalem?",
+        "choices": [
+          "Ben Hadad",
+          "Rezin",
+          "Hazael"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long did Jehoash reign in Jerusalem?",
+        "choices": [
+          "Forty years",
+          "Seven years",
+          "Twenty years"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "How many times did the king strike the ground with the arrows?",
+        "choices": [
+          "Three",
+          "Five",
+          "Seven"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What happened when a dead man touched Elisha's bones?",
+        "choices": [
+          "He turned to dust",
+          "He revived",
+          "He was burned"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who became sick and was about to die?",
+        "choices": [
+          "Elijah",
+          "Elisha",
+          "Jehoiada"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "Which plant asks for the cedar's daughter in Jehoash's message?",
+        "choices": [
+          "The vine",
+          "The thistle",
+          "The bramble"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Jehoash break down?",
+        "choices": [
+          "The wall of Jerusalem",
+          "The altar at Bethel",
+          "The gate of Samaria"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which prophet, the son of Amittai, is mentioned?",
+        "choices": [
+          "Jonah",
+          "Amos",
+          "Hosea"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "What disease did Azariah the king have?",
+        "choices": [
+          "Blindness",
+          "A disease of the feet",
+          "Leprosy"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which king of Assyria did Menahem pay?",
+        "choices": [
+          "Sennacherib",
+          "Shalmaneser",
+          "Pul"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How long did Shallum reign in Samaria?",
+        "choices": [
+          "Ten years",
+          "One month",
+          "Seven days"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "What did Ahaz make his son do?",
+        "choices": [
+          "Pass through the fire",
+          "Join the army",
+          "Become a priest"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In which city did Ahaz see an altar he had copied?",
+        "choices": [
+          "Damascus",
+          "Nineveh",
+          "Samaria"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To which king did Ahaz send for help?",
+        "choices": [
+          "Tiglath Pileser",
+          "Nebuchadnezzar",
+          "Pharaoh Necoh"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "To which land was Israel carried away?",
+        "choices": [
+          "Babylon",
+          "Assyria",
+          "Egypt"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Yahweh send among the new settlers?",
+        "choices": [
+          "Lions",
+          "Locusts",
+          "Snakes"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was the last king of Israel in Samaria?",
+        "choices": [
+          "Pekah",
+          "Hoshea",
+          "Menahem"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "What did Hezekiah break in pieces?",
+        "choices": [
+          "The ark",
+          "The golden calf",
+          "The bronze serpent Moses had made"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which king of Assyria took the walled cities of Judah?",
+        "choices": [
+          "Sennacherib",
+          "Sargon",
+          "Pul"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In which language did Hezekiah's officers ask Rabshakeh to speak?",
+        "choices": [
+          "Greek",
+          "Syrian",
+          "Egyptian"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "How many Assyrians did Yahweh's angel strike?",
+        "choices": [
+          "185,000",
+          "70,000",
+          "24,000"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was Sennacherib killed?",
+        "choices": [
+          "On the battlefield",
+          "In the house of his god Nisroch",
+          "In his chariot"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Hezekiah spread before Yahweh?",
+        "choices": [
+          "His robe",
+          "His treasure",
+          "The letter"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "How many years were added to Hezekiah's life?",
+        "choices": [
+          "Fifteen",
+          "Ten",
+          "Forty"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was laid on Hezekiah's boil?",
+        "choices": [
+          "Honey",
+          "A cake of figs",
+          "Wine and oil"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How far did the shadow go backward?",
+        "choices": [
+          "Ten steps",
+          "Three steps",
+          "Fifteen steps"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "How old was Manasseh when he began to reign?",
+        "choices": [
+          "Twelve",
+          "Eight",
+          "Twenty-five"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How long did Manasseh reign in Jerusalem?",
+        "choices": [
+          "Two years",
+          "Thirty-one years",
+          "Fifty-five years"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Yahweh said he would wipe Jerusalem as one wipes what?",
+        "choices": [
+          "A sword",
+          "A table",
+          "A dish"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "How old was Josiah when he began to reign?",
+        "choices": [
+          "Twelve",
+          "Eight",
+          "Sixteen"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Hilkiah find in Yahweh's house?",
+        "choices": [
+          "The staff of Moses",
+          "A chest of gold",
+          "The book of the law"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which prophetess was consulted?",
+        "choices": [
+          "Huldah",
+          "Deborah",
+          "Noadiah"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "Which feast did Josiah command to be kept?",
+        "choices": [
+          "The feast of booths",
+          "The Passover",
+          "The new moon"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where was Josiah killed?",
+        "choices": [
+          "Jerusalem",
+          "Damascus",
+          "Megiddo"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Josiah defile so children would not be passed through fire?",
+        "choices": [
+          "Gilgal",
+          "Shiloh",
+          "Topheth"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "Of which king did Jehoiakim become a servant?",
+        "choices": [
+          "Sennacherib",
+          "Cyrus",
+          "Nebuchadnezzar"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Mattaniah's name changed to?",
+        "choices": [
+          "Jehoiakim",
+          "Gedaliah",
+          "Zedekiah"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who remained in the land after the captives were taken?",
+        "choices": [
+          "The poorest people",
+          "The craftsmen",
+          "The priests"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "What was done to Zedekiah?",
+        "choices": [
+          "He was hanged",
+          "He was set free",
+          "His eyes were put out"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Nebuzaradan do to Yahweh's house?",
+        "choices": [
+          "He repaired it",
+          "He burned it",
+          "He locked it"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which king of Babylon released Jehoiachin from prison?",
+        "choices": [
+          "Evilmerodach",
+          "Nebuchadnezzar",
+          "Belshazzar"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

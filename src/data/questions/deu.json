@@ -1,0 +1,1090 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "How many days' journey is it from Horeb to Kadesh Barnea?",
+        "choices": [
+          "Forty",
+          "Three",
+          "Eleven"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was promised the land because he wholly followed Yahweh?",
+        "choices": [
+          "Caleb",
+          "Aaron",
+          "Korah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many men were sent to search the land?",
+        "choices": [
+          "Two",
+          "Seventy",
+          "Twelve"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Whose descendants lived in Seir?",
+        "choices": [
+          "Esau's",
+          "Lot's",
+          "Ishmael's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many years passed between Kadesh Barnea and crossing the brook Zered?",
+        "choices": [
+          "Thirty-eight",
+          "Forty",
+          "Seven"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To whose children was Ar given?",
+        "choices": [
+          "Lot's",
+          "Esau's",
+          "Ishmael's"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "What was King Og's bed made of?",
+        "choices": [
+          "Iron",
+          "Gold",
+          "Ivory"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "From where was Moses told to look at the land?",
+        "choices": [
+          "The banks of the Jordan",
+          "The top of Pisgah",
+          "Mount Sinai"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who would lead the people over to inherit the land?",
+        "choices": [
+          "Caleb",
+          "Eleazar",
+          "Joshua"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "How many commandments were written on the two stone tablets?",
+        "choices": [
+          "Ten",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many cities did Moses set apart beyond the Jordan?",
+        "choices": [
+          "Six",
+          "Three",
+          "Forty-eight"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did the people perceive when Yahweh spoke out of the fire?",
+        "choices": [
+          "A form but no voice",
+          "An angel",
+          "A voice but no form"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "Where did Yahweh make a covenant with Israel?",
+        "choices": [
+          "Hebron",
+          "Horeb",
+          "Shechem"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "On what did Yahweh write the words?",
+        "choices": [
+          "A scroll",
+          "Two stone tablets",
+          "The altar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were they to remember they had been in Egypt?",
+        "choices": [
+          "Soldiers",
+          "Servants",
+          "Kings"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "With what were they to love Yahweh?",
+        "choices": [
+          "All their silver and gold",
+          "All their heart, soul, and might",
+          "Their words"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where were the words to be written at home?",
+        "choices": [
+          "On the ceiling",
+          "On the lamps",
+          "On the door posts and gates"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "At what place had they tempted God?",
+        "choices": [
+          "Elim",
+          "Massah",
+          "Hebron"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "How many nations greater than Israel are named?",
+        "choices": [
+          "Three",
+          "Seven",
+          "Twelve"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Why did Yahweh say he redeemed them?",
+        "choices": [
+          "He loves them and keeps his oath",
+          "They were many",
+          "They were righteous"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What would Yahweh send among their enemies?",
+        "choices": [
+          "The lion",
+          "The hornet",
+          "The frog"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "Man does not live by what only?",
+        "choices": [
+          "Water",
+          "Gold",
+          "Bread"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did not wear out during forty years?",
+        "choices": [
+          "Their tents",
+          "Their weapons",
+          "Their clothing"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Yahweh bring out of the rock of flint?",
+        "choices": [
+          "Water",
+          "Fire",
+          "Oil"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "How long did Moses stay on the mountain?",
+        "choices": [
+          "Seven days",
+          "Three days",
+          "Forty days and forty nights"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What had the people made for themselves?",
+        "choices": [
+          "A tower",
+          "A king",
+          "A molten image"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Moses do with the ground-up dust of the calf?",
+        "choices": [
+          "He buried it",
+          "He threw it into the brook",
+          "He put it in the ark"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What was Moses told to make to hold the tablets?",
+        "choices": [
+          "A jar of clay",
+          "An ark of wood",
+          "A tent of skins"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "With how many persons did their fathers go down to Egypt?",
+        "choices": [
+          "Twelve",
+          "Seventy",
+          "Four hundred"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whom were they told to love, since they had been the same in Egypt?",
+        "choices": [
+          "The foreigner",
+          "The king",
+          "The soldier"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "On which mountain was the blessing to be set?",
+        "choices": [
+          "Ebal",
+          "Gerizim",
+          "Sinai"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "On which mountain was the curse to be set?",
+        "choices": [
+          "Gerizim",
+          "Hermon",
+          "Ebal"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "From what does the land drink water?",
+        "choices": [
+          "The rain of the sky",
+          "The Nile",
+          "Deep wells"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "Where were they to seek and bring their offerings?",
+        "choices": [
+          "Any high hill",
+          "The place Yahweh would choose",
+          "Their own homes"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were they to be sure not to eat?",
+        "choices": [
+          "The bread",
+          "The blood",
+          "The fruit"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were they to do with the nations' altars?",
+        "choices": [
+          "Break them down",
+          "Repair them",
+          "Rename them"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "Who might arise and give a sign or wonder?",
+        "choices": [
+          "A prophet or a dreamer",
+          "A king or a judge",
+          "A merchant or a sailor"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was to be done with a city led away to other gods?",
+        "choices": [
+          "It was to be taxed",
+          "It was to be burned",
+          "It was to be walled"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were they to do if a close relative enticed them to other gods?",
+        "choices": [
+          "Send him away with gifts",
+          "Go with him once",
+          "Not consent or listen"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "What part of the yearly increase was to be tithed?",
+        "choices": [
+          "A tenth",
+          "A half",
+          "A third"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who could eat of the tithe at the end of three years?",
+        "choices": [
+          "The king and his army",
+          "The Levite, foreigner, fatherless, and widow",
+          "Only the priests"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were they not to eat?",
+        "choices": [
+          "Anything roasted",
+          "Anything from the field",
+          "Anything that dies of itself"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "How often was there to be a release of debts?",
+        "choices": [
+          "Every seven years",
+          "Every year",
+          "Every fifty years"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In which year was a Hebrew servant to go free?",
+        "choices": [
+          "The seventh",
+          "The third",
+          "The tenth"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What would never cease out of the land?",
+        "choices": [
+          "The rain",
+          "War",
+          "The poor"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "In which month was the Passover to be kept?",
+        "choices": [
+          "Abib",
+          "Tishri",
+          "Elul"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many weeks were counted from putting the sickle to the grain?",
+        "choices": [
+          "Seven",
+          "Three",
+          "Ten"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many times a year were all males to appear before Yahweh?",
+        "choices": [
+          "One",
+          "Three",
+          "Seven"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "How many witnesses were needed to put someone to death?",
+        "choices": [
+          "Two or three",
+          "One",
+          "Ten"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the king not to multiply?",
+        "choices": [
+          "Horses",
+          "Books",
+          "Songs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the king to write for himself?",
+        "choices": [
+          "A copy of the law",
+          "A list of his victories",
+          "A song of praise"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "Whom would Yahweh raise up from among their brothers?",
+        "choices": [
+          "A prophet like Moses",
+          "A warrior like Joshua",
+          "A judge like Aaron"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who was not to be found among them?",
+        "choices": [
+          "One who practices sorcery",
+          "One who tends sheep",
+          "One who plays music"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How could they know a prophet had not spoken from Yahweh?",
+        "choices": [
+          "He speaks too long",
+          "He is young",
+          "The thing doesn't happen"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "How many cities were they first to set apart for fleeing?",
+        "choices": [
+          "Seven",
+          "Three",
+          "One"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What accident is given as an example of killing unintentionally?",
+        "choices": [
+          "An ax head slipping while cutting wood",
+          "A falling tower",
+          "A runaway ox"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "By the mouth of how many witnesses is a matter established?",
+        "choices": [
+          "Two or three",
+          "One",
+          "Five"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "Who was excused from battle?",
+        "choices": [
+          "A man with many sons",
+          "A man who had built a new house",
+          "A man who owned horses"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was first proclaimed to a distant city?",
+        "choices": [
+          "War",
+          "Peace",
+          "A fast"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What were they not to destroy during a siege?",
+        "choices": [
+          "City gates",
+          "Roads",
+          "Fruit trees"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "What was done to a heifer in the case of an unsolved killing?",
+        "choices": [
+          "It was set free",
+          "Its neck was broken",
+          "It was painted red"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What share did the firstborn receive?",
+        "choices": [
+          "A half portion",
+          "Everything",
+          "A double portion"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was not to remain all night?",
+        "choices": [
+          "A lamp in a window",
+          "A body on a tree",
+          "A fire on an altar"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "What were they to let go when taking young from a nest?",
+        "choices": [
+          "The mother bird",
+          "One of the eggs",
+          "The smallest chick"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was to be made for the roof of a new house?",
+        "choices": [
+          "A garden",
+          "A railing",
+          "An altar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What materials were not to be worn mixed together?",
+        "choices": [
+          "Silk and cotton",
+          "Leather and fur",
+          "Wool and linen"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "Which peoples were not to enter Yahweh's assembly?",
+        "choices": [
+          "Edomites and Egyptians",
+          "Ammonites and Moabites",
+          "Hittites and Syrians"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who was not to be delivered back to his master?",
+        "choices": [
+          "A stray ox",
+          "An escaped servant",
+          "A captured soldier"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What could one eat freely in a neighbor's vineyard?",
+        "choices": [
+          "Olives",
+          "Grapes",
+          "Honey"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "How long was a newly married man free from war?",
+        "choices": [
+          "One year",
+          "Seven years",
+          "One month"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was not to be taken as a pledge?",
+        "choices": [
+          "A mill or upper millstone",
+          "A gold ring",
+          "A sheep"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were they to leave in the field for the foreigner, fatherless, and widow?",
+        "choices": [
+          "A tent",
+          "A jar of water",
+          "A forgotten sheaf"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "What was the greatest number of stripes allowed?",
+        "choices": [
+          "Ten",
+          "One hundred",
+          "Forty"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was not to be muzzled?",
+        "choices": [
+          "A barking dog",
+          "An ox treading grain",
+          "A horse at war"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What was pulled off a man who would not build up his brother's house?",
+        "choices": [
+          "His shoe",
+          "His ring",
+          "His cloak"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 26,
+    "questions": [
+      {
+        "question": "In what were the first fruits to be put?",
+        "choices": [
+          "A basket",
+          "A jar",
+          "A chest"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did they say their father was?",
+        "choices": [
+          "A Syrian ready to perish",
+          "A king of Egypt",
+          "A shepherd of Midian"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which year was the year of tithing?",
+        "choices": [
+          "The seventh",
+          "The third",
+          "The fiftieth"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 27,
+    "questions": [
+      {
+        "question": "What were they to coat the great stones with?",
+        "choices": [
+          "Gold",
+          "Plaster",
+          "Tar"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What tool was not to be used on the altar's stones?",
+        "choices": [
+          "Wood",
+          "Rope",
+          "Iron"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the people answer to each curse?",
+        "choices": [
+          "\"Amen\"",
+          "\"Hallelujah\"",
+          "\"Never\""
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 28,
+    "questions": [
+      {
+        "question": "In how many ways would their enemies flee?",
+        "choices": [
+          "Two",
+          "Four",
+          "Seven"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What would Yahweh make them instead of the tail?",
+        "choices": [
+          "The head",
+          "The hand",
+          "The heart"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what is the swiftness of the coming nation compared?",
+        "choices": [
+          "A horse",
+          "A lion",
+          "An eagle"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 29,
+    "questions": [
+      {
+        "question": "For how long did Yahweh lead them in the wilderness?",
+        "choices": [
+          "Seven years",
+          "Seventy years",
+          "Forty years"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In which land was this covenant made?",
+        "choices": [
+          "Moab",
+          "Edom",
+          "Goshen"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With which overthrown cities is the ruined land compared?",
+        "choices": [
+          "Tyre and Sidon",
+          "Nineveh and Babel",
+          "Sodom and Gomorrah"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 30,
+    "questions": [
+      {
+        "question": "What did Moses set before the people?",
+        "choices": [
+          "Gold and silver",
+          "War and peace",
+          "Life and death"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where is the word said to be?",
+        "choices": [
+          "In your mouth and in your heart",
+          "In heaven",
+          "Beyond the sea"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What would Yahweh circumcise?",
+        "choices": [
+          "Their lips",
+          "Their heart",
+          "Their ears"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 31,
+    "questions": [
+      {
+        "question": "How old was Moses?",
+        "choices": [
+          "80 years",
+          "120 years",
+          "110 years"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How often was the law to be read before all Israel?",
+        "choices": [
+          "Every seven years",
+          "Every month",
+          "Every fifty years"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where was the book of the law to be put?",
+        "choices": [
+          "By the side of the ark",
+          "On the altar",
+          "In the king's house"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 32,
+    "questions": [
+      {
+        "question": "How did Yahweh keep his people, according to the song?",
+        "choices": [
+          "As sheep in a pen",
+          "As the apple of his eye",
+          "As arrows in a quiver"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which mountain was Moses told to go up?",
+        "choices": [
+          "Hor",
+          "Nebo",
+          "Horeb"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Who \"grew fat, and kicked\"?",
+        "choices": [
+          "Pharaoh",
+          "Og",
+          "Jeshurun"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 33,
+    "questions": [
+      {
+        "question": "Who gave the blessing in this chapter?",
+        "choices": [
+          "Joshua",
+          "Aaron",
+          "Moses"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which tribe is called a lion's cub?",
+        "choices": [
+          "Asher",
+          "Levi",
+          "Dan"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which son was to dip his foot in oil?",
+        "choices": [
+          "Gad",
+          "Naphtali",
+          "Asher"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 34,
+    "questions": [
+      {
+        "question": "From which mountain did Moses see the land?",
+        "choices": [
+          "Mount Nebo",
+          "Mount Hor",
+          "Mount Carmel"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "How many days did Israel weep for Moses?",
+        "choices": [
+          "Seventy",
+          "Seven",
+          "Thirty"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who was full of the spirit of wisdom?",
+        "choices": [
+          "Caleb",
+          "Eleazar",
+          "Joshua"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

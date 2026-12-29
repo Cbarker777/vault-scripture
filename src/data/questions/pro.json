@@ -1,0 +1,994 @@
+[
+  {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "What is the beginning of knowledge?",
+        "choices": [
+          "Much reading",
+          "The fear of Yahweh",
+          "Old age"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whose proverbs are these?",
+        "choices": [
+          "David's",
+          "Solomon's",
+          "Moses'"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where does wisdom call aloud?",
+        "choices": [
+          "In the street",
+          "In the temple",
+          "On the sea"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "Like what is wisdom to be sought?",
+        "choices": [
+          "Silver",
+          "A lost sheep",
+          "Water"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "From whom does wisdom deliver?",
+        "choices": [
+          "The angry king",
+          "The strange woman",
+          "The false priest"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From whose mouth come knowledge and understanding?",
+        "choices": [
+          "The king's",
+          "Yahweh's",
+          "The elders'"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "On what are you not to lean?",
+        "choices": [
+          "Your staff",
+          "Your neighbor",
+          "Your own understanding"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Wisdom is more precious than what?",
+        "choices": [
+          "Cattle",
+          "Cedar",
+          "Rubies"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is wisdom to those who lay hold of her?",
+        "choices": [
+          "A strong wall",
+          "A sharp sword",
+          "A tree of life"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "What will wisdom give to your head?",
+        "choices": [
+          "A helmet of iron",
+          "A garland of grace",
+          "A veil of gold"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what is the path of the righteous compared?",
+        "choices": [
+          "The dawning light",
+          "A deep river",
+          "A narrow bridge"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is to be kept with all diligence?",
+        "choices": [
+          "The heart",
+          "The gate",
+          "The flock"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What do the lips of an adulteress drip?",
+        "choices": [
+          "Honey",
+          "Poison",
+          "Wine"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "In the end she is as bitter as what?",
+        "choices": [
+          "Vinegar",
+          "Wormwood",
+          "Gall"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From where are you told to drink water?",
+        "choices": [
+          "The king's fountain",
+          "Your own cistern",
+          "The river"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "questions": [
+      {
+        "question": "To which creature is the sluggard told to go?",
+        "choices": [
+          "The bee",
+          "The ant",
+          "The locust"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many things are an abomination to Yahweh?",
+        "choices": [
+          "Three",
+          "Ten",
+          "Seven"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Like which animal is one to free himself from the hunter?",
+        "choices": [
+          "A gazelle",
+          "A lion",
+          "A hare"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "Like what did the young man follow her?",
+        "choices": [
+          "An ox going to the slaughter",
+          "A dog going to its food",
+          "A lamb going to its mother"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With what had she perfumed her bed?",
+        "choices": [
+          "Myrrh, aloes, and cinnamon",
+          "Roses and lilies",
+          "Frankincense and oil"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "From where did the speaker look out?",
+        "choices": [
+          "The city wall",
+          "The window of his house",
+          "The temple steps"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "Wisdom is better than what?",
+        "choices": [
+          "Horses",
+          "Vineyards",
+          "Rubies"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "When did Yahweh possess wisdom?",
+        "choices": [
+          "After the flood",
+          "In Solomon's day",
+          "In the beginning of his work"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Where does wisdom take her stand?",
+        "choices": [
+          "In the king's palace",
+          "Where the paths meet",
+          "By the sea"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "How many pillars has wisdom carved?",
+        "choices": [
+          "Two",
+          "Twelve",
+          "Seven"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does the foolish woman say is sweet?",
+        "choices": [
+          "Stolen water",
+          "Old wine",
+          "Wild honey"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who will love you if you reprove him?",
+        "choices": [
+          "A scoffer",
+          "A wise person",
+          "A fool"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "What does a wise son make his father?",
+        "choices": [
+          "Rich",
+          "Famous",
+          "Glad"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What does love cover?",
+        "choices": [
+          "All debts",
+          "All fears",
+          "All wrongs"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "To the sluggard's sender, he is as smoke to what?",
+        "choices": [
+          "The eyes",
+          "The house",
+          "The lamp"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "What is an abomination to Yahweh?",
+        "choices": [
+          "A loud voice",
+          "An empty jar",
+          "A false balance"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Like what is a beautiful woman who lacks discretion?",
+        "choices": [
+          "A crown on a fool",
+          "A lamp under a bowl",
+          "A gold ring in a pig's snout"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "In what is there safety?",
+        "choices": [
+          "A high wall",
+          "A swift horse",
+          "A multitude of counselors"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "What is a worthy woman to her husband?",
+        "choices": [
+          "A crown",
+          "A shield",
+          "A garden"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whose life does a righteous man respect?",
+        "choices": [
+          "His animal's",
+          "His enemy's",
+          "His king's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does the tongue of the wise do?",
+        "choices": [
+          "Sings",
+          "Heals",
+          "Conquers"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "What makes the heart sick?",
+        "choices": [
+          "Cold weather",
+          "Too much wine",
+          "Hope deferred"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who hates his son?",
+        "choices": [
+          "One who spares the rod",
+          "One who sends him away",
+          "One who teaches him a trade"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What does one who walks with wise men grow?",
+        "choices": [
+          "Rich",
+          "Wise",
+          "Old"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "Where no oxen are, what is clean?",
+        "choices": [
+          "The field",
+          "The crib",
+          "The road"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is at the end of the way that seems right to a man?",
+        "choices": [
+          "Riches",
+          "A city",
+          "Death"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What makes the bones rot?",
+        "choices": [
+          "Cold",
+          "Envy",
+          "Hunger"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "What turns away wrath?",
+        "choices": [
+          "A strong army",
+          "A rich gift",
+          "A gentle answer"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is better with love than a fattened calf with hatred?",
+        "choices": [
+          "A cup of wine",
+          "A loaf of bread",
+          "A dinner of herbs"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What makes a cheerful face?",
+        "choices": [
+          "A full stomach",
+          "A glad heart",
+          "A good friend"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "What goes before destruction?",
+        "choices": [
+          "Hunger",
+          "Pride",
+          "Laughter"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what are pleasant words compared?",
+        "choices": [
+          "A clear stream",
+          "A honeycomb",
+          "A soft bed"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is called a crown of glory?",
+        "choices": [
+          "A golden helmet",
+          "Gray hair",
+          "A large family"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "What makes good medicine?",
+        "choices": [
+          "Bitter herbs",
+          "A cheerful heart",
+          "A long sleep"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What is it better to meet than a fool in his folly?",
+        "choices": [
+          "A hungry lion",
+          "A swarm of bees",
+          "A bear robbed of her cubs"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who is counted wise when he keeps silent?",
+        "choices": [
+          "Only a king",
+          "A child",
+          "Even a fool"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "To what is Yahweh's name compared?",
+        "choices": [
+          "A bright star",
+          "A deep well",
+          "A strong tower"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What are in the power of the tongue?",
+        "choices": [
+          "Death and life",
+          "War and peace",
+          "Rain and sun"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who sticks closer than a brother?",
+        "choices": [
+          "A friend",
+          "A servant",
+          "A neighbor"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "To whom does one lend who has pity on the poor?",
+        "choices": [
+          "Yahweh",
+          "The king",
+          "His children"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "To what is the king's wrath compared?",
+        "choices": [
+          "The roaring of a lion",
+          "A burning field",
+          "A swarm of locusts"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where does the sluggard bury his hand?",
+        "choices": [
+          "In the sand",
+          "In his cloak",
+          "In the dish"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "What is called a mocker?",
+        "choices": [
+          "Gold",
+          "Sleep",
+          "Wine"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What is the spirit of man called?",
+        "choices": [
+          "Yahweh's lamp",
+          "Yahweh's sword",
+          "Yahweh's river"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the glory of young men?",
+        "choices": [
+          "Their songs",
+          "Their wealth",
+          "Their strength"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "To what is the king's heart in Yahweh's hand compared?",
+        "choices": [
+          "Clay",
+          "Watercourses",
+          "A bird"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where is it better to dwell than with a contentious woman?",
+        "choices": [
+          "In the corner of the housetop",
+          "In a palace",
+          "In a cave by the sea"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is prepared for the day of battle?",
+        "choices": [
+          "The feast",
+          "The harp",
+          "The horse"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "What is more desirable than great riches?",
+        "choices": [
+          "A good name",
+          "A large house",
+          "A long life"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is to be trained up in the way he should go?",
+        "choices": [
+          "A horse",
+          "A child",
+          "A soldier"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What does the sluggard say is outside?",
+        "choices": [
+          "A thief",
+          "A storm",
+          "A lion"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "Like which bird do riches fly toward heaven?",
+        "choices": [
+          "A dove",
+          "A raven",
+          "An eagle"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Like what does wine bite in the end?",
+        "choices": [
+          "A dog",
+          "A snake",
+          "A wolf"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What will the drunkard and the glutton become?",
+        "choices": [
+          "Poor",
+          "Wise",
+          "Kings"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "How many times does a righteous man fall and rise?",
+        "choices": [
+          "Three",
+          "Seven",
+          "Ten"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Whose field did the speaker pass by?",
+        "choices": [
+          "The sluggard's",
+          "The king's",
+          "The widow's"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What is the son told to eat because it is good?",
+        "choices": [
+          "Figs",
+          "Honey",
+          "Bread"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 25,
+    "questions": [
+      {
+        "question": "To what is a word fitly spoken compared?",
+        "choices": [
+          "Apples of gold in settings of silver",
+          "Pearls on a string",
+          "Dew on the grass"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will you heap on your enemy's head by feeding him?",
+        "choices": [
+          "Crowns of gold",
+          "Handfuls of dust",
+          "Coals of fire"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whose men copied out these proverbs?",
+        "choices": [
+          "David's",
+          "Josiah's",
+          "Hezekiah's"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 26,
+    "questions": [
+      {
+        "question": "What returns to his vomit?",
+        "choices": [
+          "A pig",
+          "A dog",
+          "A wolf"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what is the sluggard on his bed compared?",
+        "choices": [
+          "A door on its hinges",
+          "A stone in a river",
+          "A bird on its nest"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What will come back on one who rolls it?",
+        "choices": [
+          "A stone",
+          "A barrel",
+          "A wheel"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 27,
+    "questions": [
+      {
+        "question": "What does iron sharpen?",
+        "choices": [
+          "Stone",
+          "Iron",
+          "Wood"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "About what are you not to boast?",
+        "choices": [
+          "Your sons",
+          "Tomorrow",
+          "Your wealth"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What are faithful?",
+        "choices": [
+          "The kisses of an enemy",
+          "The wounds of a friend",
+          "The words of a king"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 28,
+    "questions": [
+      {
+        "question": "As what are the righteous bold?",
+        "choices": [
+          "An eagle",
+          "A lion",
+          "A soldier"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "To what is a needy man who oppresses the poor compared?",
+        "choices": [
+          "A driving rain which leaves no crops",
+          "A fire that warms no one",
+          "A wall that falls"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who doesn't prosper?",
+        "choices": [
+          "He who conceals his sins",
+          "He who works slowly",
+          "He who lives alone"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 29,
+    "questions": [
+      {
+        "question": "Where there is no what, do the people cast off restraint?",
+        "choices": [
+          "Bread",
+          "King",
+          "Revelation"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What proves to be a snare?",
+        "choices": [
+          "The fear of man",
+          "The love of wine",
+          "The hope of gold"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "For whom is there less hope than for a fool?",
+        "choices": [
+          "One who is hasty in his words",
+          "One who is slow to eat",
+          "One who sleeps late"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 30,
+    "questions": [
+      {
+        "question": "Whose words are in this chapter?",
+        "choices": [
+          "Lemuel's",
+          "Agur's",
+          "Solomon's"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which people without strength provide their food in summer?",
+        "choices": [
+          "The bees",
+          "The mice",
+          "The ants"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which of these ways was too amazing for the speaker?",
+        "choices": [
+          "The way of an eagle in the air",
+          "The way of a wolf in the snow",
+          "The way of a fish in a net"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 31,
+    "questions": [
+      {
+        "question": "Which king's words begin this chapter?",
+        "choices": [
+          "Lemuel",
+          "Agur",
+          "Hezekiah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "A worthy woman's price is far above what?",
+        "choices": [
+          "Rubies",
+          "Silver",
+          "Cattle"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "With what is her household clothed?",
+        "choices": [
+          "Wool of goats",
+          "Leather",
+          "Scarlet"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  }
+]

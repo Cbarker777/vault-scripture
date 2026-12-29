@@ -1,10 +1,174 @@
 [
   {
+    "chapter": 1,
+    "questions": [
+      {
+        "question": "Who had died when Yahweh spoke to Joshua?",
+        "choices": [
+          "Aaron",
+          "Caleb",
+          "Moses"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Within how many days would they pass over the Jordan?",
+        "choices": [
+          "Seven",
+          "Forty",
+          "Three"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was not to depart from Joshua's mouth?",
+        "choices": [
+          "The song of Moses",
+          "The book of the law",
+          "The name of Aaron"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "questions": [
+      {
+        "question": "How many spies did Joshua send out?",
+        "choices": [
+          "Twelve",
+          "Two",
+          "Seven"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did Rahab hide the men?",
+        "choices": [
+          "In a well",
+          "Behind the oven",
+          "On the roof under stalks of flax"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was Rahab to tie in the window?",
+        "choices": [
+          "A blue ribbon",
+          "A white cloth",
+          "A line of scarlet thread"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "questions": [
+      {
+        "question": "Where did the priests stand while Israel crossed?",
+        "choices": [
+          "On dry ground in the middle of the Jordan",
+          "On the western hill",
+          "In boats"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What were the people to follow?",
+        "choices": [
+          "The ark of the covenant",
+          "A pillar of smoke",
+          "The standard of Judah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the state of the Jordan at that time?",
+        "choices": [
+          "It was dried up",
+          "It overflowed its banks",
+          "It was frozen"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "questions": [
+      {
+        "question": "How many stones were taken from the Jordan?",
+        "choices": [
+          "Seven",
+          "Twelve",
+          "Forty"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Where did the people encamp after crossing?",
+        "choices": [
+          "Shechem",
+          "Hebron",
+          "Gilgal"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "About how many men ready for war passed over?",
+        "choices": [
+          "Three thousand",
+          "Forty thousand",
+          "Six hundred"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "questions": [
+      {
+        "question": "What were the knives made of?",
+        "choices": [
+          "Flint",
+          "Iron",
+          "Gold"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What ceased after they ate the land's produce?",
+        "choices": [
+          "The rain",
+          "The quails",
+          "The manna"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How did the man with a drawn sword describe himself?",
+        "choices": [
+          "Commander of Yahweh's army",
+          "King of Jericho",
+          "Servant of Caleb"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
     "chapter": 6,
     "questions": [
       {
         "question": "How many days did the Israelites march around Jericho?",
-        "choices": ["Three days", "Seven days", "Forty days"],
+        "choices": [
+          "Three days",
+          "Seven days",
+          "Forty days"
+        ],
         "correctIndex": 1
       },
       {
@@ -18,7 +182,587 @@
       },
       {
         "question": "Who was spared when Jericho was destroyed?",
-        "choices": ["The king of Jericho", "Rahab and her household", "The priests of Jericho"],
+        "choices": [
+          "The king of Jericho",
+          "Rahab and her household",
+          "The priests of Jericho"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "questions": [
+      {
+        "question": "Who took some of the devoted things?",
+        "choices": [
+          "Caleb",
+          "Phinehas",
+          "Achan"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "About how many Israelites did the men of Ai strike?",
+        "choices": [
+          "Thirty-six",
+          "Three hundred",
+          "One thousand"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the place of the punishment called?",
+        "choices": [
+          "The valley of Achor",
+          "The valley of Elah",
+          "The brook Eshcol"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "questions": [
+      {
+        "question": "What did Joshua stretch out toward Ai?",
+        "choices": [
+          "A torch",
+          "The javelin",
+          "The ark"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What did Joshua do to Ai?",
+        "choices": [
+          "He rebuilt it",
+          "He gave it to Rahab",
+          "He burned it"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "On which mountain did Joshua build an altar?",
+        "choices": [
+          "Mount Nebo",
+          "Mount Tabor",
+          "Mount Ebal"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "questions": [
+      {
+        "question": "Which city's inhabitants deceived Joshua?",
+        "choices": [
+          "Gibeon",
+          "Hazor",
+          "Jericho"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What was the condition of the bread they brought?",
+        "choices": [
+          "Dry and moldy",
+          "Fresh and warm",
+          "Burned black"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What work were they given?",
+        "choices": [
+          "Shepherds and weavers",
+          "Brick makers and smiths",
+          "Wood cutters and drawers of water"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "questions": [
+      {
+        "question": "Where did Joshua tell the sun to stand still?",
+        "choices": [
+          "Jericho",
+          "Shiloh",
+          "Gibeon"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Yahweh throw down on the fleeing enemies?",
+        "choices": [
+          "Hailstones",
+          "Fire",
+          "Arrows"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Where did the five kings hide?",
+        "choices": [
+          "In a cave",
+          "In a tower",
+          "In a forest"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "questions": [
+      {
+        "question": "Who was king of Hazor?",
+        "choices": [
+          "Adoni-Zedek",
+          "Og",
+          "Jabin"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did Joshua do with the enemy's chariots?",
+        "choices": [
+          "He burned them",
+          "He kept them",
+          "He sold them"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "By which waters did the kings encamp?",
+        "choices": [
+          "Marah",
+          "Merom",
+          "Siloam"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "questions": [
+      {
+        "question": "How many kings are counted in all?",
+        "choices": [
+          "Twelve",
+          "Seventy",
+          "Thirty-one"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which king is listed first among those west of the Jordan?",
+        "choices": [
+          "The king of Jericho",
+          "The king of Hebron",
+          "The king of Jerusalem"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which king of Bashan is listed?",
+        "choices": [
+          "Sihon",
+          "Jabin",
+          "Og"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "questions": [
+      {
+        "question": "What did Yahweh say about Joshua?",
+        "choices": [
+          "He was old",
+          "He was afraid",
+          "He was proud"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which soothsayer was killed with the sword?",
+        "choices": [
+          "Balak",
+          "Jannes",
+          "Balaam"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What was the inheritance of the tribe of Levi?",
+        "choices": [
+          "The city of Hebron",
+          "Yahweh, the God of Israel",
+          "The land of Gilead"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "questions": [
+      {
+        "question": "How old was Caleb when Moses sent him to spy out the land?",
+        "choices": [
+          "Eighty-five",
+          "Twenty",
+          "Forty"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How old was Caleb when he asked for his inheritance?",
+        "choices": [
+          "Forty",
+          "Eighty-five",
+          "One hundred ten"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which place was given to Caleb?",
+        "choices": [
+          "Hebron",
+          "Shiloh",
+          "Bethel"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "questions": [
+      {
+        "question": "Who took Kiriath Sepher and married Achsah?",
+        "choices": [
+          "Othniel",
+          "Phinehas",
+          "Ehud"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did Achsah ask for besides land?",
+        "choices": [
+          "Springs of water",
+          "Flocks of sheep",
+          "A vineyard"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whom could the children of Judah not drive out of Jerusalem?",
+        "choices": [
+          "The Philistines",
+          "The Jebusites",
+          "The Hittites"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "questions": [
+      {
+        "question": "Which two sons of Joseph took their inheritance?",
+        "choices": [
+          "Manasseh and Ephraim",
+          "Reuben and Gad",
+          "Simeon and Levi"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Who were not driven out of Gezer?",
+        "choices": [
+          "The Jebusites",
+          "The Canaanites",
+          "The Amalekites"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "From which river does the lot of Joseph's children start?",
+        "choices": [
+          "The Jordan",
+          "The Nile",
+          "The Euphrates"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 17,
+    "questions": [
+      {
+        "question": "Who was the firstborn of Manasseh?",
+        "choices": [
+          "Machir",
+          "Gilead",
+          "Shechem"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What kind of chariots did the Canaanites have?",
+        "choices": [
+          "Chariots of gold",
+          "Chariots of wood",
+          "Chariots of iron"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Who complained of receiving only one lot?",
+        "choices": [
+          "The children of Dan",
+          "The children of Joseph",
+          "The children of Judah"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "chapter": 18,
+    "questions": [
+      {
+        "question": "Where was the Tent of Meeting set up?",
+        "choices": [
+          "Gilgal",
+          "Hebron",
+          "Shiloh"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How many tribes had not yet divided their inheritance?",
+        "choices": [
+          "Seven",
+          "Two",
+          "Twelve"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Whose lot came up first here?",
+        "choices": [
+          "Benjamin's",
+          "Simeon's",
+          "Asher's"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 19,
+    "questions": [
+      {
+        "question": "Within whose portion was Simeon's inheritance?",
+        "choices": [
+          "Ephraim's",
+          "Dan's",
+          "Judah's"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "What did the children of Dan name Leshem after taking it?",
+        "choices": [
+          "Dan",
+          "Bethel",
+          "Gibeah"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Which city did Joshua ask for?",
+        "choices": [
+          "Timnathserah",
+          "Hebron",
+          "Jericho"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 20,
+    "questions": [
+      {
+        "question": "Who could flee to the cities of refuge?",
+        "choices": [
+          "One who stole cattle",
+          "One who killed accidentally",
+          "One who owed a debt"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "Which city of refuge was in the hill country of Judah?",
+        "choices": [
+          "Hebron",
+          "Shechem",
+          "Kedesh"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "Until whose death did the man slayer stay?",
+        "choices": [
+          "The king's",
+          "Joshua's",
+          "The high priest's"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 21,
+    "questions": [
+      {
+        "question": "How many cities did the Levites receive?",
+        "choices": [
+          "Twelve",
+          "Six",
+          "Forty-eight"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Which city of refuge was given to Aaron's children?",
+        "choices": [
+          "Shechem",
+          "Hebron",
+          "Golan"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many of the good things Yahweh had spoken failed?",
+        "choices": [
+          "None",
+          "One",
+          "Three"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 22,
+    "questions": [
+      {
+        "question": "What did the eastern tribes build by the Jordan?",
+        "choices": [
+          "A watchtower",
+          "A bridge",
+          "A great altar"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whom did Israel send to question the eastern tribes?",
+        "choices": [
+          "Phinehas",
+          "Caleb",
+          "Othniel"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "question": "What did they name what they had built?",
+        "choices": [
+          "A refuge",
+          "A victory",
+          "A witness"
+        ],
+        "correctIndex": 2
+      }
+    ]
+  },
+  {
+    "chapter": 23,
+    "questions": [
+      {
+        "question": "What did Joshua say about himself?",
+        "choices": [
+          "He was sick",
+          "He was old",
+          "He was leaving for Egypt"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "How many would one man of them chase?",
+        "choices": [
+          "Ten",
+          "A thousand",
+          "A hundred"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "question": "What would the remaining nations become to them?",
+        "choices": [
+          "A snare and a trap",
+          "A wall and a tower",
+          "A help and a shield"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "chapter": 24,
+    "questions": [
+      {
+        "question": "Whom did Joshua say he and his house would serve?",
+        "choices": [
+          "The gods of Egypt",
+          "The gods of the Amorites",
+          "Yahweh"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "How old was Joshua when he died?",
+        "choices": [
+          "120",
+          "85",
+          "110"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "question": "Whose bones were buried in Shechem?",
+        "choices": [
+          "Jacob's",
+          "Joseph's",
+          "Aaron's"
+        ],
         "correctIndex": 1
       }
     ]
