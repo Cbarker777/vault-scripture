@@ -17,7 +17,10 @@ export function calculateXpAward(params: {
 
   const baseXP = Math.ceil(params.wordCount / 25);
   const expected = expectedSeconds(params.wordCount);
-  const depthMul = 1.0 + Math.min(params.dwellSeconds / expected - 1, 1.0) * 0.5;
+  // Bonus only: slower reading pays up to 1.5x, quick reading never drops
+  // below the base award.
+  const extraTime = Math.min(Math.max(params.dwellSeconds / expected - 1, 0), 1.0);
+  const depthMul = 1.0 + extraTime * 0.5;
   const firstMul = params.firstTimeReadingThisChapter
     ? FIRST_READ_MULTIPLIER
     : REREAD_MULTIPLIER;

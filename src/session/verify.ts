@@ -11,16 +11,30 @@ export function countWords(text: string): number {
   return trimmed.split(/\s+/).length;
 }
 
-export function isVerified(params: {
-  dwellSeconds: number;
-  wordCount: number;
+export type VerificationInput = {
   scrollCompleted: boolean;
   reflection: string | null;
   comprehensionPassed: boolean | null;
-}): boolean {
-  const dwellOk = params.dwellSeconds >= expectedSeconds(params.wordCount);
-  if (!dwellOk || !params.scrollCompleted) return false;
+};
 
-  // Either path is enough: a failed check never cancels a good reflection.
-  return params.comprehensionPassed === true || countWords(params.reflection ?? "") >= REFLECTION_MIN_WORDS;
+export type VerificationStatus = {
+  scroll: boolean;
+  understanding: boolean;
+};
+
+// Which of the requirements are met, so the UI can say what is
+// missing instead of only that something is.
+export function verificationStatus(params: VerificationInput): VerificationStatus {
+  return {
+    scroll: params.scrollCompleted,
+    // Either path is enough: a failed check never cancels a good reflection.
+    understanding:
+      params.comprehensionPassed === true ||
+      countWords(params.reflection ?? "") >= REFLECTION_MIN_WORDS,
+  };
+}
+
+export function isVerified(params: VerificationInput): boolean {
+  const status = verificationStatus(params);
+  return status.scroll && status.understanding;
 }

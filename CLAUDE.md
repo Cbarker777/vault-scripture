@@ -142,13 +142,10 @@ Store perk definitions as data in `src/data/perks.ts`, not as branching code.
 
 This is the part to get right. Read it twice.
 
-A session awards XP **only if it is verified.** Verification requires all three:
+A session awards XP **only if it is verified.** Verification requires both:
 
-1. **Dwell time** ≥ `wordCount / 240 * 60` seconds (i.e. 240 wpm ceiling). Dwell is
-   *active* time — pause the timer on tab blur, on window blur, and after 90
-   seconds with no scroll or interaction.
-2. **Scroll completion** — the last verse element has intersected the viewport.
-3. **One of:** a reflection note of ≥ 15 words, OR passing a 3-question
+1. **Scroll completion** — the last verse element has intersected the viewport.
+2. **One of:** a reflection note of ≥ 15 words, OR passing a 3-question
    comprehension check.
 
 Unverified sessions are still logged and still count toward the reading history and
@@ -160,10 +157,17 @@ verification incomplete."*
 
 ```
 baseXP   = ceil(wordCount / 25)
-depthMul = 1.0 + min(dwellSeconds / expectedSeconds - 1, 1.0) * 0.5   // caps at 1.5x
+depthMul = 1.0 + clamp(dwellSeconds / expectedSeconds - 1, 0, 1) * 0.5  // 1.0x to 1.5x
 firstMul = firstTimeReadingThisChapter ? 1.5 : 1.0
 xp       = round(baseXP * depthMul * firstMul)
 ```
+
+"First time" means no earlier session of the chapter earned XP, so an unverified read
+does not use up the bonus.
+
+There is no minimum reading time. Dwell is only a bonus: it is *active* time (paused on
+tab blur, window blur, and after 90 seconds with no scroll or interaction), and
+`expectedSeconds = wordCount / 240 * 60`. Quick reading earns the base award, never less.
 
 Note the shape: **slower reading pays more, up to 2x expected time.** Past 2x it
 stops paying, so idling on a page is worthless. Rereads pay less than first reads,

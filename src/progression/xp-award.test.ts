@@ -28,6 +28,19 @@ describe("calculateXpAward", () => {
     ).toBe(10);
   });
 
+  it("pays full base XP, never less, for reading faster than the expected time", () => {
+    for (const dwellSeconds of [0, EXPECTED_SECONDS / 2]) {
+      expect(
+        calculateXpAward({
+          verified: true,
+          wordCount: WORD_COUNT,
+          dwellSeconds,
+          firstTimeReadingThisChapter: false,
+        }),
+      ).toBe(10);
+    }
+  });
+
   it("pays a partial depth bonus between 1x and 2x expected time", () => {
     expect(
       calculateXpAward({

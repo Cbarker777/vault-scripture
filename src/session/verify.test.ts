@@ -18,16 +18,10 @@ describe("countWords", () => {
 
 describe("isVerified", () => {
   const base = {
-    dwellSeconds: 60,
-    wordCount: 240,
     scrollCompleted: true,
     reflection: null as string | null,
     comprehensionPassed: null as boolean | null,
   };
-
-  it("fails when dwell time is under the expected floor", () => {
-    expect(isVerified({ ...base, dwellSeconds: 59 })).toBe(false);
-  });
 
   it("fails when scroll never completed, even with a good reflection", () => {
     expect(
@@ -43,7 +37,7 @@ describe("isVerified", () => {
     expect(isVerified({ ...base, reflection: "word ".repeat(14) })).toBe(false);
   });
 
-  it("passes on dwell + scroll + a 15-word reflection", () => {
+  it("passes on scroll + a 15-word reflection", () => {
     expect(isVerified({ ...base, reflection: "word ".repeat(15) })).toBe(true);
   });
 
@@ -62,9 +56,5 @@ describe("isVerified", () => {
     expect(
       isVerified({ ...base, comprehensionPassed: false, reflection: "word ".repeat(14) }),
     ).toBe(false);
-  });
-
-  it("still requires dwell time when the comprehension check passed", () => {
-    expect(isVerified({ ...base, comprehensionPassed: true, dwellSeconds: 59 })).toBe(false);
   });
 });

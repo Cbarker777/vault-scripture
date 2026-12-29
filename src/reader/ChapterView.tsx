@@ -4,7 +4,7 @@ import { loadChapterQuestions } from "../data/questions";
 import { pickQuestions } from "../data/questions/pickQuestions";
 import type { ComprehensionQuestion } from "../data/questions/types";
 import {
-  hasReadChapterBefore,
+  hasEarnedChapterXp,
   listInventoryItems,
   listSelectedPerks,
   logReadingSession,
@@ -17,15 +17,17 @@ import { calculateXpAward } from "../progression/xp-award";
 import type { ReadingSession } from "../session/types";
 import { useDwellTimer } from "../session/useDwellTimer";
 import { useScrollCompletion } from "../session/useScrollCompletion";
-import { isVerified } from "../session/verify";
+import { isVerified, verificationStatus, type VerificationStatus } from "../session/verify";
 import { useGameEventsStore } from "../store/gameEvents";
 import { SaveVersePanel } from "../verses/SaveVersePanel";
 import { ComprehensionCheck } from "./ComprehensionCheck";
+import { VerificationChecklist } from "./VerificationChecklist";
 
 type LoggedState = {
   verified: boolean;
   xpAwarded: number;
   effects: SessionEffects;
+  status: VerificationStatus;
 };
 
 type SelectedVerse = {
@@ -49,6 +51,8 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
 
   const dwellSeconds = useDwellTimer(logged === null);
   const scrollCompleted = useScrollCompletion(lastVerseRef);
+  const verification = { scrollCompleted, reflection, comprehensionPassed };
+  const status = logged?.status ?? verificationStatus(verification);
 
   useEffect(() => {
     let cancelled = false;
@@ -66,16 +70,10 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
     setLogError(null);
 
     try {
-      const verified = isVerified({
-        dwellSeconds,
-        wordCount: chapter.wordCount,
-        scrollCompleted,
-        reflection,
-        comprehensionPassed,
-      });
+      const verified = isVerified(verification);
 
-      const [alreadyRead, perks, inventory] = await Promise.all([
-        hasReadChapterBefore(book.id, chapter.number),
+      const [alreadyEarned, perks, inventory] = await Promise.all([
+        hasEarnedChapterXp(book.id, chapter.number),
         listSelectedPerks(),
         listInventoryItems(),
       ]);
@@ -85,7 +83,7 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
         verified,
         wordCount: chapter.wordCount,
         dwellSeconds,
-        firstTimeReadingThisChapter: !alreadyRead,
+        firstTimeReadingThisChapter: !alreadyEarned,
         nightShiftBonus: hasNightShift && isNightShiftHours(new Date()),
         itemsMultiplier: equippedXpMultiplier(inventory),
       });
@@ -111,7 +109,12 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
         requestPerkPick(effects.newLevel);
       }
 
-      setLogged({ verified, xpAwarded, effects });
+      setLogged({
+        verified,
+        xpAwarded,
+        effects,
+        status: verificationStatus(verification),
+      });
     } catch (err) {
       console.error(err);
       setLogError("LOG SESSION FAILED — check the console and try again.");
@@ -183,6 +186,8 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
             />
           )}
 
+          <VerificationChecklist status={status} />
+
           <div className="mt-3 flex items-center gap-3">
             <button
               type="button"
@@ -204,7 +209,12 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
 }
 
 function formatLoggedMessage(logged: LoggedState): string {
-  if (!logged.verified) return "Logged. No XP — verification incomplete.";
+  if (!logged.verified) {
+    const missing: string[] = [];
+    if (!logged.status.scroll) missing.push("last verse not reached");
+    if (!logged.status.understanding) missing.push("no passed check or 15-word reflection");
+    return `Logged. No XP — verification incomplete: ${missing.join("; ")}.`;
+  }
 
   const parts = [`Logged. Verified — +${logged.xpAwarded} XP.`];
   if (logged.effects.capsEarned > 0) parts.push(`+${logged.effects.capsEarned} CAPS.`);

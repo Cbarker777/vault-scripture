@@ -158,10 +158,12 @@ export async function listReadingSessions(): Promise<ReadingSession[]> {
   });
 }
 
-export async function hasReadChapterBefore(bookId: string, chapter: number): Promise<boolean> {
+// Sessions that earned nothing are ignored, so an unverified read never
+// uses up the first-read bonus.
+export async function hasEarnedChapterXp(bookId: string, chapter: number): Promise<boolean> {
   const db = await getDb();
   const res = db.exec(
-    "SELECT 1 FROM reading_sessions WHERE book_id = ? AND chapter = ? LIMIT 1",
+    "SELECT 1 FROM reading_sessions WHERE book_id = ? AND chapter = ? AND xp_awarded > 0 LIMIT 1",
     [bookId, chapter],
   );
   return res.length > 0 && res[0].values.length > 0;

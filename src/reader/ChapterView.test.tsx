@@ -4,12 +4,12 @@ import type { Book, Chapter } from "../data/bible/types";
 import { ChapterView } from "./ChapterView";
 
 const logReadingSession = vi.fn().mockResolvedValue(undefined);
-const hasReadChapterBefore = vi.fn().mockResolvedValue(false);
+const hasEarnedChapterXp = vi.fn().mockResolvedValue(false);
 const listSelectedPerks = vi.fn().mockResolvedValue([]);
 const listInventoryItems = vi.fn().mockResolvedValue([]);
 vi.mock("../db/adapter", () => ({
   logReadingSession: (...args: unknown[]) => logReadingSession(...args),
-  hasReadChapterBefore: (...args: unknown[]) => hasReadChapterBefore(...args),
+  hasEarnedChapterXp: (...args: unknown[]) => hasEarnedChapterXp(...args),
   listSelectedPerks: (...args: unknown[]) => listSelectedPerks(...args),
   listInventoryItems: (...args: unknown[]) => listInventoryItems(...args),
 }));
@@ -75,7 +75,7 @@ const fifteenWords = "word ".repeat(15);
 beforeEach(() => {
   vi.useFakeTimers();
   logReadingSession.mockClear();
-  hasReadChapterBefore.mockClear();
+  hasEarnedChapterXp.mockClear();
   listSelectedPerks.mockClear();
   listInventoryItems.mockClear().mockResolvedValue([]);
   runPostSessionEffects.mockClear();
@@ -103,7 +103,9 @@ describe("ChapterView", () => {
     const session = logReadingSession.mock.calls[0][0];
     expect(session.verified).toBe(false);
     expect(session.xpAwarded).toBe(0);
-    expect(screen.getByText("Logged. No XP — verification incomplete.")).toBeTruthy();
+    expect(screen.getByText(
+        "Logged. No XP — verification incomplete: last verse not reached; no passed check or 15-word reflection.",
+      )).toBeTruthy();
   });
 
   it("logs a verified session once dwell, scroll, and reflection all clear, awarding real XP", async () => {
@@ -252,6 +254,44 @@ describe("ChapterView", () => {
     expect(screen.getByText("INCORRECT — correct answer: right3")).toBeTruthy();
     expect(screen.getByText("right3")).toBeDisabled();
     expect(screen.queryByText("SUBMIT ANSWERS")).toBeNull();
+  });
+
+  it("awards full XP for a perfect check on a chapter of Job 1's length, however quickly it was read", async () => {
+    loadChapterQuestions.mockResolvedValue(threeQuestions);
+    render(<ChapterView book={book} chapter={{ ...chapter, wordCount: 623 }} />);
+    await act(async () => {});
+    act(() => {
+      window.dispatchEvent(new Event("focus"));
+      vi.advanceTimersByTime(5_000);
+    });
+    act(() => {
+      MockIntersectionObserver.instances[0].fireIntersecting();
+    });
+    for (const c of ["right1", "right2", "right3"]) fireEvent.click(screen.getByText(c));
+    fireEvent.click(screen.getByText("SUBMIT ANSWERS"));
+
+    expect(screen.getByText("[X] Last verse reached")).toBeTruthy();
+    expect(screen.getByText("[X] Check passed or 15-word reflection")).toBeTruthy();
+
+    await act(async () => {
+      fireEvent.click(screen.getByText("LOG SESSION"));
+    });
+    // ceil(623/25)=25 base, 1.5x first read -> 38
+    expect(logReadingSession.mock.calls[0][0].xpAwarded).toBe(38);
+    expect(screen.getByText("Logged. Verified — +38 XP.")).toBeTruthy();
+  });
+
+  it("drops the first-read bonus once the chapter has already earned XP", async () => {
+    hasEarnedChapterXp.mockResolvedValueOnce(true);
+    render(<ChapterView book={book} chapter={{ ...chapter, wordCount: 623 }} />);
+    act(() => {
+      MockIntersectionObserver.instances[0].fireIntersecting();
+    });
+    fireEvent.change(screen.getByLabelText(/Reflection/), { target: { value: fifteenWords } });
+    await act(async () => {
+      fireEvent.click(screen.getByText("LOG SESSION"));
+    });
+    expect(logReadingSession.mock.calls[0][0].xpAwarded).toBe(25);
   });
 
   it("ignores answers that were selected but never submitted", async () => {
