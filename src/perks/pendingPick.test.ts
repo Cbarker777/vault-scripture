@@ -12,8 +12,10 @@ describe("pendingPerkPick", () => {
     expect(pendingPerkPick(1, [])).toBeNull();
   });
 
-  it("owes a pick for a level with no perk, offering every perk", () => {
-    expect(pendingPerkPick(2, [])).toEqual({ level: 2, available: PERKS });
+  it("owes a pick for a level with no perk, offering only finished perks", () => {
+    const pick = pendingPerkPick(2, []);
+    expect(pick?.level).toBe(2);
+    expect(pick?.available.map((p) => p.id)).toEqual(["night-shift", "lectionary"]);
   });
 
   it("owes nothing once every level has its perk", () => {
@@ -24,7 +26,15 @@ describe("pendingPerkPick", () => {
     const pick = pendingPerkPick(5, [chosen(3, "night-shift")]);
     expect(pick?.level).toBe(2);
     expect(pick?.available.map((p) => p.id)).not.toContain("night-shift");
-    expect(pendingPerkPick(5, [chosen(2, "lectionary"), chosen(3, "night-shift")])?.level).toBe(4);
+    expect(pendingPerkPick(5, [chosen(2, "marginalia"), chosen(3, "night-shift")])?.level).toBe(4);
+  });
+
+  it("does not refund a pick already spent on an unfinished perk", () => {
+    expect(pendingPerkPick(2, [chosen(2, "cartographer")])).toBeNull();
+  });
+
+  it("offers nothing once both finished perks are owned, even with levels unclaimed", () => {
+    expect(pendingPerkPick(9, [chosen(2, "night-shift"), chosen(3, "lectionary")])).toBeNull();
   });
 
   it("owes nothing when every perk is owned, however high the level", () => {

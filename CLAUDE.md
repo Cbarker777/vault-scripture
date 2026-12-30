@@ -134,6 +134,9 @@ build time from actual chapter counts; do not hardcode.
 - *Cartographer* — unlocks the map view for narrative books
 - *Lectionary* — a daily assigned chapter with bonus caps
 
+Marginalia, Concordance and Cartographer are not built yet. They are marked `unfinished`
+in the perk data, which hides them from new picks; remove the mark when one works.
+
 Store perk definitions as data in `src/data/perks.ts`, not as branching code.
 
 ---

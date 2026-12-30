@@ -7,11 +7,13 @@ export const PERKS: PerkDef[] = [
     id: "marginalia",
     name: "Marginalia",
     description: "Reflection notes get a rich-text editor and are searchable.",
+    unfinished: true,
   },
   {
     id: "concordance",
     name: "Concordance",
     description: "Cross-references appear inline in the reader.",
+    unfinished: true,
   },
   {
     id: "night-shift",
@@ -22,6 +24,7 @@ export const PERKS: PerkDef[] = [
     id: "cartographer",
     name: "Cartographer",
     description: "Unlocks the map view for narrative books.",
+    unfinished: true,
   },
   {
     id: "lectionary",
