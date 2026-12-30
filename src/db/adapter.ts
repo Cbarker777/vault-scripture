@@ -9,6 +9,12 @@ import migration003 from "./migrations/003_caps_ledger.sql?raw";
 import migration004 from "./migrations/004_inventory.sql?raw";
 import migration005 from "./migrations/005_perks.sql?raw";
 import migration006 from "./migrations/006_saved_verses.sql?raw";
+import {
+  BACKUP_TABLES,
+  BACKUP_TABLE_NAMES,
+  type BackupRow,
+  type BackupTables,
+} from "../backup/backupFile";
 import type { InventoryItem } from "../loot/types";
 import type { PerkId, SelectedPerk } from "../perks/types";
 import type { ReadingSession } from "../session/types";
@@ -66,6 +72,8 @@ async function saveSnapshot(data: Uint8Array): Promise<void> {
     tx.objectStore(IDB_STORE).put(data, IDB_KEY);
     tx.oncomplete = () => resolve();
     tx.onerror = () => reject(tx.error);
+    // Running out of storage aborts without an error event.
+    tx.onabort = () => reject(tx.error);
   });
 }
 
@@ -86,6 +94,41 @@ function getDb(): Promise<Database> {
 
 async function persist(db: Database): Promise<void> {
   await saveSnapshot(db.export());
+}
+
+export async function exportTables(): Promise<BackupTables> {
+  const db = await getDb();
+  const tables = {} as BackupTables;
+  for (const name of BACKUP_TABLE_NAMES) {
+    const columns = Object.keys(BACKUP_TABLES[name]);
+    const res = db.exec(`SELECT ${columns.join(", ")} FROM ${name} ORDER BY rowid`);
+    tables[name] = (res[0]?.values ?? []).map(
+      (values) => Object.fromEntries(columns.map((c, i) => [c, values[i]])) as BackupRow,
+    );
+  }
+  return tables;
+}
+
+// Fills a separate database and saves it before switching over, so any
+// failure leaves the current progress as it was.
+export async function replaceTables(tables: BackupTables): Promise<void> {
+  const SQL = await getSql();
+  const next = new SQL.Database();
+  for (const migration of MIGRATIONS) next.run(migration);
+  next.run("BEGIN");
+  for (const name of BACKUP_TABLE_NAMES) {
+    const columns = Object.keys(BACKUP_TABLES[name]);
+    const placeholders = columns.map(() => "?").join(", ");
+    for (const row of tables[name]) {
+      next.run(
+        `INSERT INTO ${name} (${columns.join(", ")}) VALUES (${placeholders})`,
+        columns.map((c) => row[c]),
+      );
+    }
+  }
+  next.run("COMMIT");
+  await persist(next);
+  dbPromise = Promise.resolve(next);
 }
 
 export type ReaderPosition = { bookId: string; chapter: number };

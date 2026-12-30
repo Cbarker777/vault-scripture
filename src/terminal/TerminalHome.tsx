@@ -5,12 +5,13 @@ export type Screen =
   | "quests"
   | "stats"
   | "stash"
-  | "verses";
+  | "verses"
+  | "backup";
 
 export function TerminalHome({
   onNavigate,
 }: {
-  onNavigate: (screen: "reader" | "archive" | "quests" | "stats" | "stash" | "verses") => void;
+  onNavigate: (screen: Exclude<Screen, "terminal">) => void;
 }) {
   return (
     <div className="chrome min-h-screen px-8 py-10 text-sm">
@@ -59,6 +60,13 @@ export function TerminalHome({
           onClick={() => onNavigate("verses")}
         >
           Saved Verses
+        </button>
+        <button
+          type="button"
+          className="chrome-label hover:text-white"
+          onClick={() => onNavigate("backup")}
+        >
+          Backup
         </button>
       </nav>
     </div>

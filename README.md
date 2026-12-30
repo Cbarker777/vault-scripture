@@ -27,6 +27,10 @@ there's no account system or sync between them (that's intentional, see
 `CLAUDE.md` §1's non-goals). Treat it as "one browser, one save file,"
 even though the container is reachable from anywhere on your network.
 
+The **Backup** screen saves everything to a JSON file and loads it back,
+which also moves a profile to another browser. Loading replaces the
+profile in that browser; it does not merge.
+
 ### Recommended: pull the published image (supports Unraid's Update button)
 
 Every push to `master` is automatically built and published to GitHub

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { ArchiveScreen } from "./archive/ArchiveScreen";
+import { BackupScreen } from "./backup/BackupScreen";
 import { BootSequence } from "./boot/BootSequence";
 import { markBootShown, shouldShowBoot } from "./boot/bootGate";
 import { LevelUpRetune } from "./game/LevelUpRetune";
@@ -73,6 +74,7 @@ function App() {
       {screen === "quests" && <QuestsScreen onOpenReading={openReading} />}
       {screen === "stats" && <StatsScreen />}
       {screen === "stash" && <StashScreen />}
+      {screen === "backup" && <BackupScreen />}
       {screen === "verses" && <SavedVersesScreen onOpenReading={openReading} />}
 
       <LevelUpRetune />
