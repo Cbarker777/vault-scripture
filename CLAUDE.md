@@ -127,7 +127,7 @@ build time from actual chapter counts; do not hardcode.
 **Level curve.** `xpForLevel(n) = 100 * n^1.5`, rounded. Level 1→2 costs 100,
 10→11 costs ~3,162. Tune the exponent in one constant, `LEVEL_EXPONENT`.
 
-**Perks.** One perk pick per level. Perks modify the loop, not the numbers:
+**Perks.** One perk pick per level, owed until it is made. Perks modify the loop, not the numbers:
 - *Marginalia* — reflection notes get a rich-text editor and are searchable
 - *Concordance* — cross-references appear inline in the reader
 - *Night Shift* — reading between 2200–0500 gets a small XP bonus

@@ -47,7 +47,7 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
   const startedAtRef = useRef(new Date().toISOString());
   const lastVerseRef = useRef<HTMLSpanElement | null>(null);
   const announceLevelUp = useGameEventsStore((s) => s.announceLevelUp);
-  const requestPerkPick = useGameEventsStore((s) => s.requestPerkPick);
+  const refreshPerkPick = useGameEventsStore((s) => s.refreshPerkPick);
 
   const dwellSeconds = useDwellTimer(logged === null);
   const scrollCompleted = useScrollCompletion(lastVerseRef);
@@ -106,7 +106,7 @@ export function ChapterView({ book, chapter }: { book: Book; chapter: Chapter })
 
       if (effects.leveledUp) {
         announceLevelUp(effects.newLevel);
-        requestPerkPick(effects.newLevel);
+        void refreshPerkPick();
       }
 
       setLogged({

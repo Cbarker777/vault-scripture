@@ -13,6 +13,7 @@ import { ReaderPane } from "./reader/ReaderPane";
 import { getStoredReadingThemeId } from "./reader/readingThemeStorage";
 import { StashScreen } from "./stash/StashScreen";
 import { StatsScreen } from "./stats/StatsScreen";
+import { useGameEventsStore } from "./store/gameEvents";
 import { useReaderStore } from "./store/reader";
 import { TerminalHome, type Screen } from "./terminal/TerminalHome";
 import { SavedVersesScreen } from "./verses/SavedVersesScreen";
@@ -21,14 +22,16 @@ function App() {
   const loaded = useReaderStore((s) => s.loaded);
   const hydrate = useReaderStore((s) => s.hydrate);
   const goTo = useReaderStore((s) => s.goTo);
+  const refreshPerkPick = useGameEventsStore((s) => s.refreshPerkPick);
   const [booting, setBooting] = useState(() => shouldShowBoot());
   const [screen, setScreen] = useState<Screen>("terminal");
 
   useEffect(() => {
     void hydrate();
     void applyEquippedTheme();
+    void refreshPerkPick();
     applyReadingTheme(getStoredReadingThemeId());
-  }, [hydrate]);
+  }, [hydrate, refreshPerkPick]);
 
   function completeBoot() {
     markBootShown();

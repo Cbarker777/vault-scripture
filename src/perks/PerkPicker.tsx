@@ -1,36 +1,29 @@
-import { useEffect, useState } from "react";
-import { listSelectedPerks, selectPerk } from "../db/adapter";
+import { useState } from "react";
+import { selectPerk } from "../db/adapter";
 import { useGameEventsStore } from "../store/gameEvents";
-import { PERKS } from "./perks";
 import type { PerkId } from "./types";
 
 export function PerkPicker() {
-  const perkPickLevel = useGameEventsStore((s) => s.perkPickLevel);
-  const clearPerkPick = useGameEventsStore((s) => s.clearPerkPick);
-  const [ownedPerkIds, setOwnedPerkIds] = useState<PerkId[] | null>(null);
+  const perkPick = useGameEventsStore((s) => s.perkPick);
+  const refreshPerkPick = useGameEventsStore((s) => s.refreshPerkPick);
   const [picking, setPicking] = useState(false);
+  const [failed, setFailed] = useState(false);
 
-  useEffect(() => {
-    if (perkPickLevel === null) {
-      setOwnedPerkIds(null);
-      return;
-    }
-    void listSelectedPerks().then((perks) => setOwnedPerkIds(perks.map((p) => p.perkId)));
-  }, [perkPickLevel]);
-
-  if (perkPickLevel === null || ownedPerkIds === null) return null;
-
-  const available = PERKS.filter((p) => !ownedPerkIds.includes(p.id));
-  if (available.length === 0) {
-    clearPerkPick();
-    return null;
-  }
+  if (perkPick === null) return null;
+  const { level, available } = perkPick;
 
   async function pick(perkId: PerkId) {
-    if (perkPickLevel === null) return;
     setPicking(true);
-    await selectPerk(perkPickLevel, perkId, new Date().toISOString());
-    clearPerkPick();
+    setFailed(false);
+    try {
+      await selectPerk(level, perkId, new Date().toISOString());
+      await refreshPerkPick();
+    } catch (err) {
+      console.error(err);
+      setFailed(true);
+    } finally {
+      setPicking(false);
+    }
   }
 
   return (
@@ -48,7 +41,7 @@ export function PerkPicker() {
     >
       <div style={{ maxWidth: 480, width: "100%" }}>
         <h2 className="chrome-label mb-4 text-lg" style={{ color: "var(--amber)" }}>
-          Level {perkPickLevel} — choose a perk
+          Level {level} — choose a perk
         </h2>
         <ul className="flex flex-col gap-3">
           {available.map((perk) => (
@@ -70,6 +63,11 @@ export function PerkPicker() {
             </li>
           ))}
         </ul>
+        {failed && (
+          <p role="alert" className="mt-3" style={{ color: "var(--amber)" }}>
+            Pick not saved — choose again.
+          </p>
+        )}
       </div>
     </div>
   );

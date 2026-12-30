@@ -4,6 +4,7 @@ import { applyEquippedTheme } from "../loot/applyEquippedTheme";
 import { applyReadingTheme } from "../reader/applyReadingTheme";
 import { getStoredReadingThemeId, setStoredReadingThemeId } from "../reader/readingThemeStorage";
 import type { ReadingThemeId } from "../reader/readingThemes";
+import { useGameEventsStore } from "../store/gameEvents";
 import { useReaderStore } from "../store/reader";
 import { BACKUP_FORMAT, BACKUP_VERSION, type Backup } from "./backupFile";
 
@@ -27,6 +28,7 @@ export async function restoreBackup(backup: Backup): Promise<void> {
   applyReadingTheme(getStoredReadingThemeId());
   await applyEquippedTheme();
   await useReaderStore.getState().hydrate();
+  await useGameEventsStore.getState().refreshPerkPick();
 }
 
 export function downloadBackup(backup: Backup, fileName: string): void {
