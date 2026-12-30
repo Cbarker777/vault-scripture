@@ -14,6 +14,9 @@ npm run ingest:bible   # re-pull the WEB text into src/data/bible/*.json
 npm run build:questions # recompile scripts/questions/*.txt into src/data/questions/*.json
 ```
 
+The reader fonts, EB Garamond and Cormorant Garamond, are bundled under the SIL
+Open Font License; the license texts are in `public/licenses/`.
+
 ## Deploying on Unraid (Docker)
 
 The app is a fully static build served by nginx — there is no backend and

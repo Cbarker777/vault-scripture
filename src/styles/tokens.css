@@ -8,7 +8,7 @@
 
   --font-mono: "Berkeley Mono", "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas,
     monospace;
-  --font-serif: "EB Garamond", "Cormorant Garamond", Georgia, serif;
+  --font-serif: "EB Garamond Variable", Georgia, serif;
 
   /* Reading-pane colors are a separate pair from --bone/--vault so a
      reading theme choice never bleeds into the chrome. Default matches

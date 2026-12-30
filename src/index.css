@@ -1,4 +1,7 @@
 @import "tailwindcss";
+/* Reader typefaces, bundled so they never depend on the device or network. */
+@import "@fontsource-variable/eb-garamond";
+@import "@fontsource-variable/cormorant-garamond";
 @import "./styles/tokens.css";
 
 body {

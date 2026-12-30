@@ -44,7 +44,7 @@ export const ITEMS: ItemDef[] = [
     tier: "Common",
     name: "EB Garamond",
     flavor: "The default. Warm and legible.",
-    apply: { "--font-serif": "'EB Garamond', Georgia, serif" },
+    apply: { "--font-serif": "'EB Garamond Variable', Georgia, serif" },
   },
   {
     id: "typeface-cormorant",
@@ -52,7 +52,7 @@ export const ITEMS: ItemDef[] = [
     tier: "Marked",
     name: "Cormorant Garamond",
     flavor: "Taller, quieter, a little more formal.",
-    apply: { "--font-serif": "'Cormorant Garamond', Georgia, serif" },
+    apply: { "--font-serif": "'Cormorant Garamond Variable', Georgia, serif" },
   },
   {
     id: "typeface-georgia",

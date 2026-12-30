@@ -8,6 +8,8 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   test: {
     environment: 'jsdom',
+    // Return real CSS for ?raw imports; Vitest blanks CSS files otherwise.
+    css: { include: [/\?raw/] },
     setupFiles: ['./src/test/setup.ts'],
   },
 })
