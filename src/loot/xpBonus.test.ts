@@ -33,16 +33,6 @@ describe("equippedXpMultiplier", () => {
     ).toBe(1);
   });
 
-  it("stacks multiple equipped bonus items multiplicatively", () => {
-    // holotape-hum is the only item with an effect today, but the
-    // stacking behavior itself should still hold for two equipped copies.
-    const multiplier = equippedXpMultiplier([
-      inv({ id: "a", defId: "holotape-hum", equipped: true }),
-      inv({ id: "b", defId: "holotape-hum", equipped: true }),
-    ]);
-    expect(multiplier).toBeCloseTo(1.1 * 1.1);
-  });
-
   it("ignores an unknown defId gracefully", () => {
     expect(equippedXpMultiplier([inv({ defId: "not-a-real-item", equipped: true })])).toBe(1);
   });

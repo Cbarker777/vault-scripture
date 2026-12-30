@@ -173,3 +173,43 @@ describe("exportTables and replaceTables", () => {
     expect(await db.exportTables()).toEqual(saved);
   });
 });
+
+describe("setItemEquipped", () => {
+  const at = "2026-01-01T00:00:00.000Z";
+
+  beforeEach(() => {
+    vi.resetModules();
+    vi.stubGlobal("indexedDB", fakeIndexedDb());
+  });
+
+  async function setup(startEquipped: boolean) {
+    const db = await import("./adapter");
+    const add = (id: string, defId: string) =>
+      db.addInventoryItem({ id, defId, acquiredAt: at, equipped: startEquipped });
+    await add("hum1", "holotape-hum");
+    await add("hum2", "holotape-hum");
+    await add("chime", "holotape-chime");
+    await add("theme", "theme-cold-blue");
+    const equipped = async () =>
+      (await db.listInventoryItems()).filter((i) => i.equipped).map((i) => i.id).sort();
+    return { db, equipped };
+  }
+
+  it("swaps out whatever was in the slot and leaves other slots alone", async () => {
+    const { db, equipped } = await setup(false);
+    await db.setItemEquipped("theme", true);
+    await db.setItemEquipped("hum1", true);
+    await db.setItemEquipped("hum2", true);
+    expect(await equipped()).toEqual(["hum2", "theme"]);
+    await db.setItemEquipped("chime", true);
+    expect(await equipped()).toEqual(["chime", "theme"]);
+  });
+
+  it("empties the slot on unequip, even in an old save with several equipped", async () => {
+    const { db, equipped } = await setup(true);
+    const before = await equipped();
+    expect(before).toHaveLength(2);
+    await db.setItemEquipped(before[0], false);
+    expect(await equipped()).toEqual(["theme"]);
+  });
+});

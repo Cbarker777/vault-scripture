@@ -2,8 +2,9 @@ import { ITEMS } from "../data/items";
 import type { InventoryItem } from "./types";
 
 // Combined XP multiplier from every currently-equipped item that has an
-// xpBonus effect. Multiple equipped items with a bonus stack
-// multiplicatively; items with no effect (most of them) contribute 1x.
+// xpBonus effect. Expects at
+// most one equipped item per slot (see slots.ts); bonuses from different
+// slots multiply. Items with no effect (most of them) contribute 1x.
 export function equippedXpMultiplier(inventory: InventoryItem[]): number {
   let multiplier = 1;
   for (const inv of inventory) {

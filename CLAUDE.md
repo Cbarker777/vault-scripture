@@ -195,6 +195,9 @@ or multiplies XP.
 - **Caps** buy rerolls on the drop table and unlock cosmetic slots. Caps are earned
   from streaks and questline completion, not from XP.
 
+At most one item is equipped per slot; equipping another swaps it out, so duplicates
+never stack.
+
 Item definitions live in `src/data/items.ts` as flat data with a `slot`, `tier`,
 `name`, `flavor`, and `apply` key that maps to a CSS variable set. No item should
 require new rendering code.

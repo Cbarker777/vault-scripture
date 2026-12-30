@@ -53,6 +53,9 @@ export function StashScreen() {
         </p>
       ) : (
         <div className="flex flex-col gap-8">
+          <p style={{ color: "var(--phosphor-dim)" }}>
+            One item per slot. Equipping another swaps it out.
+          </p>
           {grouped.map(({ tier, entries }) => (
             <section key={tier}>
               <h2 className="chrome-label mb-3" style={{ color: "var(--amber)" }}>
@@ -61,7 +64,12 @@ export function StashScreen() {
               <ul className="flex flex-col gap-2">
                 {entries.map(({ inv, def }) => (
                   <li key={inv.id} className="flex items-center gap-3">
-                    <span className="chrome-label w-48 shrink-0">{def.name}</span>
+                    <span className="chrome-label w-48 shrink-0">
+                      {def.name}
+                      <span className="block text-xs" style={{ color: "var(--phosphor-dim)" }}>
+                        {def.slot.replace("-", " ")}
+                      </span>
+                    </span>
                     <span className="flex-1">
                       <span style={{ color: "var(--phosphor-dim)" }}>{def.flavor}</span>
                       {def.effect && (

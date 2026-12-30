@@ -15,6 +15,7 @@ import {
   type BackupRow,
   type BackupTables,
 } from "../backup/backupFile";
+import { idsInSameSlot, onePerSlot } from "../loot/slots";
 import type { InventoryItem } from "../loot/types";
 import type { PerkId, SelectedPerk } from "../perks/types";
 import type { ReadingSession } from "../session/types";
@@ -247,17 +248,22 @@ export async function listInventoryItems(): Promise<InventoryItem[]> {
     "SELECT id, def_id, acquired_at, equipped FROM inventory_items ORDER BY acquired_at DESC",
   );
   if (res.length === 0) return [];
-  return res[0].values.map(([id, defId, acquiredAt, equipped]) => ({
+  const items = res[0].values.map(([id, defId, acquiredAt, equipped]) => ({
     id: String(id),
     defId: String(defId),
     acquiredAt: String(acquiredAt),
     equipped: Boolean(equipped),
   }));
+  return onePerSlot(items);
 }
 
+// Clears the item's whole slot first, so a slot never holds two items.
 export async function setItemEquipped(id: string, equipped: boolean): Promise<void> {
+  const slotIds = idsInSameSlot(await listInventoryItems(), id);
   const db = await getDb();
-  db.run("UPDATE inventory_items SET equipped = ? WHERE id = ?", [equipped ? 1 : 0, id]);
+  const placeholders = slotIds.map(() => "?").join(", ");
+  db.run(`UPDATE inventory_items SET equipped = 0 WHERE id IN (${placeholders})`, slotIds);
+  if (equipped) db.run("UPDATE inventory_items SET equipped = 1 WHERE id = ?", [id]);
   await persist(db);
 }
 
