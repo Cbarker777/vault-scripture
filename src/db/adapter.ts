@@ -267,6 +267,53 @@ export async function setItemEquipped(id: string, equipped: boolean): Promise<vo
   await persist(db);
 }
 
+// Swaps an unequipped item for a new one and takes the caps, all or
+// nothing. Returns false, changing nothing, when the item is gone or
+// equipped or the balance is short.
+export async function tradeItem(
+  id: string,
+  replacement: { id: string; defId: string },
+  cost: number,
+  at: string,
+): Promise<boolean> {
+  const item = (await listInventoryItems()).find((i) => i.id === id);
+  if (!item || item.equipped || (await getCapsBalance()) < cost) return false;
+
+  const db = await getDb();
+  db.run("BEGIN");
+  try {
+    db.run("DELETE FROM inventory_items WHERE id = ?", [id]);
+    if (db.getRowsModified() !== 1) {
+      db.run("ROLLBACK");
+      return false;
+    }
+    db.run("INSERT INTO inventory_items (id, def_id, acquired_at, equipped) VALUES (?, ?, ?, 0)", [
+      replacement.id,
+      replacement.defId,
+      at,
+    ]);
+    db.run("INSERT INTO caps_ledger (reason, amount, created_at) VALUES (?, ?, ?)", [
+      `reroll:${replacement.id}`,
+      -cost,
+      at,
+    ]);
+    db.run("COMMIT");
+  } catch (err) {
+    db.run("ROLLBACK");
+    throw err;
+  }
+
+  try {
+    await persist(db);
+  } catch (err) {
+    // Not saved, so go back to the last saved copy rather than show a
+    // trade that would vanish on reload.
+    dbPromise = null;
+    throw err;
+  }
+  return true;
+}
+
 export async function selectPerk(level: number, perkId: PerkId, at: string): Promise<void> {
   const db = await getDb();
   db.run("INSERT OR IGNORE INTO perks_selected (level, perk_id, selected_at) VALUES (?, ?, ?)", [

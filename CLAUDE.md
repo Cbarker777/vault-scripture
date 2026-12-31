@@ -196,7 +196,8 @@ or multiplies XP.
   reader typefaces, holotape audio stings, desk objects for the stash screen, and
   bookmark designs
 - **Caps** buy rerolls on the drop table and unlock cosmetic slots. Caps are earned
-  from streaks and questline completion, not from XP.
+  from streaks and questline completion, not from XP. A reroll trades one unequipped
+  item plus `REROLL_COST` caps for a random different item at the normal drop odds.
 
 At most one item is equipped per slot; equipping another swaps it out, so duplicates
 never stack.

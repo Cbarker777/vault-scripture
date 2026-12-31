@@ -213,3 +213,65 @@ describe("setItemEquipped", () => {
     expect(await equipped()).toEqual(["theme"]);
   });
 });
+
+describe("tradeItem", () => {
+  const at = "2026-01-01T00:00:00.000Z";
+  const next = { id: "new", defId: "theme-cold-blue" };
+  let idb: ReturnType<typeof fakeIndexedDb>;
+
+  beforeEach(() => {
+    vi.resetModules();
+    idb = fakeIndexedDb();
+    vi.stubGlobal("indexedDB", idb);
+  });
+
+  async function setup(caps: number, equipped = false) {
+    const db = await import("./adapter");
+    await db.creditCaps("quest:job", caps, at);
+    await db.addInventoryItem({ id: "old", defId: "desk-object-mug", acquiredAt: at, equipped });
+    const state = async () => ({
+      caps: await db.getCapsBalance(),
+      items: (await db.listInventoryItems()).map((i) => i.id),
+    });
+    return { db, state };
+  }
+
+  it("swaps the item and takes the caps, and both survive a reload", async () => {
+    const { db } = await setup(25);
+    expect(await db.tradeItem("old", next, 25, at)).toBe(true);
+    vi.resetModules();
+    const reloaded = await import("./adapter");
+    expect(await reloaded.getCapsBalance()).toBe(0);
+    expect(await reloaded.listInventoryItems()).toEqual([
+      { ...next, acquiredAt: at, equipped: false },
+    ]);
+  });
+
+  it.each([
+    ["the balance is one cap short", 24, false, "old"],
+    ["the item is equipped", 25, true, "old"],
+    ["the item does not exist", 25, false, "missing"],
+  ])("changes nothing when %s", async (_name, caps, equipped, id) => {
+    const { db, state } = await setup(caps, equipped);
+    expect(await db.tradeItem(id, next, 25, at)).toBe(false);
+    expect(await state()).toEqual({ caps, items: ["old"] });
+  });
+
+  it("takes the caps only once when the same item is traded twice at the same moment", async () => {
+    const { db, state } = await setup(100);
+    const results = await Promise.all([
+      db.tradeItem("old", next, 25, at),
+      db.tradeItem("old", { ...next, id: "new2" }, 25, at),
+    ]);
+    expect(results.filter(Boolean)).toHaveLength(1);
+    expect((await state()).caps).toBe(75);
+    expect((await state()).items).toHaveLength(1);
+  });
+
+  it("keeps the item and the caps when saving fails", async () => {
+    const { db, state } = await setup(25);
+    idb.setFailWrites(true);
+    await expect(db.tradeItem("old", next, 25, at)).rejects.toBeUndefined();
+    expect(await state()).toEqual({ caps: 25, items: ["old"] });
+  });
+});
